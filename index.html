@@ -1,218 +1,252 @@
 <!DOCTYPE html>
-<!-- build 2026-11-15 goals-v2 -->
+<!-- build 2026-12-06 v1-full -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#14100d">
-<title>Pie Wars · Marcos &amp; Muscles</title>
+<meta name="theme-color" content="#0c1526">
+<title>Light Up the Street · Marcos &amp; Muscles</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
-<style>:root{--bg:#14100d;--sf:#1f1812;--sf2:#2a2018;--tx:#f3e6d3;--mu:#b39b82;--pk:#e07a2f;--gd:#d9a441;--cr:#b3263e;--sg:#6f8f5e;--pl:#8a5a8f;--ln:#3a2d22}
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0c1526;--card:#162239;--card2:#1e2d49;--tx:#f6efe2;--mu:#a9b6cf;--gold:#ffc247;--red:#c8453a;--line:#2b3c5e}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--bg);color:var(--tx);font-family:'Nunito Sans',system-ui,sans-serif;font-size:16px;line-height:1.4;overflow-x:hidden}
-header{position:relative;padding:14px 64px 10px 16px;text-align:center;background:linear-gradient(#2a1c10,var(--bg));border-bottom:2px solid var(--ln)}
-.ttl{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:30px;letter-spacing:2px;color:var(--gd)}
-.pie{font-size:28px}
-.sub{color:var(--mu);font-size:12px;letter-spacing:1px;text-transform:uppercase}
-.teams{display:flex;gap:8px;justify-content:center;align-items:stretch;margin-top:10px}
-.tm{flex:1;border-radius:12px;padding:6px 8px;font-weight:800;border:2px solid var(--ln)}
-.tm .n{font-size:12px;font-weight:600;opacity:.9}
-.tm .p{font-family:'Fraunces',serif;font-size:26px;font-variant-numeric:tabular-nums}
-.tm.A{background:#3a200c;border-color:var(--pk);color:#ffd7b0}
-.tm.B{background:#1f2b1a;border-color:var(--sg);color:#d6eac8}
-.tm.lead{box-shadow:0 0 0 2px var(--gd)}
-.gear{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:1px solid var(--ln);background:var(--sf);color:var(--mu);font-size:22px;z-index:5}
-#cdbar{background:var(--sf2);color:var(--gd);text-align:center;font-weight:800;padding:8px;font-size:14px}
-nav{display:flex;overflow-x:auto;background:var(--sf);border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:4}
-.tab{flex:1;min-width:58px;min-height:46px;background:none;border:0;border-bottom:3px solid transparent;color:var(--mu);font:800 14px 'Nunito Sans',sans-serif}
-.tab.active{color:var(--gd);border-bottom-color:var(--pk)}
-main{padding:12px 12px 90px;max-width:560px;margin:0 auto}
-.loader{text-align:center;color:var(--mu);padding:40px;letter-spacing:3px;font-weight:800}
-.card{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:12px;margin:0 0 12px}
-.card h3,.sec h2{font-family:'Fraunces',serif;margin:0 0 8px;color:var(--gd)}
-.sec h2{font-size:22px;margin:14px 0 8px}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:'Quicksand',system-ui,sans-serif;font-weight:500;font-size:16px;line-height:1.4;overflow-x:hidden}
+header{position:relative;text-align:center;padding:max(14px,env(safe-area-inset-top)) 56px 8px}
+h1{font-family:'Mountains of Christmas',cursive;color:var(--gold);margin:0;font-size:30px;line-height:1.1;text-shadow:0 0 14px rgba(255,194,71,.45)}
+.sub{color:var(--mu);font-size:12px}
+h2,h3{font-family:'Mountains of Christmas',cursive;color:var(--gold);margin:0 0 6px;font-size:23px;line-height:1.15}
+h4{margin:14px 0 4px}
+.gear{position:absolute;right:8px;top:max(10px,env(safe-area-inset-top));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--mu);font-size:21px}
+#banner{background:var(--card2);text-align:center;font-weight:700;font-size:14px;padding:8px 14px}
+main{max-width:560px;margin:0 auto;padding:10px 10px calc(86px + env(safe-area-inset-bottom))}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+.tab{flex:1;min-height:60px;background:none;border:0;color:var(--mu);font:700 12px 'Quicksand',sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.tab span{font-size:21px}
+.tab.active{color:var(--gold);box-shadow:inset 0 3px 0 var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:0 0 10px}
 .mu{color:var(--mu);font-size:13px}
-.ban{background:#3a1218;border:1px solid var(--cr);border-radius:10px;padding:10px;margin:0 0 12px}
-.ban.ok{background:#1b2a17;border-color:var(--sg)}
-.ban.gold{background:#3a2a0c;border-color:var(--gd)}
+.brk{word-break:break-all}
 .row{display:flex;align-items:center;gap:10px}
 .row.sp{justify-content:space-between}
-.pp{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block;background:#0a0e14}
-.sm{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#0a0e14;flex:none}
-.md{width:64px;height:64px;border-radius:50%;object-fit:cover;background:#0a0e14;flex:none}
-.pc{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
-.pc .nm{font-weight:800;line-height:1.1}
-.pc .pi{font-size:12px;color:var(--mu)}
-.match{border:1px solid var(--ln);border-radius:12px;padding:8px;margin-bottom:10px;background:var(--sf2)}
-.match .lab{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--mu);margin-bottom:6px}
-.side{display:flex;align-items:center;gap:10px;padding:6px 4px;border-radius:10px}
-.side.win{background:#2c2410}
-.side .sc{margin-left:auto;font-family:'Fraunces',serif;font-size:24px;font-variant-numeric:tabular-nums;text-align:right}
-.side .sc small{display:block;font:600 11px 'Nunito Sans';color:var(--mu)}
-.vs{text-align:center;color:var(--mu);font-size:12px;font-weight:800}
-.tmdot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
-.tmdot.A{background:var(--pk)}.tmdot.B{background:var(--sg)}
-button.btn,.btn{min-height:46px;padding:0 16px;border-radius:12px;border:0;background:var(--pk);color:#1b0f05;font:800 15px 'Nunito Sans',sans-serif}
-.btn.alt{background:var(--sf2);color:var(--tx);border:1px solid var(--ln)}
-.btn.red{background:var(--cr);color:#fff}
-.btn.block{display:block;width:100%;margin:8px 0}
-.btn.sm2{min-height:44px;padding:0 12px;font-size:13px}
-.btn:disabled{opacity:.4}
-input,select,textarea{width:100%;min-height:46px;margin:4px 0 8px;padding:8px 10px;border-radius:10px;border:1px solid var(--ln);background:#120d09;color:var(--tx);font:600 16px 'Nunito Sans',sans-serif}
-label{font-size:12px;color:var(--mu);font-weight:800;text-transform:uppercase;letter-spacing:.5px}
-.form{padding-bottom:72px}
-.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:800;background:var(--sf2);border:1px solid var(--ln)}
-.pill.g{border-color:var(--sg);color:#cde5bd}.pill.o{border-color:var(--pk);color:#ffd2a8}.pill.r{border-color:var(--cr);color:#ffb7c2}
-.inv{display:flex;gap:6px;flex-wrap:wrap}
-.tbl{width:100%;border-collapse:collapse;font-size:14px}
-.tbl th{font-size:11px;text-transform:uppercase;color:var(--mu);text-align:left;padding:4px}
-.tbl td{padding:6px 4px;border-top:1px solid var(--ln);font-variant-numeric:tabular-nums}
-.bgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0}
-.bsq{min-height:76px;border-radius:8px;border:1px solid var(--ln);background:var(--sf2);color:var(--tx);font:700 10px/1.15 'Nunito Sans',sans-serif;padding:4px 2px;overflow:hidden;word-break:break-word;display:flex;align-items:center;justify-content:center;text-align:center}
-.bsq.on{background:#3a280c;border-color:var(--gd)}
-.bsq.pend{border-color:var(--pk);border-style:dashed}
-.bsq.free{background:#4a2a0c;border-color:var(--gd);font-size:14px}
-.bsq.sel{outline:3px solid var(--pl)}
-.bsq.rej{border-color:var(--cr)}
-.bphoto{max-width:100%;border-radius:10px;margin:6px 0}
-#toast{position:fixed;left:12px;right:12px;bottom:14px;padding:12px;border-radius:12px;text-align:center;font-weight:800;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
-#toast.show{opacity:1}#toast.ok{background:#25401c;color:#dff2d2}#toast.bad{background:#5a1624;color:#ffd3da}
-#adminOverlay{display:none;position:fixed;inset:0;background:rgba(10,7,4,.96);z-index:30;overflow-y:auto;padding:12px 12px 96px}
-#adminOverlay.open{display:block}
+.prow{border-top:1px solid var(--line);padding:8px 0}
+.ban{background:#3b2a12;border:1px solid var(--gold);border-radius:10px;padding:9px;margin:0 0 10px;font-size:14px}
+.loader{text-align:center;color:var(--mu);padding:50px;font-weight:700}
+label{display:block;font-size:13px;color:var(--mu);margin:10px 0 3px}
+input,select{width:100%;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:600 16px 'Quicksand',sans-serif;padding:8px 10px;margin:2px 0;color-scheme:dark}
+.btn{min-height:46px;border:0;border-radius:10px;background:var(--gold);color:#2b1d02;font:700 16px 'Quicksand',sans-serif;padding:8px 16px}
+.btn.block{display:block;width:100%;margin-top:10px}
+.btn.alt{background:var(--card2);color:var(--tx);border:1px solid var(--line)}
+.btn.red{background:var(--red);color:#fff}
+.btn.sm{min-height:38px;font-size:13px;padding:4px 12px}
+.btn:disabled{opacity:.6}
+summary{font-weight:700;min-height:30px;cursor:pointer}
+ul{padding-left:18px;margin:6px 0}li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;margin-top:6px}
+th{text-align:right;color:var(--mu);font-weight:600;padding:4px 3px}
+td{text-align:right;padding:6px 3px;border-top:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+td input{min-height:36px;padding:4px;width:84px}
+.hit{color:var(--gold);font-weight:700}
+.pp{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block;background:#0a0e14;flex:none}
+.pp.md{width:52px;height:52px}
+.pp.xs{width:26px;height:26px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;flex:none}
+.big{font-family:'Mountains of Christmas',cursive;font-size:46px;color:var(--gold);line-height:1}
+.tree{width:54px;height:63px}
+.tl{animation:tw 1.8s ease-in-out infinite alternate}.tl:nth-of-type(even){animation-delay:.9s}
+@keyframes tw{from{opacity:.55}to{opacity:1}}
+.bar{position:relative;height:12px;background:var(--bg);border-radius:6px;overflow:hidden;margin:8px 0}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#e8912c,var(--gold))}
+.bar b{position:absolute;top:0;bottom:0;width:2px;background:var(--line)}
+.miles{font-size:12px;color:var(--mu)}.miles .got{color:var(--tx);font-weight:700}
+.scene{position:relative;border-radius:16px;padding:48px 6px 6px;margin:0 0 10px;overflow:hidden}
+.scene.night{background:linear-gradient(#050a18,#101d38 60%,#1c2c4a)}
+.scene.day{background:linear-gradient(#86b9e8,#c3def4 60%,#eef6fd);color:#14233d}
+.sky{position:absolute;right:8px;top:7px;min-height:34px;border-radius:17px;border:0;background:rgba(10,18,35,.65);color:#fff;font:700 12px 'Quicksand',sans-serif;padding:0 12px;z-index:2}
+.carol{position:absolute;left:10px;top:14px;font-size:12px;font-weight:700}
+.snow{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 90px 110px,#fff,transparent),radial-gradient(1.5px 1.5px at 150px 60px,#fff,transparent),radial-gradient(2px 2px at 60px 180px,#fff,transparent);background-size:180px 200px;animation:snow 9s linear infinite;opacity:.8}
+@keyframes snow{to{background-position:0 200px,0 200px,0 200px,0 200px}}
+@media (prefers-reduced-motion:reduce){.snow,.tl{animation:none}}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;position:relative}
+.hcard{display:block;min-width:0;text-align:left;background:rgba(8,14,28,.82);border:1px solid var(--line);border-radius:12px;padding:6px;color:var(--tx);font:500 13px 'Quicksand',sans-serif}
+.day .hcard{background:rgba(34,52,86,.9)}
+.hcard.sel{border-color:var(--gold)}
+.hcard.full{box-shadow:0 0 18px rgba(255,194,71,.8);border-color:var(--gold)}
+.house{width:100%;height:auto;display:block}
+.card>.house{max-width:300px;margin:6px auto}
+.roof{fill:#3a2740}.wall{fill:#263754}.door{fill:#4a2f23}.win{fill:#142033}
+.house.full .win{fill:#ffd873}
+.b.off{fill:none;stroke:#7d8bab;stroke-width:.9}
+.b.on{filter:drop-shadow(0 0 2.5px currentColor)}
+.b.dim{opacity:.3;filter:none}
+.star{fill:#fff}
+.hrow{display:flex;align-items:center;gap:5px;margin-top:3px}
+.who{font-weight:700;white-space:nowrap;display:flex;align-items:center}
+.who .dot{width:8px;height:8px;margin-right:4px}
+.pc{margin-left:auto;color:var(--gold);font-weight:700}
+.hname{font-family:'Mountains of Christmas',cursive;font-size:16px;line-height:1.1;margin-top:3px;min-height:35px}
+.detail{grid-column:1/-1;margin:0;color:var(--tx)}
+.key{display:flex;align-items:center;margin-top:5px;font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:13px}
+.legend>span{display:flex;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin:6px 0}
+.stats div{background:var(--bg);border-radius:10px;padding:7px 2px}
+.stats b{display:block;font-size:19px;color:var(--gold)}.stats span{font-size:11px;color:var(--mu)}
+#toast{position:fixed;left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom));border-radius:12px;padding:12px;font-weight:700;text-align:center;display:none;z-index:30}
+#toast.show{display:block}#toast.ok{background:#e9f7ee;color:#0d3b22}#toast.bad{background:#ffe3df;color:#6a130b}
+#admin{display:none;position:fixed;inset:0;background:var(--bg);overflow-y:auto;z-index:20;padding:max(12px,env(safe-area-inset-top)) 10px 90px}
+#admin.open{display:block}
 .admbox{max-width:560px;margin:0 auto}
-details{background:var(--sf);border:1px solid var(--ln);border-radius:12px;margin:0 0 10px;padding:0 10px}
-summary{min-height:46px;display:flex;align-items:center;font-weight:800;color:var(--gd);cursor:pointer}
-details[open]{padding-bottom:10px}
-.podium{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:10px 0}
-.podium .st{text-align:center;flex:1}
-.podium .blk{border-radius:10px 10px 0 0;background:var(--sf2);border:1px solid var(--gd);padding:6px 2px;font-family:'Fraunces';font-size:22px}
-@media(max-width:380px){.ttl{font-size:26px}.pp{width:96px;height:96px}}
+.admbox>.row{margin-bottom:10px}
+.tab{min-width:0;font-size:11px}.tab[hidden]{display:none}
+.help{position:absolute;left:8px;top:max(10px,env(safe-area-inset-top));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--mu);font:700 20px 'Quicksand',sans-serif}
+#badge{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:10px;background:var(--red);color:#fff;font:700 12px/20px 'Quicksand',sans-serif}
+#badge[hidden]{display:none}
+.center{text-align:center}.nowrap{white-space:nowrap}
+.door{border-top:1px solid var(--line);padding:10px 0}.door h4{margin:2px 0}.ico{font-size:26px}
+.tag{display:inline-block;border-radius:8px;padding:4px 10px;font-weight:700;font-size:13px;margin-top:8px}
+.tag.ok{background:#15412d;color:#bff0d3}.tag.wait{background:#3b2a12;color:var(--gold)}
+.link{display:block;background:none;border:0;color:var(--mu);text-decoration:underline;font:600 13px 'Quicksand',sans-serif;min-height:40px;padding:6px 0;text-align:left}
+.neigh{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.neigh button{display:flex;flex-direction:column;align-items:center;gap:3px;background:var(--card2);border:1px solid var(--line);border-radius:10px;color:var(--tx);font:700 12px 'Quicksand',sans-serif;padding:7px 2px}
+.neigh button:disabled{opacity:.4}.neigh small{font-weight:500;color:var(--mu);font-size:10px}
+.lawn{display:flex;align-items:flex-end;gap:8px;background:linear-gradient(#0a1428 65%,#cfe0f2 65%);border-radius:12px;padding:10px;margin:8px 0;min-height:130px}
+.lawn.lit{box-shadow:0 0 16px rgba(255,194,71,.7)}
+.lawn .snowman{width:74px;flex:none}.lawn .items{display:flex;flex-wrap:wrap;gap:4px;font-size:27px;align-self:flex-end;color:#14233d}
+.snowman{width:56px;flex:none}.sn{fill:#f4f8ff;stroke:#9fb3d1;stroke-width:1}
+.snowman .ghost{opacity:.14}
+.spots{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:8px}
+.spots div{aspect-ratio:1;border:1px dashed var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--mu)}
+.spots div.got{border-style:solid;border-color:var(--gold);font-size:22px}
+.cardtabs{display:flex;gap:6px;margin:8px 0}
+.cardtabs button{flex:1;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--tx);font:700 14px 'Quicksand',sans-serif}
+.cardtabs small{display:block;font-weight:500;color:var(--mu);font-size:11px}
+.cardtabs button.on{border-color:var(--gold);color:var(--gold)}.cardtabs button:disabled{opacity:.4}
+.bgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-bottom:10px}
+.bgrid button{aspect-ratio:3/4;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 10px/1.2 'Quicksand',sans-serif;padding:3px;overflow:hidden;overflow-wrap:anywhere}
+.bgrid button.on{background:#17533a;border-color:#2f9e6d}.bgrid button.line{background:#7a5810;border-color:var(--gold)}
+.bgrid button.pend{border:2px dashed var(--gold)}.bgrid button.rej{border-color:var(--red)}.bgrid button.sel{outline:2px solid #fff}
+.report{background:var(--bg);border-radius:10px;padding:10px;margin-top:8px;font-size:14px;user-select:text;-webkit-user-select:text}
+.report div{margin:4px 0}.report hr{border:0;border-top:1px solid var(--line)}
+.proof{display:block;max-width:100%;max-height:220px;border-radius:10px;margin:6px 0}
+.show .santa{position:absolute;top:16px;left:-130px;font-size:24px;white-space:nowrap;animation:fly 9s linear infinite;z-index:3;transform:scaleX(1)}
+@keyframes fly{to{transform:translateX(620px)}}
+.show .carol{top:auto;bottom:2px;position:relative;text-align:center;display:block;padding:6px}
+.title{opacity:0;animation:reveal .9s ease forwards}
+@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.santa{animation:none;left:10px}.title{animation:none;opacity:1}}
 </style>
 </head>
 <body>
 <header>
-  <div class="ttl"><span class="pie">🥧</span> PIE WARS</div>
-  <div class="sub">Marcos &amp; Muscles · Thanksgiving 2026</div>
-  <div class="teams" id="teamStrip"></div>
-  <button class="gear" aria-label="Admin" onclick="openAdmin()">⚙</button>
+  <h1>Light Up the Street</h1>
+  <div class="sub">Marcos &amp; Muscles · Christmas 2026</div>
+  <button class="help" aria-label="How to play" onclick="setTab('rules')">?</button>
+  <button class="gear" aria-label="Admin" onclick="openAdmin()">⚙<span id="badge" hidden></span></button>
 </header>
-<div id="cdbar" style="display:none"></div>
-<nav id="tabs">
-  <button class="tab" data-tab="bracket" onclick="setTab('bracket')">Bracket</button>
-  <button class="tab" data-tab="today" onclick="setTab('today')">Today</button>
-  <button class="tab" data-tab="pantry" onclick="setTab('pantry')">Pantry</button>
-  <button class="tab" data-tab="bingo" onclick="setTab('bingo')">Bingo</button>
-  <button class="tab" data-tab="teams" onclick="setTab('teams')">Teams</button>
-  <button class="tab" data-tab="log" onclick="setTab('log')">Log</button>
+<div id="banner" hidden></div>
+<main id="view"><div class="loader">Untangling the lights…</div></main>
+<nav>
+  <button class="tab" id="tab_street" data-tab="street" onclick="setTab('street')"><span>🏘️</span>Street</button>
+  <button class="tab" id="tab_today" data-tab="today" onclick="setTab('today')"><span>👟</span>Today</button>
+  <button class="tab" id="tab_yard" data-tab="yard" onclick="setTab('yard')"><span>⛄</span>Yard</button>
+  <button class="tab" id="tab_bingo" data-tab="bingo" onclick="setTab('bingo')"><span>🎯</span>Bingo</button>
+  <button class="tab" id="tab_report" data-tab="report" onclick="setTab('report')"><span>📰</span>Report</button>
+  <button class="tab" id="tab_finale" data-tab="finale" onclick="setTab('finale')"><span>🎅</span>Finale</button>
 </nav>
-<main id="view"><div class="loader">PREHEATING&hellip;</div></main>
-<div id="toast"></div>
-<div id="adminOverlay"><div class="admbox"><div id="adminBody"></div></div></div>
+<input type="file" id="filepick" accept="image/*" onchange="photoChosen(this)" hidden>
+<div id="toast" role="status"></div>
+<div id="admin"><div class="admbox" id="adminBody"></div></div>
 <script>
-/* PIE WARS ENGINE: pure logic, no DOM, no network.
-   Decisions (confirmed with Michael, Sat Nov 14 2026):
-   D1 w=0.85 (admin setting) | D2 rest = today or future, before steps entered | D3 every matchup +3
-   D4 bingo rows only + blackout | D5 personal 4-digit codes | D6 inventories + Shield public
-   D7 equal thirds | D8 store small bingo photos | D9 round closes on full entry or admin CLOSE ROUND
-   D10 baselines seeded from the 13th Floor averages, frozen at setup. */
+/* LIGHT UP THE STREET ENGINE: pure logic, no DOM, no network.
+   Derived on demand: own bulbs, house %, street %, spare bulbs earned.
+   Sticky (written once): house names, street milestones, spare placements.
+   Decisions (Dec 6 2026): rush stays 2x, brief defaults D1-D12, "Kim", Chris + Kim on Pacific time. */
 'use strict';
 const TZ='America/Chicago';
-const CHALLENGE_ID='pie-wars';
-const _fmt=new Intl.DateTimeFormat('en-US',{timeZone:TZ,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'});
-function chi(now){
-  const p={};
-  _fmt.formatToParts(now||new Date()).forEach(x=>{p[x.type]=x.value;});
+const PT='America/Los_Angeles';
+const CHALLENGE_ID='light-up-the-street';
+const MAX_STEPS=150000;
+
+const _fmts={};
+function zoned(now,tz){
+  tz=tz||TZ;
+  const f=_fmts[tz]||(_fmts[tz]=new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'}));
+  const p={};f.formatToParts(now||new Date()).forEach(x=>{p[x.type]=x.value;});
   return {date:p.year+'-'+p.month+'-'+p.day,h:(+p.hour)%24,m:+p.minute,s:+p.second};
 }
+function chi(now){return zoned(now,TZ);}
 function _pad(n){return String(n).padStart(2,'0');}
 function addDays(d,n){
   const [y,m,dd]=d.split('-').map(Number);
   const t=new Date(Date.UTC(y,m-1,dd)+n*864e5);
   return t.getUTCFullYear()+'-'+_pad(t.getUTCMonth()+1)+'-'+_pad(t.getUTCDate());
 }
-function dayDiff(a,b){
-  const pa=a.split('-').map(Number),pb=b.split('-').map(Number);
-  return Math.round((Date.UTC(pb[0],pb[1]-1,pb[2])-Date.UTC(pa[0],pa[1]-1,pa[2]))/864e5);
-}
 function dateRange(a,b){const out=[];for(let d=a;d<=b;d=addDays(d,1))out.push(d);return out;}
-function atOrAfter(now,date,hour){const c=chi(now);return c.date>date||(c.date===date&&c.h>=hour);}
-function fmtDay(d){const [,m,dd]=d.split('-').map(Number);return m+'/'+dd;}
+function fmtDay(d){
+  const [y,m,dd]=d.split('-').map(Number);
+  return ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][new Date(Date.UTC(y,m-1,dd)).getUTCDay()]+' '+m+'/'+dd;
+}
 
-/* ---------- constants ---------- */
-const PIDS=['michael','jordan','lauren','allen','chris','kaykay','meghan','shania'];
-const NAMES={michael:'Michael',jordan:'Jordan',lauren:'Lauren',allen:'Allen',chris:'Chris',kaykay:'KayKay',meghan:'Meghan',shania:'Shania'};
-const DEFAULT_PREV_AVG={shania:17789,allen:17146,michael:14245,jordan:12366,kaykay:11877,chris:11442,lauren:8461,meghan:6598};
-const PIE_BY_SEED=['Pumpkin','Pecan','Apple','Sweet Potato','Cherry','Key Lime','Chocolate Silk','Banana Cream'];
-const TYPES=['butter','steal','shield'];
-const MATCH_LABEL={qf1:'Quarterfinal',qf2:'Quarterfinal',qf3:'Quarterfinal',qf4:'Quarterfinal',sfw1:'Semifinal',sfw2:'Semifinal',sfc1:'Consolation semi',sfc2:'Consolation semi',final:'Championship',third:'3rd place',fifth:'5th place',seventh:'7th place'};
-const MAX_STEPS=150000;
+/* ---------- roster (order = color order) ---------- */
+const PIDS=['lauren','kaykay','jordan','shania','chris','meghan','michael','allen'];
+const NAMES={lauren:'Lauren',kaykay:'Kim',jordan:'Jordan',shania:'Shania',chris:'Chris',meghan:'Meghan',michael:'Michael',allen:'Allen'};
+const YEARLY_AVG={shania:15020,michael:13393,chris:12688,kaykay:11620,allen:11595,jordan:10556,meghan:6484,lauren:6154};
+const COLORS=[['Blue','#0072B2'],['Sky blue','#56B4E9'],['Bluish green','#009E73'],['Vermillion','#D55E00'],['Pink','#CC79A7'],['Violet','#8E6CEF'],['Snow white','#F5F5F5'],['Silver','#B8C4CE']];
+const PACIFIC=['chris','kaykay'];
+
+const LEVELS=[0,25,50,75,100];
+const NAME_POOLS={
+  0:['The One Strand Shack','Still Up From Last Year','Bare Branch Bungalow','The Extension Cord Hut','Plain Porch','The Dark Horse','Ladder Accident Lodge','The House That Forgot'],
+  25:['Clearance Aisle Cottage','Cocoa Cabin','The Half-Hung Hovel','Blinky Bungalow','Silver Bells House','The Fireside','Tinsel Tenement','Garage Sale Glow'],
+  50:['Tangle Town','The Gingerbread Cottage','Hearth & Holly','The Wreath Retreat','Evergreen Estate','Twinkle Terrace','Garland Grove','Candy Cane Cabin'],
+  75:['The Inflatable Estate','The Garland Grand','The Snow Globe','Power Bill Palace','Mistletoe Manor','The North Pole Annex','Jingle Junction','The Sleigh Stop'],
+  100:['Blinding Lights Manor','The White Lights Villa','Visible From Space','The Griswold Place',"Santa's Landing Strip",'Airport Runway Estates','The Neighborhood Legend','Christmas Central']
+};
+const MILESTONES={25:'The street tree lights up',50:'Snow starts falling',75:'Carolers come by',100:'Santa flies over on Christmas Eve'};
+
+/* ---------- numbers ---------- */
+function groupAvgOf(avg){return Math.round(PIDS.reduce((t,p)=>t+avg[p],0)/PIDS.length/10)*10;}
+function goalOf(avg,group){return Math.round((avg+group)/2/10)*10;}
+function perBulbOf(goal){return Math.round(goal/7/50)*50;}
+function spareRateOf(goal){return Math.round(goal/5/50)*50;}
 
 function defConfig(){
-  return {start:'2026-11-14',end:'2026-11-26',w:0.85,mult:2,cap:150,floor:0,butter:1.25,steal:15,restDays:1,
-    roundDates:null,drawWeights:{butter:1,steal:1,shield:1},teamA:'Feast Mode'};
+  return {start:'2026-12-07',end:'2026-12-23',houseBulbs:100,neighborCap:25,overCap:3,
+    rushStart:'2026-12-21',rushEnd:'2026-12-23',rushMult:2,deadlineDate:'2026-12-24',deadlineHour:12,
+    swapTokens:2,piecesPerLine:2,shop:{wreath:3,candy:5,reindeer:8,inflatable:10},autoApprove:true,autoApproveHours:48,
+    forecastDate:'2026-12-17',stormDate:'2026-12-20',stormHour:12,stormGoal:80,stormDamage:2,finaleHour:19,launchDate:null};
 }
-function seedsFrom(prevAvg){
-  const order=[...PIDS].sort((a,b)=>(prevAvg[b]-prevAvg[a])||(PIDS.indexOf(a)-PIDS.indexOf(b)));
-  const seed={};order.forEach((p,i)=>{seed[p]=i+1;});return seed;
+function makeSetup(avg,start){
+  avg=Object.assign({},avg||YEARLY_AVG);
+  const group=groupAvgOf(avg),goal={},spareRate={},stepsPerBulbFrom={},tz={},color={};
+  PIDS.forEach((p,i)=>{
+    goal[p]=goalOf(avg[p],group);spareRate[p]=spareRateOf(goal[p]);
+    stepsPerBulbFrom[p]={};stepsPerBulbFrom[p][start]=perBulbOf(goal[p]);
+    tz[p]=PACIFIC.includes(p)?PT:TZ;color[p]=COLORS[i][1];
+  });
+  return {yearlyAvg:avg,groupAvg:group,goal,spareRate,stepsPerBulbFrom,tz,color,roster:PIDS.slice()};
 }
-function groupAvg(prevAvg){return Math.round(PIDS.reduce((t,p)=>t+prevAvg[p],0)/PIDS.length);}
-function baselinesFrom(prevAvg,w){
-  const g=groupAvg(prevAvg),b={};
-  PIDS.forEach(p=>{b[p]=Math.round(w*prevAvg[p]+(1-w)*g);});return b;
-}
-function makeSetup(prevAvg,w){
-  prevAvg=Object.assign({},prevAvg||DEFAULT_PREV_AVG);
-  const seed=seedsFrom(prevAvg),team={},pie={};
-  PIDS.forEach(p=>{team[p]=[1,4,6,7].includes(seed[p])?'A':'B';pie[p]=PIE_BY_SEED[seed[p]-1];});
-  return {prevAvg,group:groupAvg(prevAvg),w,baseline:baselinesFrom(prevAvg,w),seed,team,
-    teamNames:{A:'Feast Mode',B:'Sweat Potatoes'},pieNames:pie};
-}
-
-/* ---------- bingo card (data, editable in admin). FREE sits in the center (index 12). ---------- */
-function defSquares(){
-  const T=[
-    ['Walk with a kid or a pet','photo'],['A day at 120% of your baseline','auto',{kind:'pct',min:120}],['Sunset walk','photo'],
-    ['Walk in the rain','photo'],['New route','photo'],['30-minute workout','photo'],
-    ['3 days in a row at or above baseline','auto',{kind:'streak',days:3,min:100}],
-    ['Walk before 7am (tracker screenshot)','photo'],
-    ['Bounce back: 100% the day after a day under 90%','auto',{kind:'bounce'}],
-    ['Walk with a family member','photo'],['Call someone you have not talked to in a month','honor'],
-    ['Stairs instead of the elevator all day','honor'],
-    ['FREE','free'],
-    ['Take a pie to someone, walking','photo'],['Park far away on purpose','honor'],
-    ['A day at 150% of your baseline','auto',{kind:'pct',min:150}],
-    ['Two days in a row at 110% of baseline','auto',{kind:'streak',days:2,min:110}],
-    ['Turkey, squirrel or deer sighting','photo'],['Walk in a different park','photo'],
-    ['Walk while listening to a full podcast episode','honor'],
-    ['Match your best day so far within 5%','auto',{kind:'bestmatch',tol:5}],
-    ['Hit baseline on a power-up day','auto',{kind:'powerday'}],
-    ['Walk after dinner','photo'],['Pick up trash on a walk','photo'],
-    ['Thanksgiving morning walk (claimable Nov 26)','photo',null,'2026-11-26']
-  ];
-  return T.map((t,i)=>({id:i,text:t[0],type:t[1],rule:t[2]||null,minDate:t[3]||null}));
-}
-
 function defState(){
   const players={};PIDS.forEach(p=>{players[p]={steps:{},code:'1111'};});
-  return {version:1,challenge:CHALLENGE_ID,epoch:'e'+Date.now().toString(36),config:defConfig(),players,entryAt:{},
-    setup:makeSetup(DEFAULT_PREV_AVG,0.85),rest:{},plays:[],awards:[],goals:{},rounds:{},hold:{},coin:{},
-    bingo:{squares:defSquares(),claims:{}},history:[],lastBackupAt:null};
+  const config=defConfig();
+  return {version:1,challenge:CHALLENGE_ID,epoch:'e'+Date.now().toString(36),config,setup:makeSetup(YEARLY_AVG,config.start),
+    players,entryAt:{},spare:[],doors:{},decor:{},names:{},bingo:{cards:{},claims:{},duels:{}},snowman:{},daily:{},
+    storm:null,milestones:{},finale:null,history:[],lastBackupAt:null};
 }
 function clone(o){return JSON.parse(JSON.stringify(o));}
 function ensureShape(s){
-  const d=defState();
-  s=s||{};
+  const d=defState();s=s||{};
   s.version=s.version||1;s.challenge=CHALLENGE_ID;s.epoch=s.epoch||d.epoch;
   s.config=Object.assign(defConfig(),s.config||{});
-  s.config.drawWeights=Object.assign({butter:1,steal:1,shield:1},s.config.drawWeights||{});
   s.setup=s.setup||d.setup;
   s.players=s.players||{};
   PIDS.forEach(p=>{const q=s.players[p]=s.players[p]||{};q.steps=q.steps||{};q.code=q.code||'1111';});
-  ['entryAt','rest','goals','rounds','hold','coin'].forEach(k=>{s[k]=s[k]||{};});
-  ['plays','awards','history'].forEach(k=>{s[k]=s[k]||[];});
-  s.bingo=s.bingo||{};s.bingo.squares=s.bingo.squares||defSquares();s.bingo.claims=s.bingo.claims||{};
+  ['entryAt','doors','decor','names','snowman','daily','milestones'].forEach(k=>{s[k]=s[k]||{};});
+  ['spare','history'].forEach(k=>{s[k]=s[k]||[];});
+  s.bingo=s.bingo||{};['cards','claims','duels'].forEach(k=>{s.bingo[k]=s.bingo[k]||{};});
+  if(s.storm===undefined)s.storm=null;if(s.finale===undefined)s.finale=null;
   s.lastBackupAt=s.lastBackupAt||null;
   return s;
 }
@@ -221,118 +255,94 @@ function hist(S,who,what,now){
   if(S.history.length>500)S.history.splice(0,S.history.length-500);
 }
 
-/* ---------- rounds ---------- */
-function roundSplit(n){const base=Math.floor(n/3),rem=n%3;return [base,base+(rem>=2?1:0),base+(rem>=1?1:0)];}
-function roundDates(S){
-  const c=S.config;
-  if(Array.isArray(c.roundDates)&&c.roundDates.length===3)return c.roundDates.map(r=>[r[0],r[1]]);
-  const n=dayDiff(c.start,c.end)+1,L=roundSplit(n),out=[];let s=c.start;
-  L.forEach(len=>{out.push([s,addDays(s,len-1)]);s=addDays(s,len);});
-  return out;
+/* ---------- bulbs (all derived) ---------- */
+function perBulbOn(S,pid,date){
+  const m=S.setup.stepsPerBulbFrom[pid],keys=Object.keys(m).sort();
+  let v=m[keys[0]];
+  keys.forEach(k=>{if(k<=date)v=m[k];});
+  return v;
 }
-function roundIndex(S,date){
-  const R=roundDates(S);
-  for(let i=0;i<3;i++)if(date>=R[i][0]&&date<=R[i][1])return i+1;
-  return 0;
+function multOn(S,date){const c=S.config;return date>=c.rushStart&&date<=c.rushEnd?c.rushMult:1;}
+function overSpares(S,pid,steps){
+  const over=steps-S.setup.goal[pid];
+  return over>0?Math.min(S.config.overCap,Math.floor(over/S.setup.spareRate[pid])):0;
 }
-function roundDateList(S,r){const R=roundDates(S)[r-1];return dateRange(R[0],R[1]);}
-function isClosedDate(S,date){const r=roundIndex(S,date);return !!(r&&S.rounds[r]);}
-function seedList(S){return [...PIDS].sort((a,b)=>S.setup.seed[a]-S.setup.seed[b]);}
-
-function matchupsForRound(S,r){
-  if(r===1){
-    const q=seedList(S);
-    return [['qf1',q[0],q[7]],['qf2',q[1],q[6]],['qf3',q[2],q[5]],['qf4',q[3],q[4]]].map(m=>({id:m[0],bracket:m[0].slice(0,2)==='qf'?'W':'W',a:m[1],b:m[2]}));
-  }
-  const prev=S.rounds[r-1];
-  if(!prev)return null;
-  const M={};prev.matches.forEach(m=>{M[m.id]=m;});
-  const need=r===2?['qf1','qf2','qf3','qf4']:['sfw1','sfw2','sfc1','sfc2'];
-  if(!need.every(id=>M[id]&&M[id].winner))return null;
-  const W=id=>M[id].winner,L=id=>M[id].winner===M[id].a?M[id].b:M[id].a;
-  if(r===2)return [
-    {id:'sfw1',bracket:'W',a:W('qf1'),b:W('qf4')},{id:'sfw2',bracket:'W',a:W('qf2'),b:W('qf3')},
-    {id:'sfc1',bracket:'C',a:L('qf1'),b:L('qf4')},{id:'sfc2',bracket:'C',a:L('qf2'),b:L('qf3')}];
-  return [
-    {id:'final',bracket:'W',a:W('sfw1'),b:W('sfw2'),place:1},{id:'third',bracket:'W',a:L('sfw1'),b:L('sfw2'),place:3},
-    {id:'fifth',bracket:'C',a:W('sfc1'),b:W('sfc2'),place:5},{id:'seventh',bracket:'C',a:L('sfc1'),b:L('sfc2'),place:7}];
-}
-function opponentOf(S,pid,date){
-  const r=roundIndex(S,date);if(!r)return null;
-  const ms=S.rounds[r]?S.rounds[r].matches:matchupsForRound(S,r);
-  if(!ms)return null;
-  const m=ms.find(x=>x.a===pid||x.b===pid);
-  return m?(m.a===pid?m.b:m.a):null;
-}
-
-/* ---------- plays, awards, inventory ---------- */
-function restHit(S,p){return S.rest[p.pid]===p.date||(p.type==='steal'&&p.target&&S.rest[p.target]===p.date);}
-// a play "counts" (is spent and has effect) when it is ok, not voided, and no rest day cancels it
-function playEffective(S,p){return p.status==='ok'&&!restHit(S,p);}
-// a play is "spent" (uses up the item): effective plays, plus blocked steals (unless the stealer rested)
-function playSpent(S,p){
-  if(p.status==='ok')return !restHit(S,p);
-  if(p.status==='blocked')return S.rest[p.pid]!==p.date;
-  return false;
-}
-function awardType(a){return a.voided?null:a.type;}
-function inventory(S,pid){
-  const inv={butter:0,steal:0,shield:0};
-  S.awards.forEach(a=>{if(a.pid===pid&&!a.voided&&a.type&&inv[a.type]!=null)inv[a.type]++;});
-  S.plays.forEach(p=>{
-    if(p.pid===pid&&playSpent(S,p)&&inv[p.type]!=null)inv[p.type]--;
-    if(p.status==='blocked'&&p.target===pid&&S.rest[p.pid]!==p.date)inv.shield--;   // a blocked steal consumed this Shield
+// walks the days in order; the leftover STEPS carry forward, so a later change to steps-per-bulb never rewrites history
+function dayLedger(S,pid){
+  let carry=0,raw=0;const days=[];
+  dateRange(S.config.start,S.config.end).forEach(d=>{
+    const steps=S.players[pid].steps[d];
+    if(steps==null)return;
+    const per=perBulbOn(S,pid,d);
+    carry+=steps;
+    const whole=Math.floor(carry/per);carry-=whole*per;
+    const bulbs=whole*multOn(S,d);raw+=bulbs;
+    days.push({date:d,steps,per,bulbs,over:overSpares(S,pid,steps),goalPct:steps/S.setup.goal[pid]*100});
   });
-  TYPES.forEach(t=>{if(inv[t]<0)inv[t]=0;});
-  return inv;
+  return {days,raw,carry};
 }
-function pendingChoices(S,pid){return S.awards.filter(a=>a.pid===pid&&a.choice&&!a.type&&!a.voided);}
-function playOn(S,pid,date){return S.plays.find(p=>p.pid===pid&&p.date===date&&playSpent(S,p))||null;}
-
-function playPowerup(S,pid,type,date,now){
-  if(type!=='butter'&&type!=='steal')throw new Error('Only Extra Butter and Steal a Slice can be played.');
-  const today=chi(now).date;
-  if(!(today<date))throw new Error('Power-ups must be played before the day they apply to begins.');
-  if(date<S.config.start||date>S.config.end)throw new Error('That date is outside the challenge.');
-  if(isClosedDate(S,date))throw new Error('That round is closed.');
-  if(S.rest[pid]===date)throw new Error('That is your rest day.');
-  if(playOn(S,pid,date))throw new Error('You already played a power-up for '+fmtDay(date)+'.');
-  if(inventory(S,pid)[type]<1)throw new Error('You do not have that power-up.');
-  const play={id:'play-'+pid+'-'+date+'-'+type+'-'+(S.plays.length+1),pid,type,date,target:null,at:now.toISOString(),status:'ok'};
-  if(type==='steal'){
-    const opp=opponentOf(S,pid,date);
-    if(!opp)throw new Error('Your opponent for '+fmtDay(date)+' is not known yet.');
-    if(S.rest[opp]===date)throw new Error(NAMES[opp]+' is resting that day.');
-    play.target=opp;
-    if(inventory(S,opp).shield>0){play.status='blocked';}
+function helpersOf(S,pid){
+  const by={};let total=0;
+  S.spare.forEach(e=>{if(e.to===pid){by[e.from]=(by[e.from]||0)+1;total++;}});
+  return {by,total};
+}
+function house(S,pid){
+  const L=dayLedger(S,pid),H=helpersOf(S,pid),cap=S.config.houseBulbs;
+  const neighbor=Math.min(H.total,cap),space=cap-neighbor;
+  let have=L.raw,extra=0,dim=0;
+  const hurt=S.storm&&S.storm.hit?S.storm.base[pid]:null;
+  if(hurt){
+    // the storm takes bulbs off the lit ones; the next own bulbs relight them first
+    const since=L.raw-hurt.raw;
+    have=Math.max(0,hurt.own-hurt.damage+since);extra=hurt.overflow;
+    dim=Math.max(0,hurt.damage-Math.max(0,since));
   }
-  S.plays.push(play);
-  hist(S,pid,(play.status==='blocked'?'STEAL BLOCKED by Shield':'play '+type)+' for '+date+(play.target?' vs '+play.target:''),now);
-  return play;
+  const own=Math.min(have,space);                   // neighbor bulbs stay put, own bulbs fill the rest
+  const overflow=have-own+extra;                    // extra own bulbs become spares (no daily cap on these)
+  const lit=Math.min(cap,own+neighbor);
+  const over=L.days.reduce((t,d)=>t+d.over,0);
+  const used=S.spare.reduce((t,e)=>e.from===pid?t+(e.cost||1):t,0);
+  const per=perBulbOn(S,pid,nextEntryDate(S,pid));
+  return {pid,own,neighbor,helpers:H.by,overflow,dim:Math.min(dim,cap-lit),lit,pct:lit/cap*100,days:L.days,carry:L.carry,
+    toNext:Math.max(0,per-L.carry),per,spareEarned:over+overflow,spareInHand:Math.max(0,over+overflow-used),
+    star:S.spare.some(e=>e.from===pid&&PIDS.includes(e.to))};
 }
-function voidPlay(S,id,now){
-  const p=S.plays.find(x=>x.id===id);if(!p)throw new Error('Play not found.');
-  if(p.status==='void')throw new Error('Already voided.');
-  p.status='void';hist(S,'admin','void play '+id,now);return p;
+function nextEntryDate(S,pid){
+  const ds=dateRange(S.config.start,S.config.end);
+  return ds.find(d=>S.players[pid].steps[d]==null)||S.config.end;
+}
+function street(S){
+  const houses=PIDS.map(p=>house(S,p));
+  const lit=houses.reduce((t,h)=>t+h.lit,0),total=S.config.houseBulbs*PIDS.length;
+  return {houses,lit,total,pct:lit/total*100};
 }
 
-/* ---------- logging steps & rest ---------- */
+/* ---------- step entry ---------- */
+function deadlinePassed(S,now){
+  const c=chi(now);
+  return c.date>S.config.deadlineDate||(c.date===S.config.deadlineDate&&c.h>=S.config.deadlineHour);
+}
+function playerToday(S,pid,now){return zoned(now,S.setup.tz[pid]).date;}
+function openDates(S,pid,now){
+  if(deadlinePassed(S,now))return [];
+  const y=addDays(playerToday(S,pid,now),-1),end=y<S.config.end?y:S.config.end;
+  return end<S.config.start?[]:dateRange(S.config.start,end);
+}
 function logError(S,pid,date,steps,now,admin){
   if(!PIDS.includes(pid))return 'Choose your name.';
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date||''))return 'Choose a date.';
-  if(date<S.config.start||date>S.config.end)return 'That date is outside the challenge ('+fmtDay(S.config.start)+' to '+fmtDay(S.config.end)+').';
-  if(!admin&&date>=chi(now).date)return 'Steps can only be entered for days before today.';
-  if(isClosedDate(S,date))return 'This round is closed. Ask Michael to reopen it.';
-  if(S.rest[pid]===date)return 'That is '+NAMES[pid]+'\'s rest day. No steps to enter.';
+  if(date<S.config.start||date>S.config.end)return 'That date is outside the challenge.';
+  if(!admin&&deadlinePassed(S,now))return 'Step entry closed at noon Central on Christmas Eve.';
+  if(!admin&&date>=playerToday(S,pid,now))return 'Steps can only be entered for days before today.';
   if(typeof steps!=='number'||!isFinite(steps)||steps%1!==0)return 'Enter a whole number of steps.';
   if(steps<0||steps>MAX_STEPS)return 'Steps must be between 0 and '+MAX_STEPS.toLocaleString('en-US')+'.';
   return null;
 }
 function stepWarnings(S,pid,date,steps){
-  const w=[],avg=S.setup.prevAvg[pid];
-  if(steps>avg*2.5)w.push('That is more than 2.5x '+NAMES[pid]+'\'s usual ('+Math.round(avg).toLocaleString('en-US')+').');
-  if(steps<avg*0.3)w.push('That is under 30% of '+NAMES[pid]+'\'s usual ('+Math.round(avg).toLocaleString('en-US')+').');
-  PIDS.forEach(o=>{if(o!==pid&&steps>0&&S.players[o].steps[date]===steps)w.push('That exactly matches '+NAMES[o]+'\'s total for '+fmtDay(date)+'.');});
+  const w=[],avg=S.setup.yearlyAvg[pid],u=Math.round(avg).toLocaleString('en-US');
+  if(steps>avg*2.5)w.push('That is more than 2.5x '+NAMES[pid]+"'s usual ("+u+').');
+  if(steps<avg*0.3)w.push('That is under 30% of '+NAMES[pid]+"'s usual ("+u+'). Has your tracker synced?');
+  PIDS.forEach(o=>{if(o!==pid&&steps>0&&S.players[o].steps[date]===steps)w.push('That exactly matches '+NAMES[o]+"'s total for "+fmtDay(date)+'.');});
   return w;
 }
 function logSteps(S,pid,date,steps,now,opts){
@@ -341,416 +351,471 @@ function logSteps(S,pid,date,steps,now,opts){
   const had=S.players[pid].steps[date];
   S.players[pid].steps[date]=steps;
   S.entryAt[pid]=S.entryAt[pid]||{};
-  if(!S.entryAt[pid][date])S.entryAt[pid][date]=now.toISOString();   // edits keep the first timestamp
+  if(!S.entryAt[pid][date])S.entryAt[pid][date]=now.toISOString();
+  if(S.daily[date])S.daily[date].top3=rankDay(S,date).slice(0,3);      // a corrected entry corrects that day's results
   hist(S,opts.admin?'admin':pid,(had==null?'log ':'edit ')+pid+' '+date+' = '+steps+(had!=null?' (was '+had+')':''),now);
 }
 function clearSteps(S,pid,date,now){
-  if(isClosedDate(S,date))throw new Error('This round is closed. Ask Michael to reopen it.');
   delete S.players[pid].steps[date];if(S.entryAt[pid])delete S.entryAt[pid][date];
   hist(S,'admin','clear '+pid+' '+date,now);
 }
-function claimRest(S,pid,date,now,opts){
-  opts=opts||{};
-  const today=chi(now).date;
-  if(date<S.config.start||date>S.config.end)throw new Error('That date is outside the challenge.');
-  if(!opts.admin&&date<today)throw new Error('A rest day must be today or a future date.');
-  if(isClosedDate(S,date))throw new Error('That round is closed.');
-  if(S.players[pid].steps[date]!=null)throw new Error('Steps are already entered for '+fmtDay(date)+'. The rest day is locked.');
-  if(S.rest[pid]&&!opts.admin)throw new Error('You already used your rest day ('+fmtDay(S.rest[pid])+').');
-  S.rest[pid]=date;
-  hist(S,opts.admin?'admin':pid,'rest day '+pid+' '+date,now);
-  return date;
-}
-function clearRest(S,pid,now){delete S.rest[pid];hist(S,'admin','clear rest '+pid,now);}
+function anySteps(S){return PIDS.some(p=>Object.keys(S.players[p].steps).length);}
 
-/* ---------- daily scoring (derived, never stored) ---------- */
-function baseScore(S,pct){
-  const c=S.config;
-  return pct>=100?pct:100-c.mult*(100-pct);
+/* ---------- setup changes ---------- */
+// averages and goals are frozen once the first steps are in (D6)
+function setAverages(S,avg,now){
+  if(anySteps(S))throw new Error('Averages and goals are frozen once steps have been entered.');
+  const keep=S.setup,n=makeSetup(avg,S.config.start);
+  n.tz=keep.tz;n.color=keep.color;S.setup=n;
+  hist(S,'admin','averages saved',now);
 }
-function dayScores(S,date,fill){
-  const c=S.config,out={};
+function setPerBulb(S,pid,from,value,now){
+  if(!(value>=100&&value<=10000&&value%1===0))throw new Error('Steps per bulb must be a whole number from 100 to 10,000.');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(from)||from<S.config.start||from>S.config.end)throw new Error('Pick a date inside the challenge.');
+  const m=S.setup.stepsPerBulbFrom[pid];
+  Object.keys(m).forEach(k=>{if(k>from)delete m[k];});
+  m[from]=value;
+  hist(S,'admin','steps per bulb '+pid+' '+value+' from '+from,now);
+}
+
+/* ---------- seeded random (a reload never re-rolls anything) ---------- */
+function seedInt(str){
+  let h=2166136261;
+  for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}
+  h^=h>>>15;h=Math.imul(h,2246822507);h^=h>>>13;
+  return h>>>0;
+}
+function namesOf(S,pid){return S.names[pid]||[];}
+function houseName(S,pid){const l=namesOf(S,pid);return l.length?l[l.length-1].name:'';}
+function assignName(S,pid,level,now){
+  const taken={};PIDS.forEach(p=>namesOf(S,p).forEach(n=>{taken[n.name]=1;}));
+  let free=NAME_POOLS[level].filter(n=>!taken[n]);
+  if(!free.length)free=NAME_POOLS[level];
+  const name=free[seedInt(S.epoch+'|'+pid+'|'+level)%free.length];
+  (S.names[pid]=S.names[pid]||[]).push({level,name,at:now.toISOString()});
+  return name;
+}
+// admin only: after a typo is fixed, take back levels the house never really reached
+function redrawLevels(S,pid,now){
+  const p=house(S,pid).pct;
+  S.names[pid]=namesOf(S,pid).filter(n=>n.level<=p);
+  const sp=street(S).pct;
+  Object.keys(S.milestones).forEach(m=>{if(+m>sp)delete S.milestones[m];});
+  hist(S,'admin','undo levels '+pid,now);
+}
+
+/* ---------- maintain: the single idempotent writer ---------- */
+function levelsAndMilestones(S,now){
+  let changed=false;
   PIDS.forEach(pid=>{
-    if(S.rest[pid]===date){out[pid]={rest:true};return;}
-    let st=S.players[pid].steps[date];
-    if(st==null){if(!fill){out[pid]={pending:true};return;}st=0;}
-    const base=S.setup.baseline[pid],pct=st/base*100;
-    let s=baseScore(S,pct);
-    const butter=S.plays.some(p=>p.pid===pid&&p.date===date&&p.type==='butter'&&playEffective(S,p));
-    if(butter)s*=c.butter;
-    out[pid]={steps:st,pct,butter,pre:s,raw:s,gain:0,loss:0,steal:null,missing:S.players[pid].steps[date]==null};
+    const p=house(S,pid).pct,have={};namesOf(S,pid).forEach(n=>{have[n.level]=1;});
+    LEVELS.forEach(level=>{if(p>=level&&!have[level]){assignName(S,pid,level,now);changed=true;}});
   });
-  S.plays.forEach(p=>{
-    if(p.type!=='steal'||p.date!==date||!playEffective(S,p))return;
-    const A=out[p.pid],B=out[p.target];
-    if(!A||!B||A.rest||B.rest)return;
-    if(A.pending)return;
-    const amt=B.pending?0:(c.steal/100)*Math.max(0,B.pre);
-    A.gain+=amt;A.steal=p.target;
-    if(!B.pending)B.loss+=amt;
-    if(B.pending)A.partial=true;
-  });
-  PIDS.forEach(pid=>{
-    const o=out[pid];if(o.rest||o.pending)return;
-    o.raw=o.pre+o.gain-o.loss;
-    o.final=Math.min(c.cap,Math.max(c.floor,o.raw));
-  });
-  return out;
+  const sp=street(S).pct;
+  Object.keys(MILESTONES).forEach(m=>{if(sp>=+m&&!S.milestones[m]){S.milestones[m]=now.toISOString();changed=true;}});
+  return changed;
 }
-function roundStats(S,r,pid,fill){
-  const dates=roundDateList(S,r);let sum=0,n=0,raw=0,best=-1,entered=0;
-  dates.forEach(d=>{
-    const o=dayScores(S,d,fill)[pid];
-    if(o.rest||o.pending)return;
-    sum+=o.final;n++;raw+=o.steps;entered++;if(o.final>best)best=o.final;
-  });
-  return {avg:n?sum/n:0,n,raw,best:best<0?0:best,sum};
-}
-function roundComplete(S,r){
-  const dates=roundDateList(S,r);
-  return PIDS.every(pid=>dates.every(d=>S.rest[pid]===d||S.players[pid].steps[d]!=null));
-}
-function missingFor(S,date){return PIDS.filter(p=>S.rest[p]!==date&&S.players[p].steps[date]==null);}
-const r2=x=>Math.round(x*100);
-
-function decideMatch(S,r,m,fill){
-  const A=roundStats(S,r,m.a,fill),B=roundStats(S,r,m.b,fill);
-  let winner=null,how='avg';
-  if(r2(A.avg)!==r2(B.avg))winner=A.avg>B.avg?m.a:m.b;
-  else if(A.raw!==B.raw){winner=A.raw>B.raw?m.a:m.b;how='raw steps';}
-  else if(r2(A.best)!==r2(B.best)){winner=A.best>B.best?m.a:m.b;how='best day';}
-  else{const c=S.coin[r+':'+m.id];if(c===m.a||c===m.b){winner=c;how='coin flip';}}
-  return {id:m.id,bracket:m.bracket,place:m.place||null,a:m.a,b:m.b,aAvg:A.avg,bAvg:B.avg,aRaw:A.raw,bRaw:B.raw,winner,how};
-}
-function closeRound(S,r,now,forced){
-  if(S.rounds[r])return 'closed';
-  if(r>1&&!S.rounds[r-1])return 'wait';
-  if(S.hold[r]&&!forced)return 'hold';
-  const R=roundDates(S)[r-1];
-  if(!forced&&!(chi(now).date>R[1]))return 'early';
-  if(!forced&&!roundComplete(S,r))return 'incomplete';
-  const ms=matchupsForRound(S,r);if(!ms)return 'wait';
-  const res=ms.map(m=>decideMatch(S,r,m,true));
-  if(res.some(m=>!m.winner))return 'tie';
-  S.rounds[r]={closedAt:now.toISOString(),forced:!!forced,matches:res};
-  delete S.hold[r];
-  hist(S,forced?'admin':'auto','close round '+r+(forced?' (forced)':''),now);
-  return 'ok';
-}
-function reopenRound(S,r,now){
-  if(!S.rounds[r])throw new Error('Round '+r+' is not closed.');
-  for(let i=r;i<=3;i++)delete S.rounds[i];
-  S.hold[r]=true;
-  hist(S,'admin','REOPEN round '+r+' (later rounds deleted, held)',now);
-}
-function releaseHold(S,r,now){delete S.hold[r];hist(S,'admin','release hold round '+r,now);}
-function setCoin(S,r,matchId,pid,now){S.coin[r+':'+matchId]=pid;hist(S,'admin','coin flip '+r+':'+matchId+' -> '+pid,now);}
-
-function placements(S){
-  if(!S.rounds[3])return null;
-  const out={};
-  S.rounds[3].matches.forEach(m=>{const l=m.winner===m.a?m.b:m.a;out[m.winner]=m.place;out[l]=m.place+1;});
-  return out;
-}
-function currentRound(S,now){
-  for(let r=1;r<=3;r++)if(!S.rounds[r])return r;
-  return 4;
-}
-
-/* ---------- teams ---------- */
-function teamEvents(S){
-  const ev=[],T=S.setup.team;
-  for(let r=1;r<=3;r++){
-    if(!S.rounds[r])continue;
-    S.rounds[r].matches.forEach(m=>{
-      ev.push({team:T[m.winner],pts:3,what:NAMES[m.winner]+' won '+MATCH_LABEL[m.id].toLowerCase(),at:S.rounds[r].closedAt,pid:m.winner});
-      if(m.id==='final')ev.push({team:T[m.winner],pts:5,what:NAMES[m.winner]+' won the championship',at:S.rounds[r].closedAt,pid:m.winner});
-    });
-  }
-  PIDS.forEach(pid=>{
-    const b=bingoState(S,pid);
-    b.rowsDone.forEach(rw=>ev.push({team:T[pid],pts:1,what:NAMES[pid]+' bingo row '+(rw+1),at:null,pid}));
-    if(b.blackout)ev.push({team:T[pid],pts:3,what:NAMES[pid]+' BLACKOUT',at:null,pid});
-  });
-  return ev;
-}
-function teamTotals(S){
-  const t={A:0,B:0};teamEvents(S).forEach(e=>{t[e.team]+=e.pts;});return t;
-}
-function teamTiebreak(S){
-  const t={A:0,B:0};
-  for(let r=1;r<=3;r++)if(S.rounds[r])S.rounds[r].matches.forEach(m=>{t[S.setup.team[m.a]]+=m.aAvg;t[S.setup.team[m.b]]+=m.bAvg;});
-  return t;
-}
-function teamLeader(S){
-  const t=teamTotals(S);if(t.A!==t.B)return t.A>t.B?'A':'B';
-  const k=teamTiebreak(S);if(r2(k.A)!==r2(k.B))return k.A>k.B?'A':'B';
-  return null;
-}
-
-/* ---------- goals ---------- */
-function prevEntered(S,pid,date){
-  const pd=addDays(date,-1);
-  if(pd<S.config.start||S.rest[pid]===pd)return null;
-  const v=S.players[pid].steps[pd];return v==null?null:v;
-}
-function entryMs(S,pid,date){const t=(S.entryAt[pid]||{})[date];return t?Date.parse(t):8.64e15;}
-const GOALS=[
-  /* retired: kept only so goals already revealed or resolved still display and score. Never picked for new days. */
-  {id:1,retired:true,name:'Closest to exactly 12,345 steps',key:c=>-Math.abs(c.steps-12345)},
-  {id:3,retired:true,name:'First to log yesterday\'s steps',key:c=>-c.entryMs},
-  {id:5,retired:true,name:'Closest to your own baseline',key:c=>-Math.abs(c.day.pct-100)},
-  {id:6,retired:true,name:'Closest to exactly 10,000 steps',key:c=>-Math.abs(c.steps-10000)},
-  {id:8,retired:true,name:'Smallest drop from your own previous day',key:c=>c.prev==null?null:(c.steps-c.prev)},
-  {id:9,retired:true,name:'Closest to the group\'s average steps for the day',key:c=>-Math.abs(c.steps-c.groupAvg)},
-  {id:10,retired:true,name:'Closest to exactly 15,000 steps',key:c=>-Math.abs(c.steps-15000)},
-  {id:11,retired:true,name:'Lowest daily score that still clears 100',key:c=>c.day.raw>100?-c.day.raw:null},
-  {id:12,retired:true,name:'Most steps above your baseline',key:c=>c.steps-c.base},
-  /* active pool: every goal rewards walking MORE relative to your own baseline or history */
-  {id:2,name:'Biggest percentage jump over your own previous day',needsPrev:true,key:c=>c.prev==null||c.prev===0?null:(c.steps/c.prev-1)},
-  {id:4,name:'Highest daily score',key:c=>c.day.raw},
-  {id:7,name:'Highest percent of baseline',key:c=>c.day.pct},
-  {id:13,name:'Highest percent of baseline with no power-up played',key:c=>c.naked?c.day.pct:null},
-  {id:14,name:'Biggest beat of your own average so far',needsPrev:true,key:c=>c.earlier.length?c.day.pct-c.earlier.reduce((a,b)=>a+b,0)/c.earlier.length:null},
-  {id:15,name:'New personal best (highest percent among players who set one)',needsPrev:true,key:c=>c.earlier.length&&c.day.pct>Math.max.apply(null,c.earlier)?c.day.pct:null},
-  {id:16,name:'Best back-to-back: highest average percent of today and yesterday',needsPrev:true,key:c=>c.prevPct==null?null:(c.day.pct+c.prevPct)/2},
-  {id:17,name:'Longest streak at or above your baseline, ending today',key:c=>c.day.pct>=100?c.streak:null},
-  {id:18,name:'Biggest win over your matchup opponent today',key:c=>c.oppRaw==null?null:(c.day.raw-c.oppRaw)},
-  {id:19,name:'Most improved from your first day (percent today minus your Day 1 percent)',needsPrev:true,key:c=>c.earlier.length?c.day.pct-c.earlier[0]:null},
-  {id:20,name:'Team spotlight: highest percent of baseline on the featured team',key:c=>c.spot?c.day.pct:null}
-];
-function spotlightTeam(S,date){return dayDiff(S.config.start,date)%2===0?'A':'B';}   // alternates by day, so both teams get turns
-function goalActive(g){return !g.retired;}
-function earlierPcts(S,pid,date){
-  const out=[];
-  dateRange(S.config.start,addDays(date,-1)).forEach(d=>{if(d<S.config.start||S.rest[pid]===d)return;const v=S.players[pid].steps[d];if(v!=null)out.push(v/S.setup.baseline[pid]*100);});
-  return out;
-}
-function streakEnding(S,pid,date){
-  let n=0;
-  for(let d=date;d>=S.config.start;d=addDays(d,-1)){
-    if(S.rest[pid]===d)continue;
-    const v=S.players[pid].steps[d];
-    if(v!=null&&v/S.setup.baseline[pid]*100>=100)n++;else break;
-  }
-  return n;
-}
-function goalById(id){return GOALS.find(g=>g.id===id);}
-function goalWinner(S,date,goalId){
-  const g=goalById(goalId),ds=dayScores(S,date,false);
-  const elig=PIDS.filter(p=>!ds[p].rest&&!ds[p].pending);
-  if(!elig.length)return null;
-  const gAvg=elig.reduce((t,p)=>t+ds[p].steps,0)/elig.length;
-  const rows=elig.map(pid=>{
-    const opp=opponentOf(S,pid,date),od=opp?ds[opp]:null,pv=prevEntered(S,pid,date);
-    const c={pid,day:ds[pid],steps:ds[pid].steps,base:S.setup.baseline[pid],prev:pv,prevPct:pv==null?null:pv/S.setup.baseline[pid]*100,
-      earlier:earlierPcts(S,pid,date),streak:streakEnding(S,pid,date),oppRaw:(od&&!od.rest&&!od.pending)?od.raw:null,
-      entryMs:entryMs(S,pid,date),groupAvg:gAvg,naked:!playOn(S,pid,date),spot:S.setup.team[pid]===spotlightTeam(S,date)};
-    return {pid,steps:c.steps,em:c.entryMs,key:g.key(c)};
-  }).filter(x=>x.key!=null&&isFinite(x.key));
-  if(!rows.length)return null;
-  rows.sort((a,b)=>(Math.abs(b.key-a.key)>1e-9?(b.key-a.key):0)||(b.steps-a.steps)||(a.em-b.em));
-  return rows[0].pid;
-}
-function pickGoal(S,date,rng){
-  const active=GOALS.filter(goalActive),first=date===S.config.start;
-  const used=Object.keys(S.goals).sort().map(d=>S.goals[d].id);
-  if(first&&!used.includes(7))return 7;                       // day 1 has no history: highest percent of baseline
-  const ok=g=>!(g.needsPrev&&first);
-  let pool=active.filter(g=>ok(g)&&!used.includes(g.id));
-  if(!pool.length){const last=used[used.length-1];pool=active.filter(g=>ok(g)&&g.id!==last);}   // pool used up: repeat, never back to back
-  return pool[rng(pool.length)].id;
-}
-function drawType(S,rng){
-  const w=S.config.drawWeights,tot=TYPES.reduce((t,k)=>t+(+w[k]||0),0);
-  if(tot<=0)return TYPES[rng(3)];
-  let x=rng(1000000)/1000000*tot;
-  for(const k of TYPES){x-=(+w[k]||0);if(x<0)return k;}
-  return 'shield';
-}
-function goalReady(S,date){
-  const g=S.goals[date];if(!g||g.resolved)return false;
-  return g.closedByAdmin||missingFor(S,date).length===0;
-}
-function resolveGoal(S,date,now,rng,byAdmin){
-  const g=S.goals[date];if(!g||g.resolved)return false;
-  const winner=goalWinner(S,date,g.id);
-  if(!winner){g.resolved={winner:null,at:now.toISOString(),awardId:null};return true;}
-  const awardId='goal-'+date;
-  if(!S.awards.some(a=>a.id===awardId))S.awards.push({id:awardId,pid:winner,type:drawType(S,rng),source:'goal '+date,at:now.toISOString()});
-  g.resolved={winner,at:now.toISOString(),awardId};
-  if(byAdmin)g.closedByAdmin=true;
-  hist(S,byAdmin?'admin':'auto','goal '+date+' won by '+winner,now);
-  return true;
-}
-function closeGoal(S,date,now,rng){
-  const g=S.goals[date];if(!g)throw new Error('That goal has not been revealed yet.');
-  if(g.resolved)throw new Error('Already resolved.');
-  g.closedByAdmin=true;resolveGoal(S,date,now,rng,true);
-}
-function voidAward(S,id,now){
-  const a=S.awards.find(x=>x.id===id);if(!a)throw new Error('Award not found.');
-  a.voided=true;hist(S,'admin','void award '+id,now);
-}
-
-/* ---------- bingo ---------- */
-const LINES_ROWS=[0,1,2,3,4].map(r=>[0,1,2,3,4].map(c=>r*5+c));
-function claimOf(S,pid,sq){return ((S.bingo.claims[pid]||{})[sq])||null;}
-function squareOk(S,pid,sq){
-  const s=S.bingo.squares[sq];if(!s)return false;
-  if(s.type==='free')return true;
-  const c=claimOf(S,pid,sq);return !!(c&&c.status==='approved');
-}
-function bingoState(S,pid){
-  const rowsDone=[];
-  LINES_ROWS.forEach((row,i)=>{if(row.every(q=>squareOk(S,pid,q)))rowsDone.push(i);});
-  const blackout=S.bingo.squares.every((s,i)=>squareOk(S,pid,i));
-  return {rowsDone,blackout,marked:S.bingo.squares.map((s,i)=>squareOk(S,pid,i))};
-}
-function playerDays(S,pid){
-  const out=[];
-  dateRange(S.config.start,S.config.end).forEach(d=>{
-    if(S.rest[pid]===d)return;const st=S.players[pid].steps[d];if(st==null)return;
-    out.push({date:d,steps:st,pct:st/S.setup.baseline[pid]*100});
-  });
-  return out;
-}
-function autoCheck(S,pid,sq){
-  const rule=S.bingo.squares[sq].rule||{},days=playerDays(S,pid);
-  if(!days.length)return {ok:false,reason:'No steps logged yet.'};
-  const byDate={};days.forEach(d=>{byDate[d.date]=d;});
-  switch(rule.kind){
-    case 'pct':{
-      const hit=days.find(d=>d.pct>=rule.min);
-      return hit?{ok:true}:{ok:false,reason:'Your best day so far is '+Math.round(Math.max.apply(null,days.map(d=>d.pct)))+'% of baseline (need '+rule.min+'%).'};}
-    case 'streak':{
-      let run=0,best=0,last=null;
-      dateRange(S.config.start,S.config.end).forEach(d=>{
-        if(S.rest[pid]===d)return;                                // a rest day neither counts nor breaks a streak
-        const x=byDate[d];
-        if(x&&x.pct>=rule.min){run++;if(run>best)best=run;}else run=0;
-      });
-      return best>=rule.days?{ok:true}:{ok:false,reason:'Your longest run at '+rule.min+'%+ is '+best+' day'+(best===1?'':'s')+' (need '+rule.days+').'};}
-    case 'bounce':{
-      const hit=days.find(d=>{const p=byDate[addDays(d.date,-1)];return d.pct>=100&&p&&p.pct<90;});
-      return hit?{ok:true}:{ok:false,reason:'Need a day at 100%+ right after a day under 90%.'};}
-    case 'bestmatch':{
-      let hit=false;
-      days.forEach((d,i)=>{if(i===0)return;const M=Math.max.apply(null,days.slice(0,i).map(x=>x.pct));if(M>0&&Math.abs(d.pct-M)/M*100<=rule.tol)hit=true;});
-      return hit?{ok:true}:{ok:false,reason:'No day within '+rule.tol+'% of your earlier best yet.'};}
-    case 'powerday':{
-      const hit=days.find(d=>d.pct>=100&&playOn(S,pid,d.date));
-      return hit?{ok:true}:{ok:false,reason:'Need a day at 100%+ on a day you played a power-up.'};}
-  }
-  return {ok:false,reason:'This square has no rule set.'};
-}
-function claimSquare(S,pid,sq,now,opts){
-  opts=opts||{};
-  const s=S.bingo.squares[sq];if(!s)throw new Error('No such square.');
-  if(s.type==='free')throw new Error('That one is free.');
-  if(s.minDate&&chi(now).date<s.minDate)throw new Error('This square opens on '+fmtDay(s.minDate)+'.');
-  const cur=claimOf(S,pid,sq);
-  if(cur&&cur.status==='approved')throw new Error('Already approved.');
-  if(cur&&cur.status==='pending')throw new Error('Already waiting for approval.');
-  S.bingo.claims[pid]=S.bingo.claims[pid]||{};
-  const claim={status:'pending',at:now.toISOString(),by:pid};
-  if(s.type==='auto'){const r=autoCheck(S,pid,sq);claim.status=r.ok?'approved':'rejected';if(!r.ok)claim.reason=r.reason;claim.auto=true;}
-  else if(s.type==='photo'){if(!opts.photo)throw new Error('This square needs a photo.');claim.photo=opts.photo;}
-  S.bingo.claims[pid][sq]=claim;
-  hist(S,pid,'bingo claim '+sq+' -> '+claim.status,now);
-  return claim;
-}
-function decideClaim(S,pid,sq,status,now){
-  const c=claimOf(S,pid,sq);if(!c)throw new Error('No claim to decide.');
-  if(status!=='approved'&&status!=='rejected')throw new Error('Bad status.');
-  c.status=status;c.decidedAt=now.toISOString();if(status==='rejected')c.reason=c.reason||'Not approved.';
-  hist(S,'admin','bingo '+status+' '+pid+' #'+sq,now);
-}
-function chooseBlackout(S,pid,type,now){
-  if(!TYPES.includes(type))throw new Error('Pick Butter, Steal or Shield.');
-  const a=S.awards.find(x=>x.id==='blackout-'+pid);
-  if(!a||a.voided)throw new Error('No blackout to claim.');
-  if(a.type)throw new Error('You already chose.');
-  a.type=type;hist(S,pid,'blackout choice '+type,now);
-}
-
-/* ---------- maintain (idempotent; the only writer of reveals, awards, round results) ---------- */
-function defaultRng(n){
-  if(typeof crypto!=='undefined'&&crypto.getRandomValues){const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]%n;}
-  return Math.floor(Math.random()*n);
-}
-function maintain(S,now,rng){
-  rng=rng||defaultRng;
-  let changed=false;const backups=[];
-  const today=chi(now).date,c=S.config;
-  // 1. reveal goals (past days catch up; today waits for 7:00 AM Chicago)
-  if(today>=c.start){
-    const last=today<c.end?today:c.end;
-    dateRange(c.start,last).forEach(d=>{
-      if(S.goals[d])return;
-      if(d===today&&!atOrAfter(now,d,7))return;
-      S.goals[d]={id:pickGoal(S,d,rng),revealedAt:now.toISOString(),resolved:null};
-      backups.push('reveal-'+d);changed=true;
-    });
-  }
-  // 1b. an unresolved goal whose rule was retired is swapped for an active one (resolved goals never change)
-  Object.keys(S.goals).sort().forEach(d=>{const g=S.goals[d],def=goalById(g.id);if(!g.resolved&&def&&def.retired){const old=g.id;g.id=pickGoal(S,d,rng);hist(S,'auto','goal '+d+' swapped #'+old+' -> #'+g.id,now);changed=true;}});
-  // 2. resolve goals
-  Object.keys(S.goals).sort().forEach(d=>{if(goalReady(S,d)){resolveGoal(S,d,now,rng,false);changed=true;}});
-  // 3. close rounds in order
-  for(let r=1;r<=3;r++){
-    if(S.rounds[r])continue;
-    const res=closeRound(S,r,now,false);
-    if(res!=='ok')break;
-    changed=true;backups.push('lock-round'+r+'-'+chi(now).date+'_'+_pad(chi(now).h)+'-'+_pad(chi(now).m)+'-'+_pad(chi(now).s));
-  }
-  // 4. bingo awards (deterministic ids); un-approval voids what a row/blackout produced
-  PIDS.forEach(pid=>{
-    const b=bingoState(S,pid);
-    LINES_ROWS.forEach((row,i)=>{
-      const id='bingo-row-'+pid+'-'+i,a=S.awards.find(x=>x.id===id),done=b.rowsDone.includes(i);
-      if(done&&!a){S.awards.push({id,pid,type:drawType(S,rng),source:'bingo row '+(i+1),at:now.toISOString()});changed=true;}
-      else if(done&&a&&a.voided&&!a.manualVoid){a.voided=false;changed=true;}
-      else if(!done&&a&&!a.voided){a.voided=true;changed=true;}
-    });
-    const id='blackout-'+pid,a=S.awards.find(x=>x.id===id);
-    if(b.blackout&&!a){S.awards.push({id,pid,type:null,choice:true,source:'blackout',at:now.toISOString()});changed=true;}
-    else if(!b.blackout&&a&&!a.voided){a.voided=true;changed=true;}
-  });
+function maintain(S,now){
+  let changed=false;const backups=[],c=S.config;
+  // 1. a day is final once everyone has entered it (or admin closes it)
+  dateRange(c.start,c.end).forEach(d=>{if(!S.daily[d]&&!missingOn(S,d).length){S.daily[d]={top3:rankDay(S,d).slice(0,3),at:now.toISOString()};changed=true;}});
+  // 2. group-text posts approve themselves
+  if(c.autoApprove)pendingClaims(S).forEach(x=>{if(now-new Date(x.rec.at)>=c.autoApproveHours*3600e3){x.rec.status='done';x.rec.auto=true;changed=true;}});
+  // 3. names, milestones, snowmen
+  if(levelsAndMilestones(S,now))changed=true;
+  if(!S.finale&&updateSnowmen(S,now))changed=true;
+  // 4. storm, once
+  if(!S.storm&&now>=chiTime(c.stormDate,c.stormHour)){stormCheck(S,now);changed=true;backups.push('lock-storm-'+chi(now).date);}
+  // 5. finale, once
+  if(!S.finale&&now>=deadlineAt(S)){closeChallenge(S,now);levelsAndMilestones(S,now);changed=true;backups.push('lock-finale-'+chi(now).date+'_'+_pad(chi(now).h)+'-'+_pad(chi(now).m)+'-'+_pad(chi(now).s));}
   return {changed,backups};
 }
 
-function recomputeBaselines(S,now){
-  if(S.rounds[1])throw new Error('Baselines are frozen once round 1 has closed.');
-  S.setup.group=groupAvg(S.setup.prevAvg);
-  S.setup.baseline=baselinesFrom(S.setup.prevAvg,S.config.w);
-  S.setup.w=S.config.w;
-  const seed=seedsFrom(S.setup.prevAvg);S.setup.seed=seed;
-  PIDS.forEach(p=>{S.setup.team[p]=[1,4,6,7].includes(seed[p])?'A':'B';});
-  hist(S,'admin','recompute baselines w='+S.config.w,now);
-}
-
-/* ---------- restore: a restore never un-reveals, un-closes or un-approves anything ---------- */
+/* ---------- restore: names, milestones, placements and results already earned are kept ---------- */
 function mergeSticky(restored,cur){
   const out=ensureShape(clone(restored));
-  out.epoch=cur.epoch;out.setup=clone(cur.setup);
-  Object.keys(cur.goals).forEach(d=>{out.goals[d]=clone(cur.goals[d]);});
-  Object.keys(cur.rounds).forEach(r=>{out.rounds[r]=clone(cur.rounds[r]);});
-  Object.keys(cur.hold||{}).forEach(r=>{out.hold[r]=cur.hold[r];});
-  cur.awards.forEach(a=>{const i=out.awards.findIndex(x=>x.id===a.id);if(i<0)out.awards.push(clone(a));else out.awards[i]=clone(a);});
-  cur.plays.forEach(p=>{if(!out.plays.some(x=>x.id===p.id))out.plays.push(clone(p));});
-  Object.keys(cur.entryAt).forEach(pid=>{out.entryAt[pid]=out.entryAt[pid]||{};Object.keys(cur.entryAt[pid]).forEach(d=>{if(!out.entryAt[pid][d])out.entryAt[pid][d]=cur.entryAt[pid][d];});});
-  Object.keys(cur.bingo.claims).forEach(pid=>{
-    Object.keys(cur.bingo.claims[pid]).forEach(sq=>{
-      const c=cur.bingo.claims[pid][sq];
-      if(c.status==='approved'){out.bingo.claims[pid]=out.bingo.claims[pid]||{};out.bingo.claims[pid][sq]=clone(c);}
-    });
-  });
+  out.epoch=cur.epoch;
+  out.names=clone(cur.names);
+  ['doors','snowman'].forEach(k=>{out[k]=clone(cur[k]);});out.bingo=clone(cur.bingo);
+  out.milestones=Object.assign({},out.milestones,cur.milestones);
+  cur.spare.forEach(e=>{if(!out.spare.some(x=>x.id===e.id))out.spare.push(clone(e));});
+  out.daily=Object.assign({},out.daily,clone(cur.daily));
+  if(cur.storm)out.storm=clone(cur.storm);
+  if(cur.finale)out.finale=clone(cur.finale);
   const seen={};out.history.forEach(h=>{seen[h.at+h.what]=1;});
   cur.history.forEach(h=>{if(!seen[h.at+h.what])out.history.push(h);});
   out.history.sort((a,b)=>a.at<b.at?-1:1);
   if(out.history.length>500)out.history.splice(0,out.history.length-500);
   return out;
+}
+
+
+/* ============ GAME LAYER: spares, doors, bingo, snowman, days, storm, finale, report ============ */
+
+/* [title, task, decoration, icon, proof]  proof: honor | photo (upload or group text) | group (video: group text only) | gift */
+const DOORS=[
+  ['Light Show Stroll','Walk somewhere with Christmas lights','String lights on the fence','✨','honor'],
+  ['Sleigh Buddies','Walk with someone: a kid, partner, friend or pet','Sleigh on the lawn','🛷','honor'],
+  ['Jingle Jams','Holiday playlist walk: 30 minutes of Christmas music','Jingle bells on the door','🔔','honor'],
+  ['North Pole Hotline','Walk during a phone call or podcast','North Pole sign','🪧','honor'],
+  ['Curb Appeal Judge','Snap the best-decorated house you pass and post it','Blue ribbon on the mailbox','🎀','photo'],
+  ['Cocoa Cruise','Hot cocoa or coffee walk','Cocoa stand','☕','honor'],
+  ['Carol Karaoke','Sing one carol out loud on a walk (video)','Caroler figures','🎤','group'],
+  ['Festive Fit Check','Wear anything festive on a walk: red or green, holiday socks, a sweater, a hat (photo)','Stockings on the porch','🧦','photo'],
+  ['Pay It Forward','Kindness walk: do one small kind thing on a walk, like delivering a card or picking up litter. The decoration goes to another yard','Gift box with your name on the tag','🎁','gift'],
+  ['Snowman Spotter','Any snowman: inflatable, drawing or real (photo)','Snowflake lights','❄️','photo'],
+  ['Blow-Up Census','Count the inflatables on a walk and post your number','Light-up penguin','🐧','photo'],
+  ['Card-Worthy','Recreate a Christmas card pose on a walk and post it','Holiday card in the window','💌','photo'],
+  ['Nonstop Sleigh Ride','Walk 30 minutes without stopping','Lanterns along the walk','🏮','honor'],
+  ['Santa Sighting','Find Santa in the wild, decorations count (photo)','Santa on the roof','🎅','photo'],
+  ['Christmas Documentary','Narrate 30 seconds of your walk like a nature documentary about holiday decorations (video)','Light-up owl in the tree','🦉','group'],
+  ['After-Dinner Stroll','Walk after dinner','Gingerbread house','🍪','honor'],
+  ['Home for the Holidays',"Hometown walk: if you're visiting family, walk their neighborhood; if you're home, walk the route you'd show a visitor",'Welcome Home sign','🏡','honor'],
+  ["Santa's Gift",'Christmas Eve gift door: everyone gets it, no task','Lit Christmas tree','🎄','auto']
+].map((d,i)=>({n:i+1,date:addDays('2026-12-07',i),title:d[0],task:d[1],decor:d[2],icon:d[3],proof:d[4]}));
+const SWAP_TASK='Walk 30 minutes at any time';
+
+const SHOP={wreath:['Wreath','🌿'],candy:['Candy cane path','🍬'],reindeer:['Reindeer','🦌'],inflatable:['Inflatable','⛄']};
+const PIECES=['Base','Body','Head','Face','Stick arms and scarf','Top hat'];
+
+/* [id, text, type, how it is checked] */
+const SQUARES=[
+  ['reindeer','Spot a reindeer decoration','photo'],['nutcracker','Find a nutcracker','photo'],['tacky','The tackiest decoration you can find','photo'],
+  ['bigtree','Find the biggest Christmas tree around','photo'],['gps','Draw a holiday shape with your walking route (screenshot)','photo'],
+  ['shopping','Walk while gift shopping','honor'],['deliver','Deliver a gift or card on foot','honor'],['gathering','Walk after a holiday gathering or dinner out','honor'],
+  ['movie','Holiday movie workout: stretch, march or 10 minutes of exercise during a holiday show','honor'],
+  ['helped','Light a neighbor’s bulb','auto'],['three','Give bulbs to 3 different houses in one day','auto'],
+  ['stretch','Stretch for 10 minutes after a walk','honor'],['levelup','Finish a house level-up','auto'],
+  ['newplace','Walk somewhere you haven’t walked yet this month','honor'],
+  ['twelve','12 Days of Christmas circuit: 12 moves, 1 rep of the first up to 12 of the last','honor'],
+  ['doors3','Finish 3 Advent doors in a row','auto'],['duel','Win your step duel on any one day','auto'],
+  ['top3','Top 3 of the day by percent of your own yearly average','auto'],['weekend','Weekend warrior: hit your goal both days of a weekend','auto'],
+  ['comeback','Comeback day: beat the day before by 25% and hit your goal','auto'],['five','Hit your daily goal 5 days in a row','auto'],
+  ['hold','Holiday hold: plank, wall sit or balance as long as you can, then post your time','honor'],
+  ['brisk','Brisk 10: walk fast or jog 10 minutes straight','honor'],['beat7','Beat your 7-day average and hit your goal on the same day','auto']
+].map(s=>({id:s[0],text:s[1],type:s[2]}));
+const SQ={};SQUARES.forEach(s=>{SQ[s.id]=s;});
+const CARDS=[{n:1,start:'2026-12-07',end:'2026-12-13'},{n:2,start:'2026-12-14',end:'2026-12-18'},{n:3,start:'2026-12-19',end:'2026-12-23'}];
+const BINGO_LINES=(function(){const L=[];for(let r=0;r<5;r++)L.push([0,1,2,3,4].map(c=>r*5+c));for(let c=0;c<5;c++)L.push([0,1,2,3,4].map(r=>r*5+c));L.push([0,6,12,18,24],[4,8,12,16,20]);return L;})();
+
+function chiTime(date,hour){return new Date(date+'T'+_pad(hour)+':00:00-06:00');}   // all December dates are Central Standard Time
+function deadlineAt(S){return chiTime(S.config.deadlineDate,S.config.deadlineHour);}
+function launchDate(S){return S.config.launchDate||S.config.start;}
+
+/* ---------- spare bulbs ---------- */
+function spareUsed(S,pid){return S.spare.reduce((t,e)=>e.from===pid?t+(e.cost||1):t,0);}
+function room(S,pid){const h=house(S,pid);return h.lit<S.config.houseBulbs&&h.neighbor<S.config.neighborCap;}
+function placeError(S,from,to,now){
+  if(!PIDS.includes(from)||!PIDS.includes(to))return 'Choose a house.';
+  if(from===to)return 'Spare bulbs go on a neighbor’s house.';
+  if(deadlinePassed(S,now))return 'The challenge is over.';
+  if(house(S,from).spareInHand<1)return 'You have no spare bulbs right now.';
+  if(!room(S,to))return NAMES[to]+'’s house has no room for more neighbor bulbs.';
+  const day=playerToday(S,from,now);
+  if(S.spare.some(e=>e.from===from&&e.to===to&&e.day===day))return 'You already gave '+NAMES[to]+' a bulb today.';
+  return null;
+}
+function entryId(from,now,n){return from+'-'+now.getTime().toString(36)+'-'+n;}
+function placeSpare(S,from,to,now){
+  const e=placeError(S,from,to,now);if(e)throw new Error(e);
+  S.spare.push({id:entryId(from,now,S.spare.length),from,to,day:playerToday(S,from,now),at:now.toISOString()});
+}
+function buyDecor(S,pid,item,now){
+  const cost=S.config.shop[item];
+  if(!SHOP[item]||!(cost>0))throw new Error('Choose a decoration.');
+  if(deadlinePassed(S,now))throw new Error('The challenge is over.');
+  if(house(S,pid).spareInHand<cost)throw new Error('That costs '+cost+' spare bulbs.');
+  S.spare.push({id:entryId(pid,now,S.spare.length),from:pid,to:'decor:'+item,cost,day:playerToday(S,pid,now),at:now.toISOString()});
+}
+
+/* ---------- Advent doors ---------- */
+function doorRec(S,pid,n){return ((S.doors[pid]||{})[n])||null;}
+function doorState(S,pid,n,now){
+  const d=DOORS[n-1],z=zoned(now,S.setup.tz[pid]),r=doorRec(S,pid,n);
+  const opensDay=addDays(d.date,-1);
+  const isOpen=z.date>opensDay||(z.date===opensDay&&z.h>=19);
+  let last=addDays(d.date,1);
+  if(last<launchDate(S))last=launchDate(S);                    // doors missed before the site opened stay open that day
+  const closed=z.date>last||deadlinePassed(S,now);
+  const state=r&&r.status!=='rejected'?r.status:!isOpen?'locked':closed?'missed':'open';
+  return {door:d,state,rec:r,last,canClaim:d.proof!=='auto'&&isOpen&&!closed&&(!r||r.status==='rejected')};
+}
+function swapsUsed(S,pid){return Object.values(S.doors[pid]||{}).filter(r=>r.swap&&r.status!=='rejected').length;}
+function claimDoor(S,pid,n,opts,now){
+  opts=opts||{};
+  const st=doorState(S,pid,n,now),d=st.door;
+  if(!st.canClaim)throw new Error('That door can’t be checked off right now.');
+  const swap=!!opts.swap;
+  if(swap){
+    if(n===13)throw new Error('Door 13 is already a 30 minute walk, so there is nothing to swap.');
+    if(swapsUsed(S,pid)>=S.config.swapTokens)throw new Error('You have used both swap tokens.');
+  }
+  const how=swap?'honor':opts.how||'honor';
+  if(!swap&&d.proof==='photo'&&how!=='photo'&&how!=='group')throw new Error('This door needs a photo or a post in the group text.');
+  if(!swap&&d.proof==='group'&&how!=='group')throw new Error('Post your video in the group text, then tap Sent in group text.');
+  if(how==='photo'&&!opts.photo)throw new Error('Add a photo first.');
+  const rec={status:how==='group'?'pending':'done',how,at:now.toISOString(),day:playerToday(S,pid,now)};
+  if(swap)rec.swap=true;
+  if(opts.photo&&how==='photo')rec.photo=opts.photo;
+  if(d.proof==='gift'){
+    if(!PIDS.includes(opts.target)||opts.target===pid)throw new Error('Choose whose yard gets the gift.');
+    rec.target=opts.target;
+  }
+  (S.doors[pid]=S.doors[pid]||{})[n]=rec;
+}
+function yard(S,pid){
+  const items=[];
+  PIDS.forEach(p=>{
+    Object.keys(S.doors[p]||{}).forEach(n=>{
+      const r=S.doors[p][n],d=DOORS[n-1];
+      if(r.status!=='done')return;
+      const owner=d.proof==='gift'?r.target:p;
+      if(owner===pid)items.push({door:+n,icon:d.icon,name:d.proof==='gift'?'Gift box from '+NAMES[p]:d.decor});
+    });
+  });
+  if(S.finale)items.push({door:18,icon:DOORS[17].icon,name:DOORS[17].decor});
+  items.sort((a,b)=>a.door-b.door);
+  S.spare.forEach(e=>{if(e.from===pid&&e.to.indexOf('decor:')===0){const k=e.to.slice(6);items.push({shop:k,icon:SHOP[k][1],name:SHOP[k][0]});}});
+  return items;
+}
+
+/* ---------- comparing to your own normal ---------- */
+function ownPct(S,pid,date){const s=S.players[pid].steps[date];return s==null?null:s/S.setup.yearlyAvg[pid]*100;}
+function missingOn(S,date){return PIDS.filter(p=>S.players[p].steps[date]==null);}
+function rankDay(S,date){
+  return PIDS.filter(p=>S.players[p].steps[date]>0).sort((a,b)=>ownPct(S,b,date)-ownPct(S,a,date)||PIDS.indexOf(a)-PIDS.indexOf(b));
+}
+function forceCloseDay(S,date,now){
+  if(S.daily[date])throw new Error('That day is already final.');
+  S.daily[date]={top3:rankDay(S,date).slice(0,3),at:now.toISOString(),forcedBy:'admin'};
+  hist(S,'admin','close day '+date,now);
+}
+
+/* ---------- bingo ---------- */
+function shuffled(list,seed){
+  const a=list.slice();
+  for(let i=a.length-1;i>0;i--){const j=seedInt(seed+'|'+i)%(i+1);const t=a[i];a[i]=a[j];a[j]=t;}
+  return a;
+}
+function cardSquares(S,pid,card){
+  const ids=shuffled(SQUARES.map(s=>s.id),S.epoch+'|'+pid+'|'+card);
+  ids.splice(12,0,'free');
+  return ids;
+}
+// circle method: three rounds, so nobody gets the same duel partner twice
+function duelPartner(S,pid,card){
+  const o=shuffled(PIDS,S.epoch+'|duel'),n=o.length;
+  const rest=o.slice(1),k=card-1;
+  const ring=[o[0]].concat(rest.slice(k),rest.slice(0,k));
+  const i=ring.indexOf(pid);
+  return ring[n-1-i];
+}
+function levelDay(S,pid,level){
+  const need=level/100*S.config.houseBulbs,days=house(S,pid).days;
+  const dates=days.map(d=>d.date).concat(S.spare.filter(e=>e.to===pid).map(e=>e.day)).sort();
+  for(const d of dates){
+    const own=days.reduce((t,x)=>x.date<=d?t+x.bulbs:t,0);
+    const nb=S.spare.reduce((t,e)=>e.to===pid&&e.day<=d?t+1:t,0);
+    if(own+nb>=need)return d;
+  }
+  return null;
+}
+function autoSquare(S,pid,id,card){
+  const c=CARDS[card-1],inWin=d=>d>=c.start&&d<=c.end,steps=S.players[pid].steps,goal=S.setup.goal[pid];
+  const dates=dateRange(S.config.start,S.config.end),hit=d=>steps[d]!=null&&steps[d]>=goal;
+  const gave=S.spare.filter(e=>e.from===pid&&PIDS.includes(e.to)&&!e.auto&&inWin(e.day));
+  switch(id){
+    case 'helped':return gave.length>0;
+    case 'three':{const by={};gave.forEach(e=>{(by[e.day]=by[e.day]||{})[e.to]=1;});return Object.values(by).some(o=>Object.keys(o).length>=3);}
+    case 'levelup':return [25,50,75,100].some(l=>{const d=levelDay(S,pid,l);return d&&inWin(d);});
+    case 'doors3':{
+      const done=n=>{const r=doorRec(S,pid,n);return !!(r&&r.status==='done');};
+      return DOORS.some(d=>d.n>=3&&inWin(d.date)&&done(d.n)&&done(d.n-1)&&done(d.n-2));
+    }
+    case 'duel':{
+      const o=duelPartner(S,pid,card);
+      return dates.some(d=>inWin(d)&&S.daily[d]&&ownPct(S,pid,d)!=null&&ownPct(S,o,d)!=null&&ownPct(S,pid,d)>ownPct(S,o,d));
+    }
+    case 'top3':return dates.some(d=>inWin(d)&&S.daily[d]&&S.daily[d].top3.includes(pid));
+    case 'weekend':return [['2026-12-12','2026-12-13'],['2026-12-19','2026-12-20']].some(w=>(inWin(w[1])||(card===2&&w[1]==='2026-12-13'))&&hit(w[0])&&hit(w[1]));
+    case 'comeback':return dates.some(d=>{const y=steps[addDays(d,-1)];return inWin(d)&&hit(d)&&y>0&&steps[d]>=y*1.25;});
+    case 'five':return dates.some(d=>inWin(d)&&[0,1,2,3,4].every(i=>hit(addDays(d,-i))));
+    case 'beat7':return dates.some(d=>{
+      if(!inWin(d)||!hit(d))return false;
+      const prev=[1,2,3,4,5,6,7].map(i=>steps[addDays(d,-i)]).filter(v=>v!=null);   // at least 3 earlier days
+      return prev.length>=3&&steps[d]>prev.reduce((a,b)=>a+b,0)/prev.length;
+    });
+  }
+  return false;
+}
+function claimRecOf(S,pid,card,id){return (((S.bingo.claims[pid]||{})[card])||{})[id]||null;}
+function cardOpen(S,pid,card,now){
+  const c=CARDS[card-1],t=playerToday(S,pid,now);
+  return {started:t>=c.start,claimable:t>=c.start&&t<=addDays(c.end,1)&&!deadlinePassed(S,now)};   // one extra day, like morning-after entry
+}
+function squareState(S,pid,card,id){
+  if(id==='free')return 'done';
+  if(SQ[id].type==='auto')return autoSquare(S,pid,id,card)?'done':'';
+  const r=claimRecOf(S,pid,card,id);return r?r.status:'';
+}
+function claimSquare(S,pid,card,id,opts,now){
+  opts=opts||{};
+  const sq=SQ[id];
+  if(!sq||sq.type==='auto')throw new Error('That square checks itself.');
+  if(!cardOpen(S,pid,card,now).claimable)throw new Error('That card isn’t open.');
+  const r=claimRecOf(S,pid,card,id);
+  if(r&&r.status!=='rejected')throw new Error('Already claimed.');
+  const how=opts.how||'honor';
+  if(sq.type==='photo'&&how!=='photo'&&how!=='group')throw new Error('This square needs a photo or a post in the group text.');
+  if(how==='photo'&&!opts.photo)throw new Error('Add a photo first.');
+  const rec={status:how==='group'?'pending':'done',how,at:now.toISOString(),day:playerToday(S,pid,now)};
+  if(how==='photo')rec.photo=opts.photo;
+  const p=S.bingo.claims[pid]=S.bingo.claims[pid]||{};
+  (p[card]=p[card]||{})[id]=rec;
+}
+function cardLines(S,pid,card){
+  const ids=cardSquares(S,pid,card),done=ids.map(id=>squareState(S,pid,card,id)==='done');
+  return BINGO_LINES.filter(l=>l.every(i=>done[i]));
+}
+function snowmanPieces(S,pid){
+  const lines=CARDS.reduce((t,c)=>t+cardLines(S,pid,c.n).length,0);
+  return Math.min(PIECES.length,lines*S.config.piecesPerLine);
+}
+
+/* ---------- review list: group-text posts wait; photos and honor claims already count but can be rejected ---------- */
+function allClaims(S){
+  const out=[];
+  PIDS.forEach(pid=>{
+    Object.keys(S.doors[pid]||{}).forEach(n=>{
+      const r=S.doors[pid][n];
+      out.push({pid,kind:'door',n:+n,rec:r,label:'Door '+n+': '+DOORS[n-1].title+(r.swap?' (swapped)':'')});
+    });
+    Object.keys(S.bingo.claims[pid]||{}).forEach(card=>{
+      Object.keys(S.bingo.claims[pid][card]).forEach(id=>out.push({pid,kind:'sq',card:+card,id,rec:S.bingo.claims[pid][card][id],label:'Card '+card+': '+SQ[id].text}));
+    });
+  });
+  return out.sort((a,b)=>a.rec.at<b.rec.at?1:-1);
+}
+function pendingClaims(S){return allClaims(S).filter(c=>c.rec.status==='pending');}
+function decideClaim(S,ref,ok,now){
+  const r=ref.kind==='door'?doorRec(S,ref.pid,ref.n):claimRecOf(S,ref.pid,ref.card,ref.id);
+  if(!r)throw new Error('That claim is gone.');
+  r.status=ok?'done':'rejected';r.decidedAt=now.toISOString();r.reviewed=true;
+  hist(S,'admin',(ok?'approve ':'reject ')+ref.pid+' '+(ref.kind==='door'?'door '+ref.n:'card '+ref.card+' '+ref.id),now);
+}
+
+/* ---------- storm ---------- */
+// uses what had been entered by noon on the 20th, even if the first visit comes later
+function stateAsOf(S,when){
+  const c=clone(S),t=when.toISOString();
+  PIDS.forEach(p=>{Object.keys(c.players[p].steps).forEach(d=>{const at=(c.entryAt[p]||{})[d];if(at&&at>t)delete c.players[p].steps[d];});});
+  c.spare=c.spare.filter(e=>e.at<=t);c.storm=null;
+  return c;
+}
+function stormCheck(S,now){
+  const when=chiTime(S.config.stormDate,S.config.stormHour),T=stateAsOf(S,when),st=street(T);
+  const hit=st.pct<S.config.stormGoal;
+  const s={checkedAt:now.toISOString(),litPct:Math.round(st.pct*10)/10,hit,damage:S.config.stormDamage,base:{}};
+  if(hit)st.houses.forEach(h=>{s.base[h.pid]={raw:dayLedger(T,h.pid).raw,own:h.own,overflow:h.overflow,damage:Math.min(s.damage,h.own)};});
+  S.storm=s;
+  hist(S,'auto','storm check '+s.litPct+'% '+(hit?'HIT':'passed'),now);
+}
+
+/* ---------- finale ---------- */
+function bestBy(score){
+  const top=Math.max.apply(null,PIDS.map(score));
+  return top>0?{who:PIDS.filter(p=>Math.abs(score(p)-top)<1e-9),score:top}:{who:[],score:0};
+}
+function titles(S){
+  const sum=(p,a,b)=>dateRange(a,b).reduce((t,d)=>t+(S.players[p].steps[d]||0),0);
+  const c=S.config,n=dateRange(c.start,c.end).length;
+  const bright=bestBy(p=>sum(p,c.start,c.end)/(n*S.setup.yearlyAvg[p])*100);
+  const clutch=bestBy(p=>sum(p,c.rushStart,c.rushEnd)/(dateRange(c.rushStart,c.rushEnd).length*S.setup.yearlyAvg[p])*100);
+  const given=p=>S.spare.filter(e=>e.from===p&&PIDS.includes(e.to));
+  const nb=bestBy(p=>given(p).length*100+new Set(given(p).map(e=>e.to)).size);
+  const finished=PIDS.filter(p=>S.snowman[p]&&S.snowman[p].finishedAt).sort((a,b)=>S.snowman[a].finishedAt<S.snowman[b].finishedAt?-1:S.snowman[a].finishedAt>S.snowman[b].finishedAt?1:0);
+  const who=nb.who[0];
+  return [
+    {key:'bright',title:'Brightest House',who:bright.who,note:bright.who.length?Math.round(bright.score)+'% of their own normal':''},
+    {key:'neighbor',title:'Best Neighbor',who:nb.who,note:who?given(who).length+' bulbs given'+(given(who).some(e=>e.auto)?' ('+given(who).filter(e=>e.auto).length+' auto-shared)':''):''},
+    {key:'snowman',title:'First Snowman Finished',who:finished.slice(0,1),note:''},
+    {key:'clutch',title:'Clutch',who:clutch.who,note:clutch.who.length?Math.round(clutch.score)+'% of normal in the last 3 days':''}
+  ];
+}
+function tierOf(pct){return pct>=100?100:pct>=75?75:pct>=50?50:0;}
+// leftover spares go one at a time to the darkest house with room
+function shareLeftovers(S,now){
+  const given={};let n=0,moved=true;
+  while(moved){
+    moved=false;
+    for(const from of PIDS){
+      if(house(S,from).spareInHand<1)continue;
+      const used=given[from]=given[from]||{};
+      const open=()=>PIDS.filter(p=>p!==from&&room(S,p)).sort((a,b)=>(used[a]||0)-(used[b]||0)||house(S,a).pct-house(S,b).pct||PIDS.indexOf(a)-PIDS.indexOf(b));
+      const to=open()[0];
+      if(!to)continue;
+      used[to]=(used[to]||0)+1;moved=true;
+      S.spare.push({id:'auto-'+from+'-'+(n++),from,to,auto:true,day:S.config.deadlineDate,at:deadlineAt(S).toISOString()});
+    }
+  }
+}
+function closeChallenge(S,now){
+  if(S.finale)return false;
+  dateRange(S.config.start,S.config.end).forEach(d=>{if(!S.daily[d])S.daily[d]={top3:rankDay(S,d).slice(0,3),at:now.toISOString(),forcedBy:'deadline'};});
+  pendingClaims(S).forEach(c=>{c.rec.status='done';c.rec.auto=true;});
+  updateSnowmen(S,now);
+  shareLeftovers(S,now);
+  const st=street(S);
+  S.finale={at:now.toISOString(),pct:Math.floor(st.pct*10)/10,tier:tierOf(st.pct),titles:titles(S)};
+  hist(S,'auto','finale set '+S.finale.pct+'%',now);
+  return true;
+}
+function reopenFinale(S,now){
+  S.spare=S.spare.filter(e=>!e.auto);
+  Object.keys(S.daily).forEach(d=>{if(S.daily[d].forcedBy==='deadline')delete S.daily[d];});
+  S.finale=null;
+  hist(S,'admin','finale re-run',now);
+}
+function updateSnowmen(S,now){
+  let changed=false;
+  PIDS.forEach(p=>{
+    const n=snowmanPieces(S,p),r=S.snowman[p]||{pieces:0,log:[]};
+    if(n===r.pieces)return;
+    if(n>r.pieces)r.log.push({pieces:n,at:now.toISOString()});
+    r.pieces=n;
+    if(n>=PIECES.length){if(!r.finishedAt)r.finishedAt=now.toISOString();}
+    else delete r.finishedAt;
+    S.snowman[p]=r;changed=true;
+  });
+  return changed;
+}
+
+/* ---------- daily street report: 11am Central to 11am Central ---------- */
+function reportWindow(now){
+  const c=chi(now),day=c.h>=11?c.date:addDays(c.date,-1);
+  return {day,from:chiTime(addDays(day,-1),11).toISOString(),to:chiTime(day,11).toISOString()};
+}
+function report(S,now){
+  const w=reportWindow(now),inW=t=>t>=w.from&&t<w.to,L=[];
+  const first=w.from<chiTime(S.config.start,11).toISOString();
+  PIDS.forEach(p=>namesOf(S,p).forEach(n=>{if(n.level>0&&inW(n.at))L.push('🏠 '+NAMES[p]+'’s house is now '+n.name+'!');}));
+  const help={};S.spare.forEach(e=>{if(PIDS.includes(e.to)&&inW(e.at)){const k=e.from+'>'+e.to;help[k]=(help[k]||0)+1;}});
+  Object.keys(help).forEach(k=>{const [a,b]=k.split('>');L.push('💡 '+NAMES[a]+' lit '+help[k]+' bulb'+(help[k]>1?'s':'')+' on '+NAMES[b]+'’s house');});
+  allClaims(S).forEach(c=>{
+    if(c.kind==='door'&&c.rec.status==='done'&&inW(c.rec.at)){
+      const d=DOORS[c.n-1];
+      L.push(d.proof==='gift'?'🎁 '+NAMES[c.pid]+' left a gift in '+NAMES[c.rec.target]+'’s yard':d.icon+' '+NAMES[c.pid]+' added '+d.decor.toLowerCase());
+    }
+  });
+  S.spare.forEach(e=>{if(e.to.indexOf('decor:')===0&&inW(e.at))L.push(SHOP[e.to.slice(6)][1]+' '+NAMES[e.from]+' bought a '+SHOP[e.to.slice(6)][0].toLowerCase());});
+  PIDS.forEach(p=>{const r=S.snowman[p];if(!r)return;const x=r.log.filter(e=>inW(e.at));if(x.length){const top=Math.max.apply(null,x.map(e=>e.pieces));L.push('⛄ '+NAMES[p]+(top>=PIECES.length?' finished a snowman!':'’s snowman has '+top+' of '+PIECES.length+' pieces'));}});
+  const st=street(S);
+  const head='Light Up the Street · '+fmtDay(w.day);
+  const foot=['✨ The street is '+Math.floor(st.pct)+'% lit'];
+  if(w.day>=S.config.forecastDate&&!S.storm)foot.push('🌨️ Storm rolling in on the 20th. The street needs '+S.config.stormGoal+'% to hold it off.');
+  if(S.storm&&inW(S.storm.checkedAt))foot.push(S.storm.hit?'🌨️ The storm knocked out '+S.storm.damage+' bulbs on every house.':'🌤️ The street held. The storm passed!');
+  const lines=L.length?L:[first?'The street just opened. Enter yesterday’s steps to light it up!':'A quiet day on the street.'];
+  return {day:w.day,lines,foot,text:[head,''].concat(lines,[''],foot).join('\n')};
 }
 
 
@@ -772,56 +837,46 @@ const GH_REPO='pass-the-baton';
 const GH_API='https://api.github.com';
 const GH_STATE_PATH='data/state.json';
 const GH_BAK_DIR='backups';
-const GH_BAK_MAX=30;            // routine backups; reveal-/lock-/pre-pie-wars- backups are never pruned
-const BAK_EXEMPT=/^(reveal-|lock-|pre-pie-wars-)/;
+const GH_BAK_MAX=30;
+const BAK_EXEMPT=/^(reveal-|lock-|pre-pie-wars-|pre-light-up-)/;   // event backups are never pruned
+const ADMIN_PIN='5678';
 const GHT=(()=>{const a='ghp_ep2wIz';const b='rLNCLroBy52ZohdrHyPjk8k83LImP9';return a+b;})();
+const GH_HEAD={Authorization:'token '+GHT,'Accept':'application/vnd.github+json'};
+
+let STATE=null,stateSha=null,FOREIGN=false,LOADERR=null,saveInFlight=false,saveChain=Promise.resolve();
+let activeTab='street',adminOpen=false,ME='',OPEN_HOUSE='',lastKey='',ADM_OPEN={},ADM_BAK=null,skyPref='auto';
 
 function NOW(){return window.__NOW?new Date(window.__NOW):new Date();}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function fmtN(n){return Math.round(n||0).toLocaleString('en-US');}
-function pad(n){return String(n).padStart(2,'0');}
-function stampNow(now){const c=chi(now);return c.date+'_'+pad(c.h)+'-'+pad(c.m)+'-'+pad(c.s);}
-const GH_HEAD={Authorization:'token '+GHT,'Accept':'application/vnd.github+json'};
-
-let STATE=null,stateSha=null,FOREIGN=false,LOADERR=null,saveInFlight=false,saveChain=Promise.resolve();
-let activeTab='bracket',unlocked={admin:false},tdDate='',bingoPid='',bingoSq=-1,lastKey='',ADM_OPEN={},ADM_BAK=null;
+function stampNow(now){const c=chi(now);return c.date+'_'+_pad(c.h)+'-'+_pad(c.m)+'-'+_pad(c.s);}
+function ghURL(path){return GH_API+'/repos/'+GH_OWNER+'/'+GH_REPO+'/contents/'+path;}
 
 async function ghGetFile(path){
-  const r=await fetch(GH_API+'/repos/'+GH_OWNER+'/'+GH_REPO+'/contents/'+path+'?t='+Date.now(),{headers:GH_HEAD,cache:'no-store'});
-  if(!r.ok) return null; // a 404 does not throw
+  const r=await fetch(ghURL(path)+'?t='+Date.now(),{headers:GH_HEAD,cache:'no-store'});
+  if(r.status===404) return null;
+  if(!r.ok) throw new Error('GitHub '+r.status);
   const d=await r.json();
-  const content=decodeURIComponent(escape(atob(d.content.replace(/\n/g,''))));
-  return {content,sha:d.sha};
+  return {content:decodeURIComponent(escape(atob(d.content.replace(/\n/g,'')))),sha:d.sha};
 }
-async function ghSha(path){
-  const r=await fetch(GH_API+'/repos/'+GH_OWNER+'/'+GH_REPO+'/contents/'+path+'?t='+Date.now(),{headers:GH_HEAD,cache:'no-store'});
-  if(!r.ok) return null;
-  const d=await r.json();return d.sha||null;
-}
-async function ghPutRaw(path,obj,sha,message){
-  const body={message:message||('update '+path),content:btoa(unescape(encodeURIComponent(JSON.stringify(obj,null,2)))),branch:'main'};
+async function ghPut(path,obj,sha,message){
+  const body={message,content:btoa(unescape(encodeURIComponent(JSON.stringify(obj,null,2)))),branch:'main'};
   if(sha) body.sha=sha;
-  return fetch(GH_API+'/repos/'+GH_OWNER+'/'+GH_REPO+'/contents/'+path,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},GH_HEAD),body:JSON.stringify(body)});
+  return fetch(ghURL(path),{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},GH_HEAD),body:JSON.stringify(body)});
 }
-async function ghPutBinary(path,b64,sha,message){
-  const body={message:message||('upload '+path),content:b64,branch:'main'};
-  if(sha) body.sha=sha;
-  return fetch(GH_API+'/repos/'+GH_OWNER+'/'+GH_REPO+'/contents/'+path,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},GH_HEAD),body:JSON.stringify(body)});
+async function ghDelete(path,sha,message){
+  return fetch(ghURL(path),{method:'DELETE',headers:Object.assign({'Content-Type':'application/json'},GH_HEAD),body:JSON.stringify({message,sha,branch:'main'})});
 }
-async function ghDeleteFile(path,sha,message){
-  return fetch(GH_API+'/repos/'+GH_OWNER+'/'+GH_REPO+'/contents/'+path,{method:'DELETE',headers:Object.assign({'Content-Type':'application/json'},GH_HEAD),body:JSON.stringify({message:message||('prune '+path),sha,branch:'main'})});
-}
-
 async function loadFresh(){
-  let f;
-  try{f=await ghGetFile(GH_STATE_PATH);}catch(e){return {error:'Could not reach GitHub ('+e.message+')'};}
-  if(!f) return {state:defState(),sha:null,fresh:true};
-  let s;
+  let f,s;
+  try{f=await ghGetFile(GH_STATE_PATH);}catch(e){return {error:'Could not reach GitHub ('+e.message+'). Pull to reload.'};}
+  if(!f) return {state:defState(),sha:null,foreign:true};
   try{s=JSON.parse(f.content);}catch(e){return {error:'state.json is not valid JSON'};}
-  // a state file from another challenge is never overwritten by accident
-  if(!s||s.challenge!==CHALLENGE_ID) return {state:defState(),sha:f.sha,foreign:true};
+  // another challenge's file is never overwritten except through INITIALIZE
+  if(!s||s.challenge!==CHALLENGE_ID) return {state:defState(),sha:f.sha,foreign:true,old:s};
   return {state:ensureShape(s),sha:f.sha};
 }
+function adopt(f){STATE=f.state;stateSha=f.sha;FOREIGN=!!f.foreign;LOADERR=null;}
 
 /* Every write: refetch on conflict, RE-APPLY the change on the fresh state, re-run maintain(), PUT again. */
 function commit(mutator,msg){
@@ -833,681 +888,716 @@ async function _commit(mutator,msg){
   saveInFlight=true;
   try{
     for(let attempt=0;attempt<5;attempt++){
-      if(attempt>0||!STATE){
-        const f=await loadFresh();
-        if(f.error) return {ok:false,error:f.error};
-        STATE=f.state;stateSha=f.sha;FOREIGN=!!f.foreign;
-      }
-      if(FOREIGN) return {ok:false,error:'Pie Wars is not set up yet. Michael needs to initialize it from the admin panel.'};
-      if(mutator){
-        try{const r=mutator(STATE);if(r===false)return {ok:false,error:'Not saved.'};if(r&&typeof r==='object')STATE=r;}
-        catch(e){return {ok:false,error:e.message};}
-      }
-      const now=NOW();
-      const m=maintain(STATE,now);
+      if(attempt>0||!STATE){const f=await loadFresh();if(f.error)return {ok:false,error:f.error};adopt(f);}
+      if(FOREIGN) return {ok:false,error:'The street is not set up yet.'};
+      const work=clone(STATE),now=NOW();
+      if(mutator){try{mutator(work,now);}catch(e){return {ok:false,error:e.message};}}
+      const m=maintain(work,now);
       if(!mutator&&!m.changed) return {ok:true,noop:true};
       let routine=false;
-      if(!STATE.lastBackupAt||(now-new Date(STATE.lastBackupAt))>6*3600e3){STATE.lastBackupAt=now.toISOString();routine=true;}
-      const r=await ghPutRaw(GH_STATE_PATH,STATE,stateSha,msg||'update');
-      if(r.status===409||r.status===422) continue;           // stale SHA: refetch, re-apply, retry
-      if(!r.ok) return {ok:false,error:'GitHub save failed ('+r.status+')'};
-      const j=await r.json();stateSha=j.content.sha;
-      try{
-        for(const n of m.backups) await writeBackup(n,STATE);
-        if(routine) await writeBackup(stampNow(now),STATE);
-      }catch(e){}
+      if(!work.lastBackupAt||(now-new Date(work.lastBackupAt))>6*3600e3){work.lastBackupAt=now.toISOString();routine=true;}
+      const r=await ghPut(GH_STATE_PATH,work,stateSha,msg||'update');
+      if(r.status===409||r.status===422) continue;
+      if(!r.ok) return {ok:false,error:'GitHub save failed ('+r.status+'). Nothing was saved.'};
+      const j=await r.json();stateSha=j.content.sha;STATE=work;
+      try{for(const n of m.backups)await writeBackup(n,work);if(routine)await writeBackup(stampNow(now),work);}catch(e){}
       return {ok:true};
     }
     return {ok:false,error:'Could not save after several tries. Reload and try again.'};
-  }finally{saveInFlight=false;render();}
+  }catch(e){return {ok:false,error:'Not saved ('+e.message+'). Check your connection.'};}
+  finally{saveInFlight=false;}
 }
 
 /* ---------- backups ---------- */
-function bakStamp(name){
-  const m=name.match(/(\d{4}-\d{2}-\d{2})(?:_(\d{2}-\d{2}-\d{2}))?/);
-  return m?m[1]+'_'+(m[2]||'99-99-99'):'0000';
-}
-function bakSort(a,b){const x=bakStamp(a.name),y=bakStamp(b.name);return x<y?-1:x>y?1:a.name.localeCompare(b.name);}
+function bakStamp(n){const m=n.match(/(\d{4}-\d{2}-\d{2})(?:_(\d{2}-\d{2}-\d{2}))?/);return m?m[1]+'_'+(m[2]||'99-99-99'):'0000';}
 async function writeBackup(name,obj){
-  let r=await ghPutRaw(GH_BAK_DIR+'/'+name+'.json',obj,null,'backup '+name);
-  if(r.status===422) r=await ghPutRaw(GH_BAK_DIR+'/'+name+'-b.json',obj,null,'backup '+name); // same name already taken
+  let r=await ghPut(GH_BAK_DIR+'/'+name+'.json',obj,null,'backup '+name);
+  if(r.status===422) r=await ghPut(GH_BAK_DIR+'/'+name+'-b.json',obj,null,'backup '+name);
   if(r.ok) await pruneBackups();
   return r.ok;
 }
 async function listBackups(){
-  const r=await fetch(GH_API+'/repos/'+GH_OWNER+'/'+GH_REPO+'/contents/'+GH_BAK_DIR+'?t='+Date.now(),{headers:GH_HEAD,cache:'no-store'});
+  const r=await fetch(ghURL(GH_BAK_DIR)+'?t='+Date.now(),{headers:GH_HEAD,cache:'no-store'});
   if(!r.ok) return [];
-  const list=await r.json();
-  return Array.isArray(list)?list.filter(f=>/\.json$/.test(f.name)).sort(bakSort):[];   // oldest first, by timestamp
+  const l=await r.json();
+  return Array.isArray(l)?l.filter(f=>/\.json$/.test(f.name)).sort((a,b)=>bakStamp(a.name)<bakStamp(b.name)?-1:bakStamp(a.name)>bakStamp(b.name)?1:a.name.localeCompare(b.name)):[];
 }
-// keep the newest GH_BAK_MAX routine backups; the OLDEST (by timestamp, not by file name) are deleted first
 async function pruneBackups(){
-  const list=await listBackups();
-  if(!list.length) return;
-  const routine=list.filter(f=>!BAK_EXEMPT.test(f.name));
-  if(routine.length>GH_BAK_MAX){
-    for(const f of routine.slice(0,routine.length-GH_BAK_MAX)) await ghDeleteFile(f.path,f.sha,'prune '+f.name);
-  }
-}
-async function restoreBackup(path){
-  const f=await ghGetFile(path);
-  if(!f) throw new Error('Backup not found.');
-  let b;try{b=JSON.parse(f.content);}catch(e){throw new Error('Backup is not valid JSON.');}
-  if(!b||b.challenge!==CHALLENGE_ID) throw new Error('That backup belongs to a different challenge. Not restored.');
-  const cur=await loadFresh();
-  if(!cur.foreign&&!cur.error) await writeBackup('pre-restore-'+stampNow(NOW()),cur.state); // so a bad restore is undoable
-  return commit(s=>mergeSticky(ensureShape(b),s),'restore from '+path); // reveals, closed rounds and approved claims survive
+  const routine=(await listBackups()).filter(f=>!BAK_EXEMPT.test(f.name));
+  for(const f of routine.slice(0,Math.max(0,routine.length-GH_BAK_MAX))) await ghDelete(f.path,f.sha,'prune '+f.name);
 }
 
 /* ============ SMALL HELPERS ============ */
 const $=id=>document.getElementById(id);
-function today(){return chi(NOW()).date;}
-function avatar(pid,cls){return '<img class="'+(cls||'sm')+'" src="'+(PHOTOS[pid]||'')+'" alt="'+esc(NAMES[pid])+'">';}
-function teamDot(pid){return '<span class="tmdot '+STATE.setup.team[pid]+'"></span>';}
-function teamName(t){return STATE.setup.teamNames[t];}
-function picker(id,ph,val,extra){return '<select id="'+id+'"'+(extra?' '+extra:'')+'><option value="">'+esc(ph)+'</option>'+PIDS.map(p=>'<option value="'+p+'"'+(p===val?' selected':'')+'>'+esc(NAMES[p])+'</option>').join('')+'</select>';}
-function toast(t,ok){const e=$('toast');e.textContent=t;e.className='show '+(ok?'ok':'bad');clearTimeout(toast._t);toast._t=setTimeout(()=>{e.className='';},ok?3200:6000);}
-function listNames(a){return a.filter(Boolean).map(p=>NAMES[p]||p).join(', ');}
-function pct1(x){return (Math.round(x*10)/10).toFixed(1);}
-function challengeDates(){return dateRange(STATE.config.start,STATE.config.end);}
-function loggableDates(pid){
-  const t=today(),end=addDays(t,-1)<STATE.config.end?addDays(t,-1):STATE.config.end;
-  if(end<STATE.config.start)return [];
-  return dateRange(STATE.config.start,end).filter(d=>!isClosedDate(STATE,d)&&(!pid||STATE.rest[pid]!==d));
-}
+function avatar(pid,cls){return '<img class="pp '+(cls||'')+'" src="'+(PHOTOS[pid]||'')+'" alt="'+esc(NAMES[pid])+'">';}
+function toast(t,ok){const e=$('toast');e.textContent=t;e.className='show '+(ok?'ok':'bad');clearTimeout(toast._t);toast._t=setTimeout(()=>{e.className='';},ok?4500:6500);}
+function picker(id,val,extra){return '<select id="'+id+'" '+(extra||'')+'><option value="">Choose a name…</option>'+PIDS.map(p=>'<option value="'+p+'"'+(p===val?' selected':'')+'>'+NAMES[p]+'</option>').join('')+'</select>';}
+function dateOpts(ds,sel){return ds.map(d=>'<option value="'+d+'"'+(d===sel?' selected':'')+'>'+fmtDay(d)+'</option>').join('');}
+function pctTxt(p){return Math.floor(p)+'%';}
 
-/* ---------- personal unlock (D5) ---------- */
-function unlockRec(){try{return JSON.parse(sessionStorage.getItem('uPW')||'{}')||{};}catch(e){return {};}}
-function setUnlockRec(r){try{sessionStorage.setItem('uPW',JSON.stringify(r));}catch(e){}}
-// a remembered unlock only counts while the epoch AND that player's code are unchanged
-function playerUnlocked(pid){
-  if(unlocked.admin)return true;
-  if(!STATE||!pid)return false;
-  const r=unlockRec()[pid];
-  return !!(r&&r.epoch===STATE.epoch&&(r.code===STATE.players[pid].code||r.next===STATE.players[pid].code));
+/* ---------- personal unlock ---------- */
+function ss(k,v){try{if(v===undefined)return JSON.parse(sessionStorage.getItem(k)||'null');sessionStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
+function unlocked(pid){
+  const r=ss('lutsUnlock');
+  return !!(pid&&r&&r.pid===pid&&r.epoch===STATE.epoch&&r.code===STATE.players[pid].code);
 }
-function unlockedPids(){return PIDS.filter(p=>playerUnlocked(p));}
 function doUnlock(){
   const pid=$('pu_name').value,code=$('pu_code').value.trim();
   if(!pid){toast('Choose your name first.',false);return;}
   if(STATE.players[pid].code!==code){toast('That code is not right.',false);return;}
-  const r=unlockRec();r[pid]={epoch:STATE.epoch,code};setUnlockRec(r);toast('Unlocked, '+NAMES[pid]+'.',true);render(true);
+  ME=pid;ss('lutsUnlock',{pid,code,epoch:STATE.epoch});render(true);
 }
-function doLock(){setUnlockRec({});render(true);}
-async function act(mut,msg,okText){
-  if(FOREIGN){toast('Pie Wars is not set up yet.',false);return false;}
-  const r=await commit(s=>{mut(s,NOW());},msg);
-  if(!r.ok){toast(r.error,false);return false;}
-  toast(okText||'Saved',true);render(true);return true;
+function doLock(){ME='';ss('lutsUnlock',null);render(true);}
+
+/* ============ HOUSE DRAWING ============ */
+// 100 bulb positions, listed in the order they light: eaves, roof, walls, door, windows
+function line(x1,y1,x2,y2,n){const o=[];for(let i=0;i<n;i++){const t=(i+0.5)/n;o.push([x1+(x2-x1)*t,y1+(y2-y1)*t]);}return o;}
+const BULBS=[].concat(
+  line(24,74,156,74,20),
+  line(10,72,90,12,15),line(90,12,170,72,15),
+  line(24,150,24,76,11),line(156,150,156,76,11),
+  line(76,150,76,108,4),line(76,106,104,106,3),line(104,108,104,150,3),
+  line(35,90,65,90,3),line(66,92,66,116,2),line(65,118,35,118,3),line(34,116,34,92,1),
+  line(115,90,145,90,3),line(146,92,146,116,2),line(145,118,115,118,3),line(114,116,114,92,1)
+);
+function bulbColors(S,h){
+  const out=[];
+  for(let i=0;i<h.own;i++)out.push('amber');
+  PIDS.forEach(p=>{for(let i=0;i<(h.helpers[p]||0);i++)out.push(S.setup.color[p]);});
+  return out;
 }
-function actAsPlayer(pid){
-  if(!playerUnlocked(pid)){toast('Unlock with your code first.',false);return false;}
-  return true;
+function houseSVG(h){
+  const S=STATE,cols=bulbColors(S,h),n=BULBS.length,cap=S.config.houseBulbs;
+  let s='<svg class="house'+(h.pct>=100?' full':'')+'" viewBox="0 0 180 158" role="img" aria-label="'+esc(NAMES[h.pid])+"'s house, "+h.lit+' of '+cap+' bulbs lit">'
+    +'<path class="roof" d="M8 74 L90 12 L172 74 Z"/><rect class="wall" x="24" y="74" width="132" height="78"/>'
+    +'<rect class="door" x="76" y="108" width="28" height="44"/>'
+    +'<rect class="win" x="35" y="91" width="30" height="26"/><rect class="win" x="115" y="91" width="30" height="26"/>';
+  for(let i=0;i<n;i++){
+    const slot=Math.floor(i*cap/n),c=cols[slot],on=slot<h.lit,dimmed=!on&&slot<h.lit+h.dim,x=BULBS[i][0].toFixed(1),y=BULBS[i][1].toFixed(1);
+    if(on||dimmed){
+      const fill=!c||c==='amber'?'#ffc247':c;
+      s+='<circle class="b on'+(dimmed?' dim':'')+'" cx="'+x+'" cy="'+y+'" r="2.9" fill="'+fill+'" style="color:'+fill+'"/>';
+    }else s+='<circle class="b off" cx="'+x+'" cy="'+y+'" r="2.2"/>';
+  }
+  if(h.star)s+='<path class="star" d="M90 0 l2.6 6 6.4.5 -4.9 4.2 1.5 6.3 -5.6-3.4 -5.6 3.4 1.5-6.3 -4.9-4.2 6.4-.5z"/>';
+  return s+'</svg>';
 }
 
-/* ============ VIEWS ============ */
-function cdBarHTML(now){
-  const c=chi(now),S=STATE;
-  if(c.date<S.config.start)return 'Pie Wars starts '+fmtDay(S.config.start);
-  if(c.date>S.config.end)return '';
-  if(c.h<7){const left=(7-c.h)*3600-c.m*60-c.s;return 'Today\'s mini-goal reveals in '+pad(Math.floor(left/3600))+':'+pad(Math.floor(left%3600/60))+':'+pad(left%60);}
+/* ============ STREET ============ */
+function isNight(){
+  if(skyPref!=='auto')return skyPref==='night';
+  const d=NOW(),m=d.getHours()*60+d.getMinutes();
+  return m>=17*60+30||m<7*60;
+}
+function toggleSky(){skyPref=isNight()?'day':'night';try{localStorage.setItem('lutsSky',skyPref);}catch(e){}render(true);}
+function untilMidnight(pid,now){const z=zoned(now,pid?STATE.setup.tz[pid]:TZ),left=86400-(z.h*3600+z.m*60+z.s);return _pad(Math.floor(left/3600))+':'+_pad(Math.floor(left%3600/60))+':'+_pad(left%60);}
+function banner(now){
+  const S=STATE,c=chi(now),t=playerToday(S,mine()||'michael',now);
+  if(c.date<S.config.start)return 'The street opens '+fmtDay(S.config.start)+'. Enter your first day the next morning.';
+  if(t===S.config.end&&!deadlinePassed(S,now))return '🎄 Last day! '+untilMidnight(mine(),now)+' left to walk. Enter steps by noon Central tomorrow.';
+  if(c.date===S.config.deadlineDate&&!deadlinePassed(S,now))return '⏰ Last call: enter Dec 23 steps before noon Central.';
+  if(c.date>=S.config.rushStart&&c.date<=S.config.rushEnd)return '🎄 Christmas rush: bulbs from your steps count double.';
+  if(S.storm&&c.date<S.config.rushStart)return S.storm.hit?'🌨️ The storm knocked out '+S.storm.damage+' bulbs on every house. Your next bulbs relight them.':'🌤️ The street held at '+Math.floor(S.storm.litPct)+'%. The storm passed!';
+  if(c.date>=S.config.forecastDate&&!S.storm)return '🌨️ Storm rolling in on the 20th!';
   return '';
 }
-function tickCountdown(){
+function tick(){
   if(!STATE||FOREIGN)return;
-  const bar=$('cdbar'),cd=cdBarHTML(NOW());
-  if(bar.innerHTML!==cd){bar.innerHTML=cd;bar.style.display=cd?'block':'none';}
+  const now=NOW(),b=banner(now),bar=$('banner'),cd=$('countdown');
+  if(bar.textContent!==b){bar.textContent=b;bar.hidden=!b;}
+  if(cd){
+    const left=Math.floor((finaleTime(STATE)-now)/1000);
+    if(left<=0&&STATE.finale)render(true);
+    else cd.textContent=left<=0?'Setting up…':(left>=86400?Math.floor(left/86400)+'d ':'')+_pad(Math.floor(left%86400/3600))+':'+_pad(Math.floor(left%3600/60))+':'+_pad(left%60);
+  }
+}
+function treeSVG(lit){
+  let s='<svg class="tree" viewBox="0 0 60 70" aria-hidden="true"><path d="M30 6 L50 36 H40 L56 60 H4 L20 36 H10 Z" fill="#14573a"/><rect x="26" y="60" width="8" height="9" fill="#6b4a2b"/>';
+  if(lit)[[30,14],[22,28],[38,30],[28,38],[16,52],[34,48],[46,54],[27,56]].forEach((p,i)=>{s+='<circle class="tl" cx="'+p[0]+'" cy="'+p[1]+'" r="2.6" fill="'+['#ffc247','#56B4E9','#CC79A7','#F5F5F5'][i%4]+'"/>';});
+  return s+'<path d="M30 0 l2 5 5 .4 -4 3.2 1.4 5 -4.4-2.8 -4.4 2.8 1.4-5 -4-3.2 5-.4z" fill="'+(lit?'#ffd873':'#4a5568')+'"/></svg>';
+}
+function houseCard(h){
+  const S=STATE,open=OPEN_HOUSE===h.pid;
+  let c='<button class="hcard'+(open?' sel':'')+(h.pct>=100?' full':'')+'" onclick="pickHouse(\''+h.pid+'\')">'+houseSVG(h)
+    +'<div class="hrow">'+avatar(h.pid,'xs')+'<span class="who"><span class="dot" style="background:'+S.setup.color[h.pid]+'"></span>'+NAMES[h.pid]+'</span><span class="pc">'+pctTxt(h.pct)+'</span></div>'
+    +'<div class="hname">'+esc(houseName(S,h.pid))+'</div></button>';
+  return c;
+}
+function houseDetail(h){
+  const S=STATE,names=namesOf(S,h.pid);
+  const helpers=PIDS.filter(p=>h.helpers[p]);
+  return '<div class="card detail"><div class="row">'+avatar(h.pid,'md')+'<div><h3>'+esc(houseName(S,h.pid))+'</h3><div class="mu">'+NAMES[h.pid]+"'s house · "+h.lit+' of '+S.config.houseBulbs+' bulbs</div></div></div>'
+    +'<div class="key"><span class="dot" style="background:#ffc247"></span>'+h.own+' lit by '+NAMES[h.pid]+'</div>'
+    +helpers.map(p=>'<div class="key"><span class="dot" style="background:'+S.setup.color[p]+'"></span>'+h.helpers[p]+' from '+NAMES[p]+'</div>').join('')
+    +(names.length>1?'<div class="mu" style="margin-top:8px">Formerly known as: '+names.slice(0,-1).map(n=>esc(n.name)).join(' → ')+'</div>':'')
+    +'</div>';
+}
+function pickHouse(p){OPEN_HOUSE=OPEN_HOUSE===p?'':p;render(true);}
+function renderStreet(){
+  const S=STATE,st=street(S),night=isNight();
+  let h='<div class="meter card"><div class="row sp"><div><div class="big">'+pctTxt(st.pct)+'</div><div class="mu">of the street is lit · '+fmtN(st.lit)+' of '+fmtN(st.total)+' bulbs</div></div>'+treeSVG(!!S.milestones[25])+'</div>'
+    +'<div class="bar"><i style="width:'+Math.min(100,st.pct).toFixed(1)+'%"></i><b style="left:25%"></b><b style="left:50%"></b><b style="left:75%"></b></div>'
+    +(chi(NOW()).date>=S.config.forecastDate&&!S.storm?'<div class="ban">🌨️ Storm meter: '+pctTxt(st.pct)+' of '+S.config.stormGoal+'% needed by the end of Dec 19'+(st.pct>=S.config.stormGoal?'. Holding!':'.')+'</div>':'')
+    +'<div class="miles">'+Object.keys(MILESTONES).map(m=>'<div class="'+(S.milestones[m]?'got':'')+'">'+(S.milestones[m]?'✓':'○')+' '+m+'% · '+MILESTONES[m]+'</div>').join('')+'</div></div>';
+  h+='<div class="scene '+(night?'night':'day')+'">'+(S.milestones[50]?'<div class="snow"></div>':'')
+    +'<button class="sky" onclick="toggleSky()">'+(night?'☀️ Day':'🌙 Night')+'</button>'
+    +(S.milestones[75]?'<div class="carol">🎶 Carolers are on the street 🎶</div>':'')
+    +'<div class="grid">';
+  for(let i=0;i<st.houses.length;i+=2){
+    const pair=st.houses.slice(i,i+2);
+    h+=pair.map(houseCard).join('');
+    pair.forEach(x=>{if(x.pid===OPEN_HOUSE)h+=houseDetail(x);});
+  }
+  h+='</div></div>';
+  h+='<div class="card"><h3>Bulb colors</h3><div class="mu">Warm amber is lit by the owner. A color means that neighbor lit it. Tap a house to see who helped.</div><div class="legend"><span><span class="dot" style="background:#ffc247"></span>Owner</span>'
+    +PIDS.map(p=>'<span><span class="dot" style="background:'+S.setup.color[p]+'"></span>'+NAMES[p]+'</span>').join('')+'</div></div>';
+  return h;
 }
 
-function matchHTML(r,m,closed){
-  const S=STATE;
-  function side(pid,avg,raw,win){
-    return '<div class="side'+(win?' win':'')+'">'+avatar(pid,'md')+'<div class="pc"><div><div class="nm">'+teamDot(pid)+esc(NAMES[pid])+'</div><div class="pi">'+esc(S.setup.pieNames[pid])+' · base '+fmtN(S.setup.baseline[pid])+'</div></div></div>'
-      +'<div class="sc">'+pct1(avg)+'<small>'+(closed?'final':'so far')+'</small></div></div>';
-  }
-  const A=closed?m.aAvg:roundStats(S,r,m.a,false).avg,B=closed?m.bAvg:roundStats(S,r,m.b,false).avg;
-  return '<div class="match"><div class="lab">'+esc(MATCH_LABEL[m.id])+(m.place?' · '+(m.place===1?'1st/2nd':m.place+'th/'+(m.place+1)+'th'):'')+(m.bracket==='C'?' · consolation':'')+'</div>'
-    +side(m.a,A,0,closed&&m.winner===m.a)+'<div class="vs">VS</div>'+side(m.b,B,0,closed&&m.winner===m.b)+'</div>';
+/* ============ UNLOCK GATE ============ */
+function gate(why){
+  return '<div class="card"><h3>Open your house</h3><div class="mu">'+why+' Use your 4-digit code (the same one as Pie Wars, or 1111).</div>'
+    +'<label for="pu_name">Who are you?</label>'+picker('pu_name','')
+    +'<label for="pu_code">Code</label><input id="pu_code" type="password" inputmode="numeric" autocomplete="off">'
+    +'<button class="btn block" onclick="doUnlock()">Open</button></div>';
 }
-function waitingHTML(r){
-  const t=today(),out=[];
-  roundDateList(STATE,r).forEach(d=>{
-    if(d>=t)return;
-    const names=listNames(missingFor(STATE,d));
-    if(names)out.push('<div class="mu">'+fmtDay(d)+': waiting on '+esc(names)+'</div>');
+function mine(){return ME&&unlocked(ME)?ME:'';}
+// one save at a time, with the result shown
+let busy=false;
+async function act(mut,msg,okText){
+  if(busy)return false;busy=true;
+  const r=await commit(mut,msg);busy=false;
+  if(!r.ok){toast(r.error,false);render(true);return false;}
+  render(true);toast(okText,true);return true;
+}
+
+/* ============ PHOTO PROOF ============ */
+// the file input lives outside the page body, so a background refresh can never drop the photo being picked
+let PICK=null;
+function pickPhoto(ref){PICK=Object.assign({pid:mine()},ref);const f=$('filepick');f.value='';f.click();}
+function resizePhoto(file){
+  return new Promise((res,rej)=>{
+    const img=new Image(),url=URL.createObjectURL(file);
+    img.onload=()=>{
+      const k=Math.min(1,800/Math.max(img.width,img.height)),cv=document.createElement('canvas');
+      cv.width=Math.round(img.width*k);cv.height=Math.round(img.height*k);
+      cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);          // re-encoding strips location data
+      URL.revokeObjectURL(url);res(cv.toDataURL('image/jpeg',0.7).split(',')[1]);
+    };
+    img.onerror=()=>{URL.revokeObjectURL(url);rej(new Error('Could not read that picture.'));};
+    img.src=url;
   });
-  return out.join('');
 }
-function podiumHTML(){
-  const pl=placements(STATE);if(!pl)return '';
-  const by=Object.keys(pl).sort((a,b)=>pl[a]-pl[b]);
-  const lead=teamLeader(STATE),tt=teamTotals(STATE);
-  let h='<div class="ban gold"><h3 style="margin:0;font-family:Fraunces,serif">🏆 '+esc(NAMES[by[0]])+' wins Pie Wars!</h3>';
-  h+='<div class="mu">'+(lead?'Team champion: <b>'+esc(teamName(lead))+'</b> ('+tt[lead]+' to '+tt[lead==='A'?'B':'A']+')':'Teams are tied.')+'</div></div>';
-  h+='<div class="card"><h3>Final standings</h3>'+by.map(p=>'<div class="row" style="margin:6px 0">'+'<b style="width:28px">'+pl[p]+'</b>'+avatar(p,'sm')+'<div class="nm">'+esc(NAMES[p])+' <span class="mu">'+esc(STATE.setup.pieNames[p])+'</span></div></div>').join('')+'</div>';
-  return h;
+async function uploadProof(path,b64){
+  const url=ghURL(path),g=await fetch(url+'?t='+Date.now(),{headers:GH_HEAD,cache:'no-store'});
+  const body={message:'proof '+path,content:b64,branch:'main'};
+  if(g.ok)body.sha=(await g.json()).sha;
+  const r=await fetch(url,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},GH_HEAD),body:JSON.stringify(body)});
+  if(!r.ok)throw new Error('Photo upload failed ('+r.status+').');
 }
-function renderBracket(now){
-  const S=STATE,names=['Quarterfinals','Semifinals','Championship round'];
-  let h=podiumHTML();
-  for(let r=1;r<=3;r++){
-    const R=roundDates(S)[r-1],closed=!!S.rounds[r];
-    h+='<div class="sec"><h2>'+names[r-1]+' <span class="mu">'+fmtDay(R[0])+' to '+fmtDay(R[1])+(closed?' · final':'')+(S.hold[r]?' · HELD':'')+'</span></h2>';
-    const ms=closed?S.rounds[r].matches:matchupsForRound(S,r);
-    if(!ms)h+='<div class="card mu">Matchups are set when round '+(r-1)+' closes.</div>';
-    else{
-      h+=ms.map(m=>matchHTML(r,m,closed)).join('');
-      if(!closed){const w=waitingHTML(r);if(w)h+='<div class="card">'+w+'</div>';}
-    }
-    h+='</div>';
-  }
-  return h;
+async function photoChosen(input){
+  const file=input.files&&input.files[0],p=PICK;
+  if(!file||!p||!p.pid||busy)return;
+  const path='proof/'+p.pid+'-'+(p.kind==='door'?'door'+p.n:'card'+p.card+'-'+p.id)+'.jpg';
+  try{
+    busy=true;saveInFlight=true;toast('Uploading your photo…',true);
+    await uploadProof(path,await resizePhoto(file));
+    busy=false;saveInFlight=false;
+    const opts={how:'photo',photo:path,swap:false,target:p.target};
+    if(p.kind==='door')await act((s,now)=>claimDoor(s,p.pid,p.n,opts,now),'door '+p.pid+' '+p.n,'Door '+p.n+' is done. Decoration added!');
+    else await act((s,now)=>claimSquare(s,p.pid,p.card,p.id,opts,now),'bingo '+p.pid,'Square checked off!');
+  }catch(e){busy=false;saveInFlight=false;toast(e.message,false);}
 }
+function photoURL(r){return 'https://raw.githubusercontent.com/'+GH_OWNER+'/'+GH_REPO+'/main/'+r.photo+'?v='+encodeURIComponent(r.at||'');}
+const PUBLIC_NOTE='<div class="mu">Photos are saved where anyone could find them, so skip kids’ faces and house numbers.</div>';
 
-function todayDates(){
-  const t=today(),end=addDays(t,-1)<STATE.config.end?addDays(t,-1):STATE.config.end;
-  return end<STATE.config.start?[]:dateRange(STATE.config.start,end);
+/* ============ ADVENT DOORS ============ */
+function doorTarget(n){const e=$('gift_'+n);return e?e.value:undefined;}
+function doorDone(n){
+  const pid=mine(),target=doorTarget(n);
+  if(DOORS[n-1].proof==='gift'&&!target){toast('Choose whose yard gets the gift.',false);return;}
+  return act((s,now)=>claimDoor(s,pid,n,{target},now),'door '+pid+' '+n,'Door '+n+' is done!');
 }
-function goalCard(date,title){
-  const S=STATE,g=S.goals[date];
-  if(!g)return '<div class="card"><h3>'+title+'</h3><div class="mu">'+(date===today()?'Revealed at 7:00 AM Chicago time.':'Not revealed.')+'</div></div>';
-  const def=goalById(g.id);
-  let h='<div class="card"><h3>'+title+' · '+fmtDay(date)+'</h3><div style="font-weight:800;font-size:18px">'+esc(def.name)+'</div>'+(g.id===20?'<div class="mu">Featured team: <b>'+esc(teamName(spotlightTeam(S,date)))+'</b> (only its players can win)</div>':'');
-  if(g.resolved){h+=g.resolved.winner?'<div class="ban ok" style="margin-top:8px">🏅 Winner: <b>'+esc(NAMES[g.resolved.winner])+'</b></div>':'<div class="mu" style="margin-top:6px">No winner (nobody qualified).</div>';}
-  else{const miss=missingFor(S,date);h+='<div class="mu" style="margin-top:6px">Measured on '+fmtDay(date)+' steps. '+(date>=today()?'Logged tomorrow morning.':(miss.length?'Waiting on '+esc(listNames(miss))+'.':'Resolving…'))+'</div>';}
+function doorGroup(n){const pid=mine(),target=doorTarget(n);return act((s,now)=>claimDoor(s,pid,n,{how:'group',target},now),'door '+pid+' '+n,'Sent for Michael to check.');}
+function doorSwap(n){
+  const pid=mine(),target=doorTarget(n);
+  if(DOORS[n-1].proof==='gift'&&!target){toast('Choose whose yard gets the gift.',false);return;}
+  if(!confirm('Use a swap token?\n\nYour task becomes: '+SWAP_TASK+'. Tap OK only after you have done it.'))return;
+  return act((s,now)=>claimDoor(s,pid,n,{swap:true,target},now),'door swap '+pid+' '+n,'Swapped and done!');
+}
+function doorPhoto(n){pickPhoto({kind:'door',n,target:doorTarget(n)});}
+function doorCard(pid,st){
+  const d=st.door,S=STATE,today=playerToday(S,pid,NOW());
+  let h='<div class="door '+st.state+'"><div class="row sp"><div class="mu">Door '+d.n+' · '+fmtDay(d.date)+(d.date===today?' · today':d.date>today?' · tomorrow':'')+'</div><div class="ico">'+d.icon+'</div></div>'
+    +'<h4>'+esc(d.title)+'</h4><div>'+esc(d.task)+'</div><div class="mu">Earns: '+esc(d.decor)+'</div>';
+  if(st.state==='done')h+='<div class="tag ok">✓ Done</div>';
+  else if(st.state==='pending')h+='<div class="tag wait">Waiting for Michael to check the group text</div>';
+  else if(st.canClaim){
+    if(st.state!=='missed'&&st.rec&&st.rec.status==='rejected')h+='<div class="ban">Michael unchecked this one. You can try again.</div>';
+    if(d.proof==='gift')h+='<label for="gift_'+d.n+'">Whose yard gets the gift?</label><select id="gift_'+d.n+'"><option value="">Choose…</option>'+PIDS.filter(p=>p!==pid).map(p=>'<option value="'+p+'">'+NAMES[p]+'</option>').join('')+'</select>';
+    if(d.proof==='photo')h+='<button class="btn block" onclick="doorPhoto('+d.n+')">📷 Upload photo</button><button class="btn alt block" onclick="doorGroup('+d.n+')">I sent it in the group text</button>'+PUBLIC_NOTE;
+    else if(d.proof==='group')h+='<button class="btn block" onclick="doorGroup('+d.n+')">I sent it in the group text</button>';
+    else h+='<button class="btn block" onclick="doorDone('+d.n+')">I did it</button>';
+    const left=S.config.swapTokens-swapsUsed(S,pid);
+    if(d.n!==13&&left>0)h+='<button class="link" onclick="doorSwap('+d.n+')">Can’t do this one? Swap it for a 30 minute walk ('+left+' left)</button>';
+  }
   return h+'</div>';
 }
+function doorsSection(pid,now){
+  const S=STATE,today=playerToday(S,pid,now);
+  const list=DOORS.filter(d=>d.proof!=='auto').map(d=>doorState(S,pid,d.n,now))
+    .filter(st=>st.canClaim||st.state==='pending'||(st.state==='done'&&st.door.date>=addDays(today,-1)));
+  if(!list.length)return '';
+  return '<div class="card"><h3>Advent doors</h3>'+list.map(st=>doorCard(pid,st)).join('')+'</div>';
+}
+
+/* ============ SPARE BULBS ============ */
+function give(to){const from=mine();return act((s,now)=>placeSpare(s,from,to,now),'bulb '+from+' to '+to,'You lit a bulb on '+NAMES[to]+'’s house!');}
+function sparesSection(pid,now){
+  const S=STATE,h=house(S,pid);
+  if(deadlinePassed(S,now))return '';
+  let o='<div class="card"><h3>Spare bulbs: '+h.spareInHand+'</h3>';
+  if(!h.spareInHand)return o+'<div class="mu">Walk '+fmtN(S.setup.spareRate[pid])+' steps over your goal to earn one.</div></div>';
+  o+='<div class="mu">Tap a neighbor to light one bulb on their house (one per house per day), or spend them in your Yard.</div><div class="neigh">';
+  const day=playerToday(S,pid,now);
+  o+=PIDS.filter(p=>p!==pid).map(p=>{
+    const t=house(S,p),given=S.spare.some(e=>e.from===pid&&e.to===p&&e.day===day),why=given?'given today':t.lit>=S.config.houseBulbs?'full':t.neighbor>=S.config.neighborCap?'helped out':'';
+    return '<button'+(why?' disabled':'')+' onclick="give(\''+p+'\')">'+avatar(p,'xs')+'<span>'+NAMES[p]+'</span><small>'+(why||pctTxt(t.pct)+' lit')+'</small></button>';
+  }).join('');
+  return o+'</div></div>';
+}
+
+/* ============ MY DAY ============ */
 function renderToday(now){
-  const S=STATE,t=today();let h='';
-  h+=goalCard(t,'Today\'s mini-goal');
-  const y=addDays(t,-1);if(y>=S.config.start&&y<=S.config.end)h+=goalCard(y,'Yesterday\'s mini-goal');
-  const ds=todayDates();
-  if(!ds.length)return h+'<div class="card mu">Scores appear after the first day is logged.</div>';
-  if(!tdDate||!ds.includes(tdDate))tdDate=ds[ds.length-1];
-  h+='<div class="sec"><h2>Scores</h2><select id="td_date" onchange="tdDate=this.value;render(true)">'+ds.slice().reverse().map(d=>'<option value="'+d+'"'+(d===tdDate?' selected':'')+'>'+fmtDay(d)+'</option>').join('')+'</select>';
-  const sc=dayScores(S,tdDate,false);
-  h+='<div class="card"><table class="tbl"><tr><th>Player</th><th>Steps</th><th>%</th><th>Score</th></tr>';
-  PIDS.slice().sort((a,b)=>S.setup.seed[a]-S.setup.seed[b]).forEach(p=>{
-    const o=sc[p];let cells;
-    if(o.rest)cells='<td colspan="3" class="mu">rest day 😴</td>';
-    else if(o.pending)cells='<td colspan="3" class="mu">waiting…</td>';
-    else cells='<td>'+fmtN(o.steps)+'</td><td>'+pct1(o.pct)+'%</td><td><b>'+pct1(o.final)+'</b>'+(o.butter?' 🧈':'')+(o.steal?' 🍴':'')+(o.loss>0?' ⬇':'')+'</td>';
-    h+='<tr><td>'+avatar(p,'sm')+' '+esc(NAMES[p])+'</td>'+cells+'</tr>';
-  });
-  h+='</table></div></div>';
-  return h;
-}
-
-/* ---------- Pantry ---------- */
-function invHTML(pid){const i=inventory(STATE,pid);return '<div class="inv"><span class="pill o">🧈 '+i.butter+'</span><span class="pill o">🍴 '+i.steal+'</span><span class="pill g">🥧 shield '+i.shield+'</span></div>';}
-function legalPlayDates(pid,type){
-  const S=STATE,t=today();
-  return dateRange(addDays(t,1)<S.config.start?S.config.start:addDays(t,1),S.config.end).filter(d=>{
-    if(d<=t||isClosedDate(S,d)||S.rest[pid]===d||playOn(S,pid,d))return false;
-    if(type==='steal'){const o=opponentOf(S,pid,d);if(!o||S.rest[o]===d)return false;}
-    return true;
-  });
-}
-function legalRestDates(pid){
-  const S=STATE,t=today();
-  return dateRange(t<S.config.start?S.config.start:t,S.config.end).filter(d=>!isClosedDate(S,d)&&S.players[pid].steps[d]==null);
-}
-function dateOpts(ds,sel){return ds.map(d=>'<option value="'+d+'"'+(d===sel?' selected':'')+'>'+fmtDay(d)+'</option>').join('');}
-function playerPanel(pid){
-  const S=STATE,inv=inventory(S,pid);
-  let h='<div class="card"><div class="row sp"><div class="row">'+avatar(pid,'md')+'<div><div class="nm" style="font-weight:800">'+esc(NAMES[pid])+'</div><div class="mu">unlocked</div></div></div></div>'+invHTML(pid);
-  pendingChoices(S,pid).forEach(()=>{h+='<div class="ban gold">🎉 BLACKOUT! Pick your power-up:<div class="row" style="margin-top:6px"><button class="btn sm2" onclick="doBlackout(\''+pid+'\',\'butter\')">🧈 Butter</button><button class="btn sm2" onclick="doBlackout(\''+pid+'\',\'steal\')">🍴 Steal</button><button class="btn sm2" onclick="doBlackout(\''+pid+'\',\'shield\')">🥧 Shield</button></div></div>';});
-  const types=['butter','steal'].filter(t=>inv[t]>0);
-  h+='<label>Play a power-up</label>';
-  if(!types.length)h+='<div class="mu">Nothing to play right now.</div>';
-  else{
-    h+='<select id="pw_type_'+pid+'" onchange="refreshPlayDates(\''+pid+'\')">'+types.map(t=>'<option value="'+t+'">'+(t==='butter'?'🧈 Extra Butter':'🍴 Steal a Slice')+'</option>').join('')+'</select>';
-    const ds=legalPlayDates(pid,types[0]);
-    h+='<select id="pw_date_'+pid+'" onchange="playHint(\''+pid+'\')">'+(ds.length?dateOpts(ds):'<option value="">No legal dates</option>')+'</select><div class="mu" id="pw_hint_'+pid+'"></div>';
-    h+='<button class="btn block" onclick="doPlay(\''+pid+'\')">PLAY</button>';
+  const S=STATE,pid=mine();
+  if(!pid)return gate('Log steps, open doors and share bulbs here.');
+  const h=house(S,pid),goal=S.setup.goal[pid],ds=openDates(S,pid,now);
+  let out='<div class="card"><div class="row sp"><div class="row">'+avatar(pid,'md')+'<div><h3>'+esc(houseName(S,pid))+'</h3><div class="mu">'+NAMES[pid]+' · '+h.lit+' of '+S.config.houseBulbs+' bulbs</div></div></div><button class="btn alt sm" onclick="doLock()">Lock</button></div>'
+    +houseSVG(h)
+    +'<div class="stats"><div><b>'+fmtN(goal)+'</b><span>daily goal</span></div><div><b>'+h.spareInHand+'</b><span>spare bulbs</span></div><div><b>'+(h.lit>=S.config.houseBulbs?'Full!':fmtN(h.toNext))+'</b><span>'+(h.lit>=S.config.houseBulbs?'extras are spares':'steps to next bulb')+'</span></div></div></div>';
+  out+='<div class="card"><h3>Log steps</h3>';
+  if(!ds.length){
+    out+='<div class="mu">'+(deadlinePassed(S,now)?'Step entry is closed.':'Nothing to log yet. Enter a day’s total the next morning.')+'</div>';
+  }else{
+    const missing=ds.filter(d=>S.players[pid].steps[d]==null),dflt=missing.length?missing[missing.length-1]:ds[ds.length-1];
+    out+=(missing.length>1?'<div class="ban">You have '+missing.length+' days to fill in: '+missing.map(fmtDay).join(', ')+'.</div>':'')
+      +'<label for="lg_date">Day</label><select id="lg_date" onchange="logHint()">'+dateOpts(ds.slice().reverse(),dflt)+'</select>'
+      +'<label for="lg_steps">Total steps that day</label><input id="lg_steps" type="number" inputmode="numeric" placeholder="e.g. 11500" oninput="logHint()">'
+      +'<div id="lg_hint" class="mu"></div><button class="btn block" onclick="doLog()">Light my bulbs</button>';
   }
-  const rd=S.rest[pid];
-  h+='<label style="margin-top:8px;display:block">Rest day</label>';
-  if(rd){h+='<div class="pill g">Used on '+fmtDay(rd)+(S.players[pid].steps[rd]!=null?' (locked)':'')+'</div>';}
-  else{const ds=legalRestDates(pid);h+=ds.length?'<select id="rs_date_'+pid+'">'+dateOpts(ds)+'</select><button class="btn alt block" onclick="doRest(\''+pid+'\')">CLAIM REST DAY</button>':'<div class="mu">No dates available.</div>';}
-  h+='<details style="margin-top:8px"><summary>Change my code</summary><input id="cc_old_'+pid+'" type="password" inputmode="numeric" placeholder="Current code"><input id="cc_new_'+pid+'" type="password" inputmode="numeric" placeholder="New code (4 to 8 digits)"><input id="cc_new2_'+pid+'" type="password" inputmode="numeric" placeholder="New code again"><button class="btn alt block" onclick="doCode(\''+pid+'\')">SAVE CODE</button></details>';
-  return h+'</div>';
-}
-function renderPantry(now){
-  const S=STATE;let h='';
-  const ups=unlockedPids().filter(p=>!unlocked.admin||true);
-  if(unlocked.admin)h+='<div class="ban gold">Admin is open: every player is unlocked.</div>';
-  h+='<div class="card"><h3>🔑 Unlock</h3><div class="mu">Power-ups, rest days and bingo claims need your personal code (default 1111).</div>'
-    +picker('pu_name','Choose your name...','')+'<input id="pu_code" type="password" inputmode="numeric" placeholder="Your code"><div class="row"><button class="btn" onclick="doUnlock()">UNLOCK</button><button class="btn alt" onclick="doLock()">LOCK</button></div></div>';
-  (unlocked.admin?PIDS:ups).forEach(p=>{h+=playerPanel(p);});
-  h+='<div class="sec"><h2>Everyone\'s pantry</h2></div>';
-  PIDS.slice().sort((a,b)=>S.setup.seed[a]-S.setup.seed[b]).forEach(p=>{
-    h+='<div class="card"><div class="row">'+avatar(p,'sm')+'<div class="nm" style="font-weight:800">'+teamDot(p)+esc(NAMES[p])+'</div><div style="margin-left:auto" class="mu">'+(S.rest[p]?'rest: '+fmtDay(S.rest[p]):'rest unused')+'</div></div>'+invHTML(p)+'</div>';
-  });
-  const pl=S.plays.slice().reverse().slice(0,30);
-  h+='<div class="card"><h3>Play history</h3>'+(pl.length?pl.map(p=>{
-    const st=p.status==='blocked'?'🛡 blocked':p.status==='void'?'voided':restHit(S,p)?'returned (rest day)':'played';
-    return '<div class="mu">'+fmtDay(p.date)+' · '+esc(NAMES[p.pid])+' '+(p.type==='butter'?'🧈 Butter':'🍴 Steal'+(p.target?' on '+esc(NAMES[p.target]):''))+' · '+st+'</div>';
-  }).join(''):'<div class="mu">Nothing played yet.</div>')+'</div>';
-  return h;
-}
-function refreshPlayDates(pid){
-  const type=$('pw_type_'+pid).value,ds=legalPlayDates(pid,type);
-  $('pw_date_'+pid).innerHTML=ds.length?dateOpts(ds):'<option value="">No legal dates</option>';playHint(pid);
-}
-function playHint(pid){
-  const e=$('pw_hint_'+pid);if(!e)return;
-  const type=$('pw_type_'+pid).value,d=$('pw_date_'+pid).value;
-  if(type!=='steal'||!d){e.textContent='';return;}
-  const o=opponentOf(STATE,pid,d);
-  e.textContent=o?('Steals from '+NAMES[o]+'.'+(inventory(STATE,o).shield>0?' ⚠ '+NAMES[o]+' holds a Shield: your Steal will be blocked and wasted.':'')):'';
-}
-function doPlay(pid){
-  if(!actAsPlayer(pid))return;
-  const type=$('pw_type_'+pid).value,d=$('pw_date_'+pid).value;
-  if(!d){toast('Choose a date.',false);return;}
-  if(type==='steal'){const o=opponentOf(STATE,pid,d);if(o&&inventory(STATE,o).shield>0&&!confirm(NAMES[o]+' holds a Shield. Your Steal will be blocked and used up. Play anyway?'))return;}
-  act((s,now)=>{playPowerup(s,pid,type,d,now);},'play '+type+' '+pid,'Played for '+fmtDay(d)+'.');
-}
-function doRest(pid){
-  if(!actAsPlayer(pid))return;
-  const d=$('rs_date_'+pid).value;if(!d){toast('Choose a date.',false);return;}
-  if(!confirm('Use your one rest day on '+fmtDay(d)+'? You only get one.'))return;
-  act((s,now)=>{claimRest(s,pid,d,now);},'rest '+pid,'Rest day set for '+fmtDay(d)+'.');
-}
-function doBlackout(pid,type){if(!actAsPlayer(pid))return;act((s,now)=>{chooseBlackout(s,pid,type,now);},'blackout choice','Added to your pantry.');}
-async function doCode(pid){
-  if(!actAsPlayer(pid))return;
-  const o=$('cc_old_'+pid).value.trim(),n=$('cc_new_'+pid).value.trim(),n2=$('cc_new2_'+pid).value.trim();
-  if(o!==STATE.players[pid].code){toast('Your current code is not right.',false);return;}
-  if(!/^\d{4,8}$/.test(n)){toast('Codes are 4 to 8 digits.',false);return;}
-  if(n==='5678'){toast('That code is taken. Pick another.',false);return;}
-  if(n!==n2){toast('The new codes do not match.',false);return;}
-  const rec=unlockRec();rec[pid]={epoch:STATE.epoch,code:o,next:n};setUnlockRec(rec);
-  const ok=await act(s=>{s.players[pid].code=n;hist(s,pid,'code changed',NOW());},'code '+pid,'Code changed.');
-  const r2=unlockRec();
-  if(ok){r2[pid]={epoch:STATE.epoch,code:n};}else{r2[pid]={epoch:STATE.epoch,code:o};}
-  setUnlockRec(r2);render(true);
+  out+='</div>'+doorsSection(pid,now)+sparesSection(pid,now);
+  if(h.days.length){
+    out+='<div class="card"><h3>My days</h3><table><tr><th>Day</th><th>Steps</th><th>Goal</th><th>Bulbs</th><th>Spare</th></tr>'
+      +h.days.slice().reverse().map(d=>'<tr><td>'+fmtDay(d.date)+'</td><td>'+fmtN(d.steps)+'</td><td'+(d.goalPct>=100?' class="hit"':'')+'>'+Math.floor(d.goalPct)+'%</td><td>+'+d.bulbs+'</td><td>'+(d.over?'+'+d.over:'–')+'</td></tr>').join('')
+      +'</table>'+(h.overflow?'<div class="mu">'+h.overflow+' bulbs beyond a full house became spares.</div>':'')+'</div>';
+  }
+  out+='<div class="card"><details><summary>Change my code</summary><label for="cc_new">New code (4 digits)</label><input id="cc_new" type="password" inputmode="numeric" maxlength="4"><label for="cc_new2">Same again</label><input id="cc_new2" type="password" inputmode="numeric" maxlength="4"><button class="btn alt block" onclick="doCode()">Save code</button></details></div>';
+  return out;
 }
 
-/* ---------- Bingo ---------- */
-function photoURL(c){return 'https://raw.githubusercontent.com/'+GH_OWNER+'/'+GH_REPO+'/main/'+c.photo+'?v='+encodeURIComponent(c.at||'');}
-function renderBingo(now){
-  const S=STATE,sq=S.bingo.squares;let h='<div class="card"><h3>🦃 Turkey Bingo</h3><div class="mu">Complete a row for a power-up. Blackout = your pick. Photos are stored in a public repo: no kids\' faces, please.</div>'+picker('bv_name','View a player\'s card...',bingoPid,'onchange="bingoPid=this.value;bingoSq=-1;render(true)"')+'</div>';
-  const pid=bingoPid;
-  h+='<div class="bgrid">';
-  sq.forEach((s,i)=>{
-    const c=pid?claimOf(S,pid,i):null;
-    const cls=s.type==='free'?'free':(c&&c.status==='approved'?'on':c&&c.status==='pending'?'pend':c&&c.status==='rejected'?'rej':'');
-    h+='<button class="bsq '+cls+(i===bingoSq?' sel':'')+'" onclick="pickSq('+i+')">'+(s.type==='free'?'🥧 FREE':esc(s.text)+(c&&c.status==='approved'?' ✅':''))+'</button>';
-  });
-  h+='</div>';
-  if(pid){const b=bingoState(S,pid);h+='<div class="card"><b>'+esc(NAMES[pid])+'</b> · rows '+b.rowsDone.length+'/5'+(b.blackout?' · BLACKOUT 🎉':'')+'</div>';}
-  if(bingoSq>=0&&sq[bingoSq]&&sq[bingoSq].type!=='free'){
-    const s=sq[bingoSq],c=pid?claimOf(S,pid,bingoSq):null;
-    h+='<div class="card"><h3>'+esc(s.text)+'</h3><div class="mu">'+({auto:'Checked automatically against your logged steps.',photo:'Needs a photo. Michael approves it.',honor:'Honor system. Michael approves it.'})[s.type]+'</div>';
-    if(!pid)h+='<div class="mu">Choose a player above first.</div>';
+/* ============ YARD ============ */
+let YARD='';
+function snowmanSVG(n){
+  const p=i=>n>=i?'':' ghost';
+  return '<svg class="snowman" viewBox="0 0 100 150" role="img" aria-label="Snowman, '+n+' of 6 pieces">'
+    +'<circle class="sn'+p(1)+'" cx="50" cy="120" r="28"/><circle class="sn'+p(2)+'" cx="50" cy="78" r="21"/><circle class="sn'+p(3)+'" cx="50" cy="44" r="16"/>'
+    +'<g class="'+p(4)+'"><circle cx="44" cy="40" r="2" fill="#111"/><circle cx="56" cy="40" r="2" fill="#111"/><path d="M50 45 l13 3 -13 2z" fill="#e8812c"/><path d="M43 52 q7 5 14 0" stroke="#111" stroke-width="1.6" fill="none"/></g>'
+    +'<g class="'+p(5)+'"><path d="M31 75 L8 58 M14 62 l-1-9 M69 75 L92 58 M86 62 l1-9" stroke="#8a5a33" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M35 57 q15 8 30 0 l1 7 q-16 8 -32 0z M60 62 l8 22 -8 2 -5-21z" fill="#c8453a"/></g>'
+    +'<g class="'+p(6)+'"><rect x="32" y="27" width="36" height="5" fill="#111" stroke="#667" stroke-width=".8"/><rect x="39" y="8" width="22" height="20" fill="#111" stroke="#667" stroke-width=".8"/><rect x="39" y="22" width="22" height="4" fill="#c8453a"/></g></svg>';
+}
+function buy(item){
+  const pid=mine(),c=STATE.config.shop[item];
+  if(!confirm('Buy a '+SHOP[item][0].toLowerCase()+' for '+c+' spare bulbs?'))return;
+  return act((s,now)=>buyDecor(s,pid,item,now),'shop '+pid+' '+item,SHOP[item][0]+' added to your yard!');
+}
+function pickYard(p){YARD=p;render(true);}
+function yardHTML(pid){
+  const S=STATE,items=yard(S,pid),n=(S.snowman[pid]||{}).pieces||0,byDoor={};
+  items.forEach(i=>{if(i.door)(byDoor[i.door]=byDoor[i.door]||[]).push(i);});
+  const full=house(S,pid).pct>=100||S.finale;
+  let h='<div class="lawn'+(full?' lit':'')+'">'+snowmanSVG(n)+'<div class="items">'+(items.length?items.map(i=>'<span title="'+esc(i.name)+'">'+i.icon+'</span>').join(''):'<small>No decorations yet</small>')+'</div></div>'
+    +'<div class="mu">Snowman: '+n+' of 6 pieces'+(n<6?' · next: '+PIECES[n]:' · finished!')+'</div>';
+  return h;
+}
+function renderYard(now){
+  const S=STATE,pid=YARD||mine()||PIDS[0];
+  let h='<div class="card"><label for="yd_pid">Whose yard?</label><select id="yd_pid" onchange="pickYard(this.value)">'+PIDS.map(p=>'<option value="'+p+'"'+(p===pid?' selected':'')+'>'+NAMES[p]+'</option>').join('')+'</select>'+yardHTML(pid)+'</div>';
+  const items=yard(S,pid);
+  h+='<div class="card"><h3>Door decorations</h3><div class="spots">'+DOORS.map(d=>{
+    const got=d.proof==='gift'?!!(S.doors[pid]&&S.doors[pid][9]&&S.doors[pid][9].status==='done'):items.some(i=>i.door===d.n);
+    return '<div class="'+(got?'got':'')+'" title="'+esc(d.decor)+'"><b>'+(got?d.icon:d.n)+'</b></div>';
+  }).join('')+'</div>'+items.map(i=>'<div class="key">'+i.icon+' '+esc(i.name)+'</div>').join('')+'</div>';
+  if(!deadlinePassed(S,now)){
+    h+='<div class="card"><h3>Shop</h3>';
+    if(mine()!==pid)h+='<div class="mu">'+(mine()?'You can only shop for your own yard.':'Open your house on the Today tab to shop.')+'</div>';
     else{
-      if(c){h+='<div class="pill '+(c.status==='approved'?'g':c.status==='pending'?'o':'r')+'" style="margin:6px 0">'+esc(c.status)+'</div>'+(c.reason?'<div class="mu">'+esc(c.reason)+'</div>':'');if(c.photo)h+='<img class="bphoto" src="'+esc(photoURL(c))+'" alt="proof">';}
-      if(!c||c.status==='rejected'){
-        if(!playerUnlocked(pid))h+='<div class="mu">Unlock '+esc(NAMES[pid])+' in the Pantry tab to claim.</div>';
-        else if(s.type==='photo')h+='<label>Take or choose a photo</label><input id="bph" type="file" accept="image/*" onchange="photoPicked()">';
-        else h+='<button class="btn block" onclick="doClaim()">'+(s.type==='auto'?'CHECK MY STEPS':'CLAIM IT')+'</button>';
-      }
+      const have=house(S,pid).spareInHand;
+      h+='<div class="mu">You have '+have+' spare bulbs.</div>'+Object.keys(SHOP).map(k=>'<div class="row sp prow"><span>'+SHOP[k][1]+' '+SHOP[k][0]+'</span><button class="btn sm" '+(have<S.config.shop[k]?'disabled ':'')+'onclick="buy(\''+k+'\')">'+S.config.shop[k]+' bulbs</button></div>').join('');
     }
     h+='</div>';
   }
   return h;
 }
-function pickSq(i){bingoSq=i;render(true);}
-function doClaim(){
-  const pid=bingoPid,i=bingoSq;if(!actAsPlayer(pid))return;
-  act((s,now)=>{claimSquare(s,pid,i,now);},'bingo claim','Claim saved.').then(()=>{const c=claimOf(STATE,pid,i);if(c&&c.status==='rejected')toast(c.reason||'Not yet.',false);});
-}
-function photoPicked(){
-  const pid=bingoPid,i=bingoSq,f=$('bph').files[0];if(!f||!actAsPlayer(pid))return;
-  toast('Resizing…',true);
-  const img=new Image(),url=URL.createObjectURL(f);
-  img.onload=async()=>{
-    try{
-      const sc=Math.min(1,800/Math.max(img.width,img.height)),cv=document.createElement('canvas');
-      cv.width=Math.round(img.width*sc);cv.height=Math.round(img.height*sc);
-      cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);          // re-encoding strips EXIF/GPS
-      const b64=cv.toDataURL('image/jpeg',0.7).split(',')[1],path='bingo/'+pid+'-'+i+'.jpg';
-      toast('Uploading…',true);
-      const sha=await ghSha(path),r=await ghPutBinary(path,b64,sha,'bingo photo '+pid+' '+i);
-      if(!r.ok){toast('Photo upload failed ('+r.status+')',false);return;}
-      await act((s,now)=>{claimSquare(s,pid,i,now,{photo:path});},'bingo photo claim','Photo sent. Waiting for approval.');
-    }catch(e){toast('Photo failed: '+e.message,false);}
-    URL.revokeObjectURL(url);
-  };
-  img.onerror=()=>toast('Could not read that image.',false);
-  img.src=url;
-}
 
-/* ---------- Teams ---------- */
-function renderTeams(now){
-  const S=STATE,tt=teamTotals(S),tb=teamTiebreak(S),ev=teamEvents(S);let h='';
-  ['A','B'].forEach(t=>{
-    h+='<div class="card"><div class="row sp"><h3 style="margin:0">'+esc(teamName(t))+'</h3><div class="tm '+t+'" style="flex:none;min-width:70px;text-align:center"><div class="p">'+tt[t]+'</div></div></div>'
-      +'<div class="row" style="margin-top:8px;flex-wrap:wrap">'+PIDS.filter(p=>S.setup.team[p]===t).sort((a,b)=>S.setup.seed[a]-S.setup.seed[b]).map(p=>avatar(p,'sm')).join('')+'</div>'
-      +'<div class="mu" style="margin-top:6px">Tiebreak (combined matchup scores): '+pct1(tb[t])+'</div></div>';
-  });
-  h+='<div class="card"><h3>Points</h3><div class="mu">Win a matchup +3 · bingo row +1 · blackout +3 · championship +5</div>'
-    +(ev.length?ev.map(e=>'<div style="margin-top:4px"><span class="tmdot '+e.team+'"></span>+'+e.pts+' '+esc(e.what)+'</div>').join(''):'<div class="mu" style="margin-top:6px">No points yet.</div>')+'</div>';
+/* ============ BINGO ============ */
+let CARD=0,SEL='';
+function pickCard(n){CARD=n;SEL='';render(true);}
+function pickSq(id){SEL=SEL===id?'':id;render(true);const e=$('sqinfo');if(e&&e.scrollIntoView)e.scrollIntoView({block:'nearest'});}
+function sqDone(){const pid=mine(),c=CARD,id=SEL;return act((s,now)=>claimSquare(s,pid,c,id,{},now),'bingo '+pid,'Square checked off!');}
+function sqGroup(){const pid=mine(),c=CARD,id=SEL;return act((s,now)=>claimSquare(s,pid,c,id,{how:'group'},now),'bingo '+pid,'Sent for Michael to check.');}
+function sqPhoto(){pickPhoto({kind:'sq',card:CARD,id:SEL});}
+function renderBingo(now){
+  const S=STATE,pid=mine();
+  if(!pid)return gate('Your three bingo cards build your snowman.');
+  const started=CARDS.filter(c=>cardOpen(S,pid,c.n,now).started);
+  if(!started.length)return '<div class="card"><h3>Snowman bingo</h3><div class="mu">Card 1 opens '+fmtDay(CARDS[0].start)+'.</div></div>';
+  if(!CARD||!cardOpen(S,pid,CARD,now).started)CARD=started[started.length-1].n;
+  const c=CARDS[CARD-1],ids=cardSquares(S,pid,CARD),lines=cardLines(S,pid,CARD),inLine={};lines.forEach(l=>l.forEach(i=>{inLine[i]=1;}));
+  const open=cardOpen(S,pid,CARD,now),n=(S.snowman[pid]||{}).pieces||0,rival=duelPartner(S,pid,CARD);
+  let h='<div class="card"><div class="row sp"><div><h3>Snowman bingo</h3><div class="mu">Each line adds 2 snowman pieces. You have '+n+' of 6.</div></div>'+snowmanSVG(n)+'</div>'
+    +'<div class="cardtabs">'+CARDS.map(x=>'<button class="'+(x.n===CARD?'on':'')+'"'+(cardOpen(S,pid,x.n,now).started?'':' disabled')+' onclick="pickCard('+x.n+')">Card '+x.n+'<small>'+fmtDay(x.start).split(' ')[1]+'–'+fmtDay(x.end).split(' ')[1]+'</small></button>').join('')+'</div>'
+    +'<div class="mu">Your step duel on this card: <b>'+NAMES[rival]+'</b>. One walk can count for only one photo or honor square.</div></div>';
+  h+='<div class="bgrid">'+ids.map((id,i)=>{
+    const st=squareState(S,pid,CARD,id);
+    return '<button class="'+(st==='done'?'on':st==='pending'?'pend':st==='rejected'?'rej':'')+(inLine[i]?' line':'')+(SEL===id?' sel':'')+'"'+(id==='free'?'':' onclick="pickSq(\''+id+'\')"')+'>'+(id==='free'?'⭐<br>FREE':esc(SQ[id].text.split(':')[0]))+'</button>';
+  }).join('')+'</div>';
+  if(SEL&&ids.includes(SEL)){
+    const q=SQ[SEL],st=squareState(S,pid,CARD,SEL);
+    h+='<div class="card" id="sqinfo"><h4>'+esc(q.text)+'</h4><div class="mu">'+({auto:'Checks itself from steps and game activity.',photo:'Needs a photo.',honor:'Honor system.'})[q.type]+'</div>';
+    if(SEL==='duel')h+='<div class="mu">Beat '+NAMES[rival]+'’s percent of normal on one day. A day counts once everyone has entered it.</div>';
+    if(st==='done')h+='<div class="tag ok">✓ Done</div>';
+    else if(st==='pending')h+='<div class="tag wait">Waiting for Michael to check the group text</div>';
+    else if(q.type!=='auto'){
+      if(st==='rejected')h+='<div class="ban">Michael unchecked this one. You can try again.</div>';
+      if(!open.claimable)h+='<div class="mu">This card has closed.</div>';
+      else if(q.type==='photo')h+='<button class="btn block" onclick="sqPhoto()">📷 Upload photo</button><button class="btn alt block" onclick="sqGroup()">I sent it in the group text</button>'+PUBLIC_NOTE;
+      else h+='<button class="btn block" onclick="sqDone()">I did it</button>';
+    }
+    h+='</div>';
+  }
   return h;
 }
 
-/* ---------- Log ---------- */
-function renderLog(now){
-  const S=STATE,ds=loggableDates(''),dflt=ds.length?ds[ds.length-1]:'';
-  if(!ds.length)return '<div class="card mu">Nothing to log yet. Enter yesterday\'s total tomorrow morning.</div>';
-  return '<div class="card form"><h3>Log steps</h3><div class="mu">Enter the full-day total from Stridekick for a past day.</div>'
-    +'<label>Who</label>'+picker('lg_name','Choose your name...','','onchange="logHint()"')
-    +'<label>Day</label><select id="lg_date" onchange="logHint()">'+dateOpts(ds.slice().reverse(),dflt)+'</select>'
-    +'<label>Steps</label><input id="lg_steps" type="number" inputmode="numeric" placeholder="e.g. 12345" oninput="logHint()">'
-    +'<div id="lg_hint" class="mu"></div><button class="btn block" onclick="doLog()">SAVE</button></div>';
+/* ============ DAILY REPORT ============ */
+function copyReport(){
+  const text=report(STATE,NOW()).text;
+  const fallback=()=>{
+    const t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);
+    t.select();t.setSelectionRange(0,text.length);let ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    t.remove();toast(ok?'Copied. Paste it into the group text.':'Could not copy. Press and hold the report to select it.',ok);
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(()=>toast('Copied. Paste it into the group text.',true),fallback);
+  else fallback();
 }
+function renderReport(now){
+  if(chi(now).date<STATE.config.start)return '<div class="card"><h3>Daily street report</h3><div class="mu">The first report arrives once the street opens.</div></div>';
+  const r=report(STATE,now);
+  return '<div class="card"><h3>Daily street report</h3><div class="mu">'+fmtDay(r.day)+' · a new one is ready at 11am Central</div>'
+    +'<div class="report">'+r.lines.map(l=>'<div>'+esc(l)+'</div>').join('')+'<hr>'+r.foot.map(l=>'<div>'+esc(l)+'</div>').join('')+'</div>'
+    +'<button class="btn block" onclick="copyReport()">Copy for group text</button></div>';
+}
+
+/* ============ FINALE ============ */
+function finaleTime(S){return chiTime(S.config.deadlineDate,S.config.finaleHour);}
+function finaleHTML(F){
+  const S=STATE,st=street(S),tier=F.tier;
+  let h='<div class="show scene night">'+(tier>=50?'<div class="snow"></div>':'')+(tier>=100?'<div class="santa">🦌🦌🛷🎅</div>':'')+(tier>=75?'<div class="carol">🎶 Carolers 🎶</div>':'')
+    +'<div class="grid">'+st.houses.map(x=>'<div class="hcard'+(x.pct>=100?' full':'')+'">'+houseSVG(x)+'<div class="hrow"><span class="who">'+NAMES[x.pid]+'</span><span class="pc">'+pctTxt(x.pct)+'</span></div><div class="hname">'+esc(houseName(S,x.pid))+'</div></div>').join('')+'</div></div>';
+  h+='<div class="card center"><div class="big">'+Math.floor(F.pct)+'%</div><div>'+(tier>=100?'The whole street is lit. Merry Christmas!':'of the street lit on Christmas Eve. Merry Christmas!')+'</div></div>';
+  h+=F.titles.map((t,i)=>'<div class="card center title" style="animation-delay:'+(1.5+i*2.5)+'s"><div class="mu">'+esc(t.title)+'</div>'
+    +(t.who.length?'<div class="row" style="justify-content:center">'+t.who.map(p=>avatar(p,'md')).join('')+'</div><h3>'+t.who.map(p=>NAMES[p]).join(' & ')+'</h3><div class="mu">'+esc(t.note)+'</div>':'<div class="mu">No winner this year</div>')+'</div>').join('');
+  const helped=st.houses.filter(x=>x.pct>=100&&x.neighbor>0);
+  if(helped.length)h+='<div class="card"><h3>Helped home</h3>'+helped.map(x=>'<div class="prow"><b>'+NAMES[x.pid]+'</b> was helped by '+PIDS.filter(p=>x.helpers[p]).map(p=>'<span class="nowrap"><span class="dot" style="background:'+S.setup.color[p]+'"></span>'+NAMES[p]+'</span>').join(', ')+'</div>').join('')+'</div>';
+  h+='<div class="card"><h3>Every yard</h3>'+PIDS.map(p=>'<div class="prow"><b>'+NAMES[p]+'</b>'+yardHTML(p)+'</div>').join('')+'</div>';
+  return h+'<button class="btn block" onclick="render(true);window.scrollTo(0,0)">Play it again</button>';
+}
+function renderFinale(now){
+  const S=STATE;
+  if(S.finale&&now>=finaleTime(S))return finaleHTML(S.finale);
+  return '<div class="card center"><h3>Christmas Eve finale</h3><div>The show starts at 7:00 pm Central (5:00 pm Pacific).</div><div class="big" id="countdown"></div></div>';
+}
+
 function logHint(){
-  const e=$('lg_hint');if(!e||!STATE)return;
-  const pid=$('lg_name').value,d=$('lg_date').value,v=$('lg_steps').value;
-  if(!pid){e.textContent='';return;}
-  const base=STATE.setup.baseline[pid];let t=NAMES[pid]+'\'s baseline: '+fmtN(base)+'.';
-  if(STATE.rest[pid]===d)t+=' That day is your rest day.';
-  else if(STATE.players[pid].steps[d]!=null&&v==='')t+=' Already logged: '+fmtN(STATE.players[pid].steps[d])+'.';
-  if(v!==''&&!isNaN(+v)){const pc=+v/base*100,sc=baseScore(STATE,pc);t+=' That is '+pct1(pc)+'% = about '+pct1(Math.min(STATE.config.cap,Math.max(STATE.config.floor,sc)))+' points before power-ups.';}
+  const e=$('lg_hint');if(!e||!ME)return;
+  const d=$('lg_date').value,v=$('lg_steps').value,had=STATE.players[ME].steps[d];
+  let t=had!=null?'Already logged: '+fmtN(had)+'. Saving replaces it. ':'';
+  if(v!==''&&+v>=0){const g=STATE.setup.goal[ME],o=overSpares(STATE,ME,+v);t+=Math.floor(+v/g*100)+'% of your goal'+(o?', earns '+o+' spare bulb'+(o>1?'s':''):'')+'.';}
   e.textContent=t;
 }
-function doLog(){
-  const pid=$('lg_name').value,d=$('lg_date').value,raw=$('lg_steps').value.trim();
-  if(!pid){toast('Choose your name.',false);return;}
+async function doLog(){
+  if(!unlocked(ME)){render(true);return;}
+  const pid=ME,d=$('lg_date').value,raw=$('lg_steps').value.trim();
   if(raw===''){toast('Enter your steps.',false);return;}
   const n=Number(raw),err=logError(STATE,pid,d,n,NOW(),false);
   if(err){toast(err,false);return;}
   const w=stepWarnings(STATE,pid,d,n);
   if(w.length&&!confirm(w.join('\n')+'\n\nSave '+fmtN(n)+' steps anyway?'))return;
-  act((s,now)=>{logSteps(s,pid,d,n,now);},'log '+pid+' '+d,'Saved: '+fmtN(n)+' steps for '+NAMES[pid]+' on '+fmtDay(d)+'.').then(ok=>{if(ok){const e=$('lg_steps');if(e)e.value='';}});
+  const before=house(STATE,pid),names=namesOf(STATE,pid).length,btn=document.querySelector('[onclick="doLog()"]');
+  if(btn){btn.disabled=true;btn.textContent='Saving…';}
+  const r=await commit((s,now)=>logSteps(s,pid,d,n,now),'log '+pid+' '+d);
+  if(!r.ok){toast(r.error,false);if(btn){btn.disabled=false;btn.textContent='Light my bulbs';}return;}
+  const gained=house(STATE,pid).lit-before.lit,up=namesOf(STATE,pid).length>names;
+  $('lg_steps').value='';
+  render(true);
+  toast('Saved '+fmtN(n)+' for '+fmtDay(d)+'. '+(gained>=0?'+':'')+gained+' bulbs.'+(up?' Your house is now '+houseName(STATE,pid)+'!':''),true);
+}
+async function doCode(){
+  const pid=ME,n=$('cc_new').value.trim(),n2=$('cc_new2').value.trim();
+  if(!unlocked(pid))return;
+  if(!/^\d{4}$/.test(n)){toast('Codes are 4 digits.',false);return;}
+  if(n===ADMIN_PIN){toast('Pick a different code.',false);return;}
+  if(n!==n2){toast('The two codes do not match.',false);return;}
+  const r=await commit((s,now)=>{s.players[pid].code=n;hist(s,pid,'code changed',now);},'code '+pid);
+  if(!r.ok){toast(r.error,false);return;}
+  ss('lutsUnlock',{pid,code:n,epoch:STATE.epoch});toast('Code changed.',true);render(true);
+}
+
+/* ============ HOW TO PLAY ============ */
+function renderRules(){
+  const S=STATE;
+  return '<div class="card"><h3>How the street works</h3><ul>'
+    +'<li>Everyone has one house with 100 bulbs. Your steps light it. Enter each day’s total the next morning, Dec 7 through Dec 23.</li>'
+    +'<li>Walk over your daily goal to earn spare bulbs, up to 3 a day. Light a neighbor’s house with them or buy yard decorations. Once your house is full, every bulb becomes a spare.</li>'
+    +'<li>Neighbors can light at most 25 bulbs of any house, one per giver per day. Unused spares are shared out on Christmas Eve.</li>'
+    +'<li>An Advent door opens at 7pm the night before and can be checked off until the end of its day plus one. Each one adds a decoration. You get 2 swap tokens.</li>'
+    +'<li>Three bingo cards. Every line adds 2 snowman pieces, and 3 lines finish the snowman.</li>'
+    +'<li>Your house gets a new name at 25, 50, 75 and 100%. Names are never taken back.</li>'
+    +'<li>A storm checks the street at noon Central on Dec 20. Under 80% lit, every house loses 2 bulbs.</li>'
+    +'<li>Dec 21 to 23 is the Christmas rush: bulbs from your steps count double.</li>'
+    +'<li>Dec 23 steps are due by noon Central on Christmas Eve. The finale plays at 7pm Central.</li></ul>'
+    +'<button class="btn block" onclick="setTab(\'street\')">Back to the street</button></div>'
+    +'<div class="card"><h3>Everyone’s numbers</h3><table><tr><th>Player</th><th>Daily goal</th><th>Steps a bulb</th><th>Spare per</th></tr>'
+    +PIDS.map(p=>'<tr><td>'+NAMES[p]+'</td><td>'+fmtN(S.setup.goal[p])+'</td><td>'+fmtN(perBulbOn(S,p,playerToday(S,p,NOW())))+'</td><td>'+fmtN(S.setup.spareRate[p])+' over</td></tr>').join('')+'</table></div>';
 }
 
 /* ============ RENDER / REFRESH ============ */
 function userEditing(){
+  if(adminOpen)return true;
   const a=document.activeElement;
-  if($('adminOverlay').classList.contains('open'))return true;
-  return !!(a&&(a.tagName==='INPUT'||a.tagName==='SELECT'||a.tagName==='TEXTAREA')&&a.closest('#view'));
+  if(a&&(a.tagName==='INPUT'||a.tagName==='SELECT')&&a.closest('#view'))return true;
+  return [...document.querySelectorAll('#view input')].some(i=>i.value!=='');   // never wipe a half-typed entry
 }
-function snapForm(root){const m={};root.querySelectorAll('input,select,textarea').forEach(e=>{if(e.id&&e.type!=='file')m[e.id]=e.value;});return m;}
-function restoreForm(root,m){Object.keys(m).forEach(id=>{const e=root.querySelector('#'+id);if(e&&e.value!==m[id])e.value=m[id];});}
-function renderHeader(){
-  const tt=teamTotals(STATE),lead=teamLeader(STATE);
-  $('teamStrip').innerHTML=['A','B'].map(t=>'<div class="tm '+t+(lead===t?' lead':'')+'"><div class="n">'+esc(teamName(t))+'</div><div class="p">'+tt[t]+'</div></div>').join('');
-}
-// render(true) = a deliberate redraw. render() = background: skips if nothing changed, otherwise redraws
-// but puts every field value, the focus and the selection back, so a refresh never changes who a form is for.
+const VIEWS={street:renderStreet,today:renderToday,yard:renderYard,bingo:renderBingo,report:renderReport,finale:renderFinale,rules:renderRules};
 function render(force){
-  if(!STATE){return;}
-  const now=NOW(),v=$('view');
-  if(FOREIGN){
-    $('cdbar').style.display='none';
-    v.innerHTML='<div class="sec"><div class="ban">🥧 Pie Wars is not set up yet. Michael needs to open Admin (gear, top right) and press INITIALIZE PIE WARS.</div></div>';return;
-  }
-  renderHeader();
+  if(!STATE)return;
+  const v=$('view'),bar=$('banner'),now=NOW();
+  $('tab_finale').hidden=chi(now).date<STATE.config.deadlineDate;
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===activeTab));
-  const bar=$('cdbar'),cd=cdBarHTML(now);bar.innerHTML=cd;bar.style.display=cd?'block':'none';
-  let html;
-  if(activeTab==='today')html=renderToday(now);
-  else if(activeTab==='pantry')html=renderPantry(now);
-  else if(activeTab==='bingo')html=renderBingo(now);
-  else if(activeTab==='teams')html=renderTeams(now);
-  else if(activeTab==='log')html=renderLog(now);
-  else html=renderBracket(now);
+  const waiting=FOREIGN?0:pendingClaims(STATE).length;
+  $('badge').textContent=waiting||'';$('badge').hidden=!waiting;
+  if(FOREIGN){bar.hidden=true;v.innerHTML='<div class="card"><h3>The street isn’t open yet</h3><div class="mu">Michael needs to open Admin (gear, top right) and tap Initialize.</div></div>';lastKey='';return;}
+  const b=banner(now);bar.hidden=!b;bar.textContent=b;
+  let html=(VIEWS[activeTab]||renderStreet)(now);
   if(LOADERR)html='<div class="ban">'+esc(LOADERR)+'</div>'+html;
-  const key=activeTab+'|'+html;
-  if(force){v.innerHTML=html;lastKey=key;}
-  else if(key!==lastKey){
-    const snap=snapForm(v),a=document.activeElement,fid=(a&&a.id&&v.contains(a))?a.id:null;
-    const ss=(fid&&a.selectionStart!=null)?[a.selectionStart,a.selectionEnd]:null;
-    v.innerHTML=html;lastKey=key;
-    restoreForm(v,snap);
-    if(fid){const e=$(fid);if(e){e.focus();try{if(ss)e.setSelectionRange(ss[0],ss[1]);}catch(x){}}}
-  }
-  if(activeTab==='log')logHint();
-  if(activeTab==='pantry')PIDS.forEach(p=>{if($('pw_hint_'+p))playHint(p);});
+  if(!force&&html===lastKey)return;
+  const keep={};if(!force)v.querySelectorAll('select').forEach(e=>{if(e.id)keep[e.id]=e.value;});
+  v.innerHTML=html;lastKey=html;
+  Object.keys(keep).forEach(id=>{const e=$(id);if(e&&[...e.options].some(o=>o.value===keep[id]))e.value=keep[id];});
+  if(activeTab==='today')logHint();
+  tick();
 }
-function setTab(t){activeTab=t;render(true);window.scrollTo(0,0);}
-
+function setTab(t){activeTab=t;SEL='';render(true);window.scrollTo(0,0);}
 async function refresh(){
-  if(saveInFlight||userEditing())return;
+  if(saveInFlight||busy||userEditing())return;
   const f=await loadFresh();
+  if(saveInFlight||busy||userEditing())return;
   if(f.error){LOADERR=f.error;render();return;}
-  if(saveInFlight||userEditing())return;      // never refresh over a save or an edit in progress
-  LOADERR=null;STATE=f.state;stateSha=f.sha;FOREIGN=!!f.foreign;
+  adopt(f);
+  if(!FOREIGN)await autoSave();
   render();
-  if(!FOREIGN)await commit(null,'auto: reveal/close');   // first browser after 7:00 AM writes the reveal
 }
+// writes only when something is due (day results, level names, storm, finale); keeps its event backups
+async function autoSave(){await commit(null,'auto: update street');}
 async function boot(){
-  $('view').innerHTML='<div class="loader">PREHEATING&hellip;</div>';
+  try{skyPref=localStorage.getItem('lutsSky')||'auto';}catch(e){}
+  $('view').innerHTML='<div class="loader">Untangling the lights…</div>';
   const f=await loadFresh();
-  if(f.error){$('view').innerHTML='<div class="sec"><div class="ban">'+esc(f.error)+'</div><button class="btn block" onclick="boot()">TRY AGAIN</button></div>';return;}
-  STATE=f.state;stateSha=f.sha;FOREIGN=!!f.foreign;
+  if(f.error){$('view').innerHTML='<div class="ban">'+esc(f.error)+'</div><button class="btn block" onclick="boot()">Try again</button>';return;}
+  adopt(f);
+  const r=ss('lutsUnlock');if(r&&PIDS.includes(r.pid)&&unlocked(r.pid))ME=r.pid;
+  if(!FOREIGN)await autoSave();
+  if(STATE.finale&&NOW()>=finaleTime(STATE))activeTab='finale';
   render(true);
-  if(!FOREIGN)await commit(null,'auto: reveal/close');
-  setInterval(refresh,30000);
-  setInterval(tickCountdown,1000);
+  if(!boot.timer){boot.timer=setInterval(refresh,30000);setInterval(tick,1000);}
 }
 
 /* ============ ADMIN ============ */
-function openAdmin(){$('adminOverlay').classList.add('open');renderAdmin();}
-function closeAdmin(){unlocked.admin=false;$('adminOverlay').classList.remove('open');render(true);}
-function admEnter(){if($('adm_pin').value==='5678'){unlocked.admin=true;renderAdmin();}else toast('Wrong PIN.',false);}
-function dt(id,title,body){return '<details id="d_'+id+'"'+(ADM_OPEN[id]?' open':'')+' ontoggle="ADM_OPEN[\''+id+'\']=this.open"><summary>'+title+'</summary>'+body+'</details>';}
+function openAdmin(){adminOpen=true;$('admin').classList.add('open');renderAdmin();}
+function closeAdmin(){adminOpen=false;boot.admin=false;ADM_BAK=null;$('admin').classList.remove('open');$('adminBody').innerHTML='';render(true);}
+function admEnter(){if($('adm_pin').value===ADMIN_PIN){boot.admin=true;renderAdmin();}else toast('Wrong PIN.',false);}
+function section(id,title,body){return '<details class="card" id="d_'+id+'"'+(ADM_OPEN[id]?' open':'')+' ontoggle="ADM_OPEN[\''+id+'\']=this.open"><summary>'+title+'</summary>'+body+'</details>';}
 function renderAdmin(){
   const b=$('adminBody');
-  if(!unlocked.admin){
-    b.innerHTML='<div class="card"><h3>Admin</h3><input id="adm_pin" type="password" inputmode="numeric" placeholder="Admin PIN"><button class="btn block" onclick="admEnter()">ENTER</button><button class="btn alt block" onclick="closeAdmin()">CLOSE</button></div>';
+  if(!boot.admin){
+    b.innerHTML='<div class="card"><h3>Admin</h3><label for="adm_pin">PIN</label><input id="adm_pin" type="password" inputmode="numeric" autocomplete="off"><button class="btn block" onclick="admEnter()">Enter</button><button class="btn alt block" onclick="closeAdmin()">Close</button></div>';
     return;
   }
-  const S=STATE;
-  let h='<div class="row sp"><h2 style="font-family:Fraunces,serif;color:var(--gold,#d9a441);margin:0">Admin</h2><button class="btn alt sm2" onclick="closeAdmin()">CLOSE &amp; LOCK</button></div><div style="height:10px"></div>';
-  if(!FOREIGN){
-    h+=dt('steps','Log / edit steps',stepsAdminHTML());
-    h+=dt('settings','Settings',settingsHTML());
-    h+=dt('setup','Setup (averages, baselines, teams, codes)',setupHTML());
-    h+=dt('rounds','Rounds',roundsHTML());
-    h+=dt('goals','Goals',goalsHTML());
-    h+=dt('plays','Power-ups',playsHTML());
-    h+=dt('bingo','Bingo',bingoAdminHTML());
-    h+=dt('rest','Rest-day exception',restAdminHTML());
-    h+=dt('backups','Backups',backupsHTML());
+  let h='<div class="row sp"><h2>Admin</h2><button class="btn alt sm" onclick="closeAdmin()">Close &amp; lock</button></div>';
+  if(!FOREIGN&&STATE){
+    h+=section('review','Review proof ('+pendingClaims(STATE).length+' waiting)',reviewHTML());
+    h+=section('steps','Log or edit steps',stepsAdminHTML());
+    h+=section('days','Close a day',daysHTML());
+    h+=section('events','Storm and finale',eventsHTML());
+    h+=section('setup','Averages and goals',setupHTML());
+    h+=section('settings','Settings',settingsHTML());
+    h+=section('players','Time zones, colors and codes',playersHTML());
+    h+=section('undo','Undo a typo level-up',undoHTML());
+    h+=section('backups','Backups',backupsHTML());
   }
-  h+=dt('danger','Danger Zone',dangerHTML());
+  h+=section('danger','Danger zone',dangerHTML());
   b.innerHTML=h;
 }
-function numRow(id,label,val,step){return '<label>'+label+'</label><input id="'+id+'" type="number" step="'+(step||'any')+'" value="'+esc(val)+'">';}
-function stepsAdminHTML(){
-  return picker('as_pid','Player...','','onchange="admStepsHint()"')+'<select id="as_date" onchange="admStepsHint()">'+dateOpts(challengeDates())+'</select><input id="as_steps" type="number" placeholder="Steps"><div class="mu" id="as_hint"></div>'
-    +'<div class="row"><button class="btn" onclick="admSaveSteps()">SAVE</button><button class="btn alt" onclick="admClearSteps()">CLEAR DAY</button></div><div class="mu">Closed rounds are locked until reopened.</div>';
+async function admAct(mut,msg,okText){
+  const r=await commit(mut,msg);
+  toast(r.ok?okText:r.error,r.ok);
+  if(r.ok)renderAdmin();
+  return r.ok;
 }
-function admStepsHint(){const p=$('as_pid').value,d=$('as_date').value,e=$('as_hint');if(!p){e.textContent='';return;}const v=STATE.players[p].steps[d];e.textContent=(STATE.rest[p]===d?'Rest day. ':'')+(v==null?'No entry yet.':'Current: '+fmtN(v)+(STATE.entryAt[p]&&STATE.entryAt[p][d]?' (first logged '+STATE.entryAt[p][d].slice(0,16).replace('T',' ')+' UTC)':''));}
+function stepsAdminHTML(){
+  return picker('as_pid','','onchange="admHint()"')+'<select id="as_date" onchange="admHint()">'+dateOpts(dateRange(STATE.config.start,STATE.config.end))+'</select><input id="as_steps" type="number" inputmode="numeric" placeholder="Steps"><div class="mu" id="as_hint"></div><button class="btn block" onclick="admSaveSteps()">Save</button><button class="btn alt block" onclick="admClearSteps()">Clear that day</button>';
+}
+function admHint(){const p=$('as_pid').value;if(!p){$('as_hint').textContent='';return;}const v=STATE.players[p].steps[$('as_date').value];$('as_hint').textContent=v==null?'No entry yet.':'Current: '+fmtN(v);}
 function admSaveSteps(){
   const p=$('as_pid').value,d=$('as_date').value,v=$('as_steps').value.trim();
   if(!p||v===''){toast('Pick a player and enter steps.',false);return;}
-  const n=Number(v),err=logError(STATE,p,d,n,NOW(),true);if(err){toast(err,false);return;}
-  act((s,now)=>{logSteps(s,p,d,n,now,{admin:true});},'admin log','Saved.').then(()=>renderAdmin());
+  return admAct((s,now)=>logSteps(s,p,d,Number(v),now,{admin:true}),'admin log '+p+' '+d,'Saved.');
 }
-function admClearSteps(){const p=$('as_pid').value,d=$('as_date').value;if(!p)return;if(!confirm('Clear '+NAMES[p]+' on '+fmtDay(d)+'?'))return;act((s,now)=>{clearSteps(s,p,d,now);},'admin clear','Cleared.').then(()=>renderAdmin());}
-
+function admClearSteps(){
+  const p=$('as_pid').value,d=$('as_date').value;
+  if(!p||!confirm('Clear '+NAMES[p]+' on '+fmtDay(d)+'?'))return;
+  return admAct((s,now)=>clearSteps(s,p,d,now),'admin clear '+p+' '+d,'Cleared.');
+}
+function setupHTML(){
+  const S=STATE,frozen=anySteps(S);
+  let h='<div class="mu">Group average '+fmtN(S.setup.groupAvg)+'. '+(frozen?'Averages and goals are frozen because steps are in.':'Editable until the first steps are entered.')+'</div><table><tr><th>Player</th><th>Yearly avg</th><th>Goal</th><th>Per bulb</th></tr>'
+    +PIDS.map(p=>'<tr><td>'+NAMES[p]+'</td><td>'+(frozen?fmtN(S.setup.yearlyAvg[p]):'<input id="av_'+p+'" type="number" value="'+S.setup.yearlyAvg[p]+'">')+'</td><td>'+fmtN(S.setup.goal[p])+'</td><td>'+fmtN(perBulbOn(S,p,S.config.end))+'</td></tr>').join('')+'</table>';
+  if(!frozen)h+='<button class="btn block" onclick="admSaveAvg()">Save averages</button>';
+  h+='<h4>Tune steps per bulb</h4><div class="mu">Applies from the chosen day forward. Bulbs already lit stay lit.</div>'+picker('tu_pid','')+'<input id="tu_val" type="number" placeholder="New steps per bulb"><label for="tu_from">Starting with</label><select id="tu_from">'+dateOpts(dateRange(S.config.start,S.config.end),chi(NOW()).date)+'</select><button class="btn block" onclick="admTune()">Apply</button>';
+  return h;
+}
+function admSaveAvg(){
+  const a={};
+  for(const p of PIDS){a[p]=Number($('av_'+p).value);if(!(a[p]>=1000&&a[p]<=60000)){toast('Check '+NAMES[p]+"'s average.",false);return;}}
+  return admAct((s,now)=>setAverages(s,a,now),'averages','Saved.');
+}
+function admTune(){
+  const p=$('tu_pid').value,v=Number($('tu_val').value),from=$('tu_from').value;
+  if(!p){toast('Pick a player.',false);return;}
+  return admAct((s,now)=>setPerBulb(s,p,from,v,now),'tune '+p,'Saved.');
+}
 function settingsHTML(){
-  const c=STATE.config,R=roundDates(STATE);
-  return numRow('st_w','Baseline weight on own average (0 to 1)',c.w)+numRow('st_mult','Penalty multiplier below 100',c.mult)+numRow('st_cap','Daily score cap',c.cap)+numRow('st_floor','Daily score floor',c.floor)
-    +numRow('st_butter','Extra Butter multiplier',c.butter)+numRow('st_steal','Steal a Slice percent',c.steal)
-    +'<label>Draw weights (butter / steal / shield)</label><div class="row"><input id="st_dw_b" type="number" value="'+c.drawWeights.butter+'"><input id="st_dw_s" type="number" value="'+c.drawWeights.steal+'"><input id="st_dw_h" type="number" value="'+c.drawWeights.shield+'"></div>'
-    +'<label>Start / end</label><div class="row"><input id="st_start" type="date" value="'+c.start+'"><input id="st_end" type="date" value="'+c.end+'"></div>'
-    +'<label>Round dates (start/end each; blank = automatic)</label>'+[0,1,2].map(i=>'<div class="row"><input id="st_r'+i+'a" type="date" value="'+(c.roundDates?c.roundDates[i][0]:'')+'"><input id="st_r'+i+'b" type="date" value="'+(c.roundDates?c.roundDates[i][1]:'')+'"></div>').join('')
-    +'<div class="mu">Rest days per player: 1 (fixed). Currently rounds: '+R.map(r=>fmtDay(r[0])+'-'+fmtDay(r[1])).join(', ')+'</div><button class="btn block" onclick="admSaveSettings()">SAVE SETTINGS</button>';
+  const c=STATE.config,n=(id,l,v)=>'<label for="'+id+'">'+l+'</label><input id="'+id+'" type="number" value="'+v+'">';
+  return n('st_over','Spare bulbs a day from going over goal',c.overCap)+n('st_ncap','Neighbor cap (bulbs per house)',c.neighborCap)+n('st_mult','Christmas rush multiplier (1 turns it off)',c.rushMult)
+    +n('st_goal','Storm goal (% lit)',c.stormGoal)+n('st_dmg','Storm damage (bulbs per house)',c.stormDamage)+n('st_swap','Swap tokens per player',c.swapTokens)
+    +Object.keys(SHOP).map(k=>n('st_shop_'+k,SHOP[k][0]+' cost',c.shop[k])).join('')
+    +'<label for="st_auto">Group-text posts approve themselves after 48 hours</label><select id="st_auto"><option value="1"'+(c.autoApprove?' selected':'')+'>Yes</option><option value="0"'+(c.autoApprove?'':' selected')+'>No</option></select>'
+    +'<button class="btn block" onclick="admSaveSettings()">Save settings</button><div class="mu">Changing the rush or spare limit recalculates days already entered.</div>';
 }
 function admSaveSettings(){
-  const g=id=>Number($(id).value),c={w:g('st_w'),mult:g('st_mult'),cap:g('st_cap'),floor:g('st_floor'),butter:g('st_butter'),steal:g('st_steal')};
-  const dw={butter:g('st_dw_b'),steal:g('st_dw_s'),shield:g('st_dw_h')};
-  const start=$('st_start').value,end=$('st_end').value;
-  const bad=[];
-  if(!(c.w>=0&&c.w<=1))bad.push('weight 0 to 1');if(!(c.mult>=0&&c.mult<=10))bad.push('multiplier 0 to 10');
-  if(!(c.cap>=100&&c.cap<=500))bad.push('cap 100 to 500');if(!(c.floor>=-100&&c.floor<=c.cap))bad.push('floor below cap');
-  if(!(c.butter>=1&&c.butter<=3))bad.push('butter 1 to 3');if(!(c.steal>=0&&c.steal<=100))bad.push('steal 0 to 100');
-  if(!(dw.butter>=0&&dw.steal>=0&&dw.shield>=0&&dw.butter+dw.steal+dw.shield>0))bad.push('draw weights');
-  if(!start||!end||dayDiff(start,end)<8)bad.push('dates need at least 9 days');
-  let rd=null;const ra=[0,1,2].map(i=>[$('st_r'+i+'a').value,$('st_r'+i+'b').value]);
-  if(ra.some(r=>r[0]||r[1])){
-    if(ra.some(r=>!r[0]||!r[1]||r[0]>r[1]))bad.push('round dates (fill all six, start before end)');
-    else if(ra[0][1]>=ra[1][0]||ra[1][1]>=ra[2][0])bad.push('rounds must not overlap');
-    else rd=ra;
-  }
-  if(bad.length){toast('Check: '+bad.join('; '),false);return;}
-  if(STATE.rounds[1]&&(c.w!==STATE.config.w))if(!confirm('Round 1 is closed, so baselines stay frozen. Save the new weight anyway?'))return;
-  act(s=>{Object.assign(s.config,c);s.config.drawWeights=dw;s.config.start=start;s.config.end=end;s.config.roundDates=rd;hist(s,'admin','settings saved',NOW());},'settings','Settings saved.').then(()=>renderAdmin());
+  const g=id=>Number($(id).value),whole=(v,a,b)=>v%1===0&&v>=a&&v<=b;
+  const o=g('st_over'),n=g('st_ncap'),m=g('st_mult'),goal=g('st_goal'),dmg=g('st_dmg'),swap=g('st_swap'),auto=$('st_auto').value==='1',shop={};
+  Object.keys(SHOP).forEach(k=>{shop[k]=g('st_shop_'+k);});
+  if(!(whole(o,0,20)&&whole(n,0,100)&&whole(m,1,3)&&whole(goal,0,100)&&whole(dmg,0,20)&&whole(swap,0,10)&&Object.values(shop).every(v=>whole(v,1,100)))){toast('Check the numbers.',false);return;}
+  return admAct((s,now)=>{Object.assign(s.config,{overCap:o,neighborCap:n,rushMult:m,stormGoal:goal,stormDamage:dmg,swapTokens:swap,autoApprove:auto,shop});hist(s,'admin','settings',now);},'settings','Saved.');
 }
-
-function setupHTML(){
+/* ---------- review: waiting posts first, then photos and honor claims that already count ---------- */
+let ADM_CLAIMS=[];
+function reviewHTML(){
+  const all=allClaims(STATE),wait=all.filter(c=>c.rec.status==='pending'),counted=all.filter(c=>c.rec.status==='done'&&!c.rec.reviewed);
+  ADM_CLAIMS=wait.concat(counted);
+  const row=(c,i)=>'<div class="prow"><b>'+NAMES[c.pid]+'</b> · '+esc(c.label)+'<div class="mu">'+fmtDay(c.rec.day)+' · '+(c.rec.how==='photo'?'photo':c.rec.how==='group'?'group text':'honor')+(c.rec.auto?' · auto-approved':'')+'</div>'
+    +(c.rec.photo?'<a href="'+esc(photoURL(c.rec))+'" target="_blank" rel="noopener"><img class="proof" loading="lazy" src="'+esc(photoURL(c.rec))+'" alt="proof"></a>':'')
+    +'<div class="row"><button class="btn sm" onclick="admDecide('+i+',true)">'+(c.rec.status==='pending'?'Approve':'Looks good')+'</button><button class="btn red sm" onclick="admDecide('+i+',false)">Reject</button></div></div>';
+  return '<h4>Waiting for you ('+wait.length+')</h4>'+(wait.length?wait.map((c,i)=>row(c,i)).join(''):'<div class="mu">Nothing waiting.</div>')
+    +'<h4>Already counted ('+counted.length+')</h4><div class="mu">Reject any of these to uncheck it.</div>'+counted.map((c,i)=>row(c,wait.length+i)).join('');
+}
+function admDecide(i,ok){const c=ADM_CLAIMS[i];if(!c)return;return admAct((s,now)=>decideClaim(s,c,ok,now),(ok?'approve ':'reject ')+c.pid,ok?'Approved.':'Rejected.');}
+function daysHTML(){
+  const today=chi(NOW()).date,ds=dateRange(STATE.config.start,STATE.config.end).filter(d=>d<today&&!STATE.daily[d]);
+  return '<div class="mu">Top 3 and duel results wait until all 8 enter a day. Close a day to stop waiting.</div>'
+    +(ds.length?ds.map(d=>'<div class="row sp prow"><span>'+fmtDay(d)+'<div class="mu">Missing: '+missingOn(STATE,d).map(p=>NAMES[p]).join(', ')+'</div></span><button class="btn alt sm" onclick="admCloseDay(\''+d+'\')">Close</button></div>').join(''):'<div class="mu">No days are waiting.</div>');
+}
+function admCloseDay(d){if(!confirm('Close '+fmtDay(d)+' without the missing entries?'))return;return admAct((s,now)=>forceCloseDay(s,d,now),'close day '+d,'Closed.');}
+function eventsHTML(){
   const S=STATE;
-  let h='<div class="mu">Baseline = w x own average + (1 - w) x group average. Frozen once round 1 closes. Group average now: '+fmtN(S.setup.group)+' (w='+S.setup.w+').</div><table class="tbl"><tr><th>Seed</th><th>Prev avg</th><th>Base</th><th>Pie</th></tr>';
-  PIDS.slice().sort((a,b)=>S.setup.seed[a]-S.setup.seed[b]).forEach(p=>{
-    h+='<tr><td>'+S.setup.seed[p]+' '+teamDot(p)+esc(NAMES[p])+'</td><td><input id="su_avg_'+p+'" type="number" value="'+S.setup.prevAvg[p]+'" style="min-width:84px"></td><td>'+fmtN(S.setup.baseline[p])+'</td><td><input id="su_pie_'+p+'" value="'+esc(S.setup.pieNames[p])+'" style="min-width:90px"></td></tr>';
-  });
-  h+='</table><label>Team names</label><select id="su_swap"><option value="0"'+(S.setup.teamNames.A==='Feast Mode'?' selected':'')+'>Team A (seeds 1,4,6,7) = Feast Mode</option><option value="1"'+(S.setup.teamNames.A==='Sweat Potatoes'?' selected':'')+'>Team A (seeds 1,4,6,7) = Sweat Potatoes</option></select>'
-    +'<button class="btn block" onclick="admSaveSetup()">SAVE AVERAGES, PIES &amp; TEAM NAMES</button>'
-    +'<button class="btn alt block" onclick="admRecompute()">RECOMPUTE BASELINES, SEEDS &amp; TEAMS</button>'
-    +'<label>Reset a player code to 1111</label>'+picker('su_code_pid','Player...','')+'<button class="btn alt block" onclick="admResetCode()">RESET CODE</button>';
-  return h;
+  return '<div class="mu">Storm: '+(S.storm?(S.storm.hit?'hit':'passed')+' at '+S.storm.litPct+'%':'checks at noon Central, Dec 20')+'.</div>'
+    +(S.storm?'<button class="btn alt block" onclick="admStorm()">Re-run the storm check</button>':'')
+    +'<div class="mu" style="margin-top:10px">Finale: '+(S.finale?'set at '+S.finale.pct+'%':'sets itself at noon Central, Dec 24')+'.</div>'
+    +'<button class="btn alt block" onclick="admPreview()">Preview the finale</button>'
+    +(S.finale?'<button class="btn alt block" onclick="admRefinale()">Re-run the finale (after a late fix)</button>':'')+'<div id="preview"></div>';
 }
-function admSaveSetup(){
-  const avg={},pie={};let bad=null;
-  PIDS.forEach(p=>{const v=Number($('su_avg_'+p).value);if(!(v>=1000&&v<=60000))bad=NAMES[p]+' average must be 1,000 to 60,000';avg[p]=Math.round(v);pie[p]=$('su_pie_'+p).value.trim()||STATE.setup.pieNames[p];});
-  if(bad){toast(bad,false);return;}
-  const sw=$('su_swap').value==='1';
-  act(s=>{s.setup.prevAvg=avg;s.setup.pieNames=pie;s.setup.teamNames=sw?{A:'Sweat Potatoes',B:'Feast Mode'}:{A:'Feast Mode',B:'Sweat Potatoes'};hist(s,'admin','setup saved (baselines unchanged until recompute)',NOW());},'setup','Saved. Press RECOMPUTE to apply new averages.').then(()=>renderAdmin());
+function admStorm(){if(!confirm('Re-run the storm using what had been entered by noon Dec 20?'))return;return admAct(s=>{s.storm=null;},'storm re-check','Storm re-checked.');}
+function admRefinale(){if(!confirm('Re-run the finale with the current steps?'))return;return admAct((s,now)=>reopenFinale(s,now),'finale re-run','Finale re-run.');}
+// preview works on a copy and saves nothing
+function admPreview(){
+  const real=STATE,copy=clone(STATE);
+  if(!copy.finale)closeChallenge(copy,NOW());
+  STATE=copy;try{$('preview').innerHTML='<div class="ban">Preview only. Nothing is saved.</div>'+finaleHTML(copy.finale).replace(/<button[^>]*>Play it again<\/button>/,'');}finally{STATE=real;}
 }
-function admRecompute(){if(!confirm('Recompute baselines, seeds and teams from the averages and weight now? This changes everyone\'s daily scores.'))return;act((s,now)=>{recomputeBaselines(s,now);},'recompute','Baselines recomputed.').then(()=>renderAdmin());}
-function admResetCode(){const p=$('su_code_pid').value;if(!p)return;act((s,now)=>{s.players[p].code='1111';hist(s,'admin','reset code '+p,now);},'reset code','Code reset to 1111.');}
-
-function roundsHTML(){
-  const S=STATE,names=['Quarterfinals','Semifinals','Championship'];let h='';
-  for(let r=1;r<=3;r++){
-    const R=roundDates(S)[r-1],closed=!!S.rounds[r];
-    h+='<div class="card"><b>'+names[r-1]+'</b> · '+fmtDay(R[0])+'-'+fmtDay(R[1])+' · '+(closed?'CLOSED'+(S.rounds[r].forced?' (forced)':''):S.hold[r]?'HELD':roundComplete(S,r)?'complete':'open')
-      +'<div class="row" style="margin-top:6px;flex-wrap:wrap">'+(!closed?'<button class="btn sm2" onclick="admClose('+r+')">CLOSE ROUND</button>':'<button class="btn red sm2" onclick="admReopen('+r+')">REOPEN</button>')+(S.hold[r]?'<button class="btn alt sm2" onclick="admRelease('+r+')">RELEASE HOLD</button>':'')+'</div>';
-    if(!closed&&(r===1||S.rounds[r-1])){
-      const ms=matchupsForRound(S,r)||[];
-      ms.forEach(m=>{const d=decideMatch(S,r,m,true);if(!d.winner&&roundComplete(S,r)){h+='<div class="ban" style="margin-top:6px">Dead tie: '+esc(NAMES[m.a])+' vs '+esc(NAMES[m.b])+'<select id="coin_'+r+'_'+m.id+'"><option value="'+m.a+'">'+esc(NAMES[m.a])+'</option><option value="'+m.b+'">'+esc(NAMES[m.b])+'</option></select><button class="btn sm2" onclick="admCoin('+r+',\''+m.id+'\')">SET COIN FLIP WINNER</button></div>';}});
-    }
-    h+='</div>';
-  }
-  return h+'<div class="mu">A round also closes by itself once all 8 players have every day entered and the round\'s last day has passed.</div>';
+function playersHTML(){
+  const S=STATE;
+  return PIDS.map(p=>'<div class="prow"><b>'+NAMES[p]+'</b> <span class="mu">code '+esc(S.players[p].code)+'</span><div class="row"><select id="tz_'+p+'"><option value="'+TZ+'"'+(S.setup.tz[p]===TZ?' selected':'')+'>Central</option><option value="'+PT+'"'+(S.setup.tz[p]===PT?' selected':'')+'>Pacific</option></select><select id="co_'+p+'">'+COLORS.map(c=>'<option value="'+c[1]+'"'+(S.setup.color[p]===c[1]?' selected':'')+'>'+c[0]+'</option>').join('')+'</select></div></div>').join('')
+    +'<button class="btn block" onclick="admSavePlayers()">Save zones and colors</button><h4>Reset a code to 1111</h4>'+picker('rc_pid','')+'<button class="btn alt block" onclick="admResetCode()">Reset code</button>';
 }
-function admClose(r){
-  const miss=roundDateList(STATE,r).reduce((a,d)=>a.concat(missingFor(STATE,d).map(p=>NAMES[p]+' '+fmtDay(d))),[]);
-  if(!confirm('Close round '+r+' now?'+(miss.length?'\n\nMissing entries score 0:\n'+miss.slice(0,12).join('\n'):'')))return;
-  act((s,now)=>{const res=closeRound(s,r,now,true);if(res!=='ok')throw new Error(res==='wait'?'Close the earlier round first.':res==='tie'?'Dead tie: set a coin flip first.':'Could not close ('+res+').');},'close round '+r,'Round closed.').then(()=>renderAdmin());
+function admSavePlayers(){
+  const tz={},co={};PIDS.forEach(p=>{tz[p]=$('tz_'+p).value;co[p]=$('co_'+p).value;});
+  if(new Set(Object.values(co)).size<PIDS.length){toast('Two players have the same color.',false);return;}
+  return admAct((s,now)=>{s.setup.tz=tz;s.setup.color=co;hist(s,'admin','zones/colors',now);},'zones and colors','Saved.');
 }
-function admReopen(r){if(!confirm('REOPEN round '+r+'?\n\nThis DELETES the results of round '+r+' and every later round, and holds it open until you release the hold.'))return;act((s,now)=>{reopenRound(s,r,now);},'reopen '+r,'Reopened.').then(()=>renderAdmin());}
-function admRelease(r){act((s,now)=>{releaseHold(s,r,now);},'release '+r,'Hold released.').then(()=>renderAdmin());}
-function admCoin(r,id){const p=$('coin_'+r+'_'+id).value;act((s,now)=>{setCoin(s,r,id,p,now);},'coin','Coin flip stored.').then(()=>renderAdmin());}
-
-function goalsHTML(){
-  const S=STATE;let h='<button class="btn alt block" onclick="admRevealNow()">REVEAL TODAY\'S GOAL NOW</button>';
-  const ds=Object.keys(S.goals).sort();
-  if(!ds.length)h+='<div class="mu">No goals revealed yet.</div>';
-  ds.forEach(d=>{const g=S.goals[d];h+='<div class="card"><b>'+fmtDay(d)+'</b> · '+esc(goalById(g.id).name)+'<br>'+(g.resolved?'Winner: '+(g.resolved.winner?esc(NAMES[g.resolved.winner]):'none')+(g.resolved.awardId?(() =>{const a=S.awards.find(x=>x.id===g.resolved.awardId);return a?' · award '+(a.voided?'VOIDED':esc(a.type))+(a.voided?'':' <button class="btn red sm2" onclick="admVoidAward(\''+a.id+'\')">VOID AWARD</button>'):'';})():''):'<span class="mu">Open · waiting on '+esc(listNames(missingFor(S,d)))+'</span> <button class="btn sm2" onclick="admCloseGoal(\''+d+'\')">CLOSE GOAL</button>')+'</div>';});
-  return h;
-}
-function admRevealNow(){
-  act((s,now)=>{const t=chi(now).date;if(t<s.config.start||t>s.config.end)throw new Error('Today is outside the challenge.');if(s.goals[t])throw new Error('Already revealed.');s.goals[t]={id:pickGoal(s,t,defaultRng),revealedAt:now.toISOString(),resolved:null};hist(s,'admin','reveal goal now '+t,now);},'reveal now','Revealed.').then(()=>renderAdmin());
-}
-function admCloseGoal(d){if(!confirm('Close the goal for '+fmtDay(d)+' now using the entries so far?'))return;act((s,now)=>{closeGoal(s,d,now,defaultRng);},'close goal','Goal closed.').then(()=>renderAdmin());}
-function admVoidAward(id){if(!confirm('Void this award? It disappears from the pantry.'))return;act((s,now)=>{voidAward(s,id,now);const a=s.awards.find(x=>x.id===id);if(a)a.manualVoid=true;},'void award','Voided.').then(()=>renderAdmin());}
-
-function playsHTML(){
-  const S=STATE;if(!S.plays.length)return '<div class="mu">No plays yet. There is no free grant: awards come only from goals and bingo.</div>';
-  return S.plays.slice().reverse().map(p=>'<div class="card">'+fmtDay(p.date)+' · '+esc(NAMES[p.pid])+' '+p.type+(p.target?' on '+esc(NAMES[p.target]):'')+' · '+p.status+(p.status==='ok'||p.status==='blocked'?' <button class="btn red sm2" onclick="admVoidPlay(\''+p.id+'\')">VOID</button>':'')+'</div>').join('');
-}
-function admVoidPlay(id){if(!confirm('Void this play and return it to the player?'))return;act((s,now)=>{voidPlay(s,id,now);},'void play','Voided.').then(()=>renderAdmin());}
-
-function bingoAdminHTML(){
-  const S=STATE;let pend='',appr='';
-  PIDS.forEach(p=>{const cl=S.bingo.claims[p]||{};Object.keys(cl).forEach(i=>{
-    const c=cl[i],s=S.bingo.squares[i];if(!s)return;
-    if(c.status==='pending')pend+='<div class="card"><b>'+esc(NAMES[p])+'</b>: '+esc(s.text)+(c.photo?'<img class="bphoto" src="'+esc(photoURL(c))+'">':'')+'<div class="row"><button class="btn sm2" onclick="admDecide(\''+p+'\','+i+',\'approved\')">APPROVE</button><button class="btn red sm2" onclick="admDecide(\''+p+'\','+i+',\'rejected\')">REJECT</button></div></div>';
-    else if(c.status==='approved')appr+='<div class="mu">'+esc(NAMES[p])+': '+esc(s.text)+' <button class="btn alt sm2" onclick="admUnapprove(\''+p+'\','+i+')">UN-APPROVE</button></div>';
-  });});
-  let h='<b>Approval queue</b>'+(pend||'<div class="mu">Nothing waiting.</div>')+'<div style="height:8px"></div><b>Approved</b>'+(appr||'<div class="mu">None yet.</div>');
-  h+='<div style="height:8px"></div><b>Square editor</b><div class="mu">Text and type only. Auto squares keep their rule.</div>';
-  S.bingo.squares.forEach((s,i)=>{if(s.type==='free')return;h+='<div class="row"><input id="bq_t_'+i+'" value="'+esc(s.text)+'"><select id="bq_k_'+i+'" style="max-width:96px">'+['photo','honor','auto'].map(k=>'<option'+(k===s.type?' selected':'')+'>'+k+'</option>').join('')+'</select></div>';});
-  return h+'<button class="btn block" onclick="admSaveSquares()">SAVE SQUARES</button>';
-}
-function admDecide(p,i,st){act((s,now)=>{decideClaim(s,p,i,st,now);},'bingo decide',st==='approved'?'Approved.':'Rejected.').then(()=>renderAdmin());}
-function admUnapprove(p,i){if(!confirm('Un-approve this square? Any power-up it produced is voided.'))return;act((s,now)=>{decideClaim(s,p,i,'rejected',now);},'bingo unapprove','Un-approved.').then(()=>renderAdmin());}
-function admSaveSquares(){
-  const upd=STATE.bingo.squares.map((s,i)=>s.type==='free'?null:{t:$('bq_t_'+i).value.trim(),k:$('bq_k_'+i).value});
-  if(upd.some((u,i)=>u&&(!u.t||(u.k==='auto'&&!STATE.bingo.squares[i].rule)))){toast('Every square needs text, and auto squares need a rule (existing auto squares keep theirs).',false);return;}
-  act((s,now)=>{s.bingo.squares.forEach((q,i)=>{const u=upd[i];if(u){q.text=u.t;q.type=u.k;}});hist(s,'admin','bingo squares edited',now);},'squares','Saved.').then(()=>renderAdmin());
-}
-
-function restAdminHTML(){
-  return '<div class="mu">One audit-logged exception for a real emergency. Cannot apply to a date with steps entered.</div>'+picker('ra_pid','Player...','')+'<select id="ra_date">'+dateOpts(challengeDates())+'</select><div class="row"><button class="btn" onclick="admGrantRest()">GRANT</button><button class="btn alt" onclick="admClearRest()">CLEAR THEIR REST</button></div>';
-}
-function admGrantRest(){const p=$('ra_pid').value,d=$('ra_date').value;if(!p)return;act((s,now)=>{claimRest(s,p,d,now,{admin:true});},'admin rest','Rest day set.').then(()=>renderAdmin());}
-function admClearRest(){const p=$('ra_pid').value;if(!p)return;act((s,now)=>{clearRest(s,p,now);},'admin clear rest','Cleared.').then(()=>renderAdmin());}
-
+function admResetCode(){const p=$('rc_pid').value;if(!p)return;return admAct((s,now)=>{s.players[p].code='1111';hist(s,'admin','reset code '+p,now);},'reset code '+p,'Code is 1111.');}
+function undoHTML(){return '<div class="mu">Names are never taken back on their own. If a typo gave a house a level it did not earn, fix the steps first, then run this.</div>'+picker('un_pid','')+'<button class="btn alt block" onclick="admUndo()">Remove unearned names</button>';}
+function admUndo(){const p=$('un_pid').value;if(!p||!confirm("Remove names above "+NAMES[p]+"'s current level?"))return;return admAct((s,now)=>redrawLevels(s,p,now),'undo levels '+p,'Done.');}
 function backupsHTML(){
-  let h='<button class="btn block" onclick="admBackupNow()">BACKUP NOW</button><button class="btn alt block" onclick="admListBackups()">LIST BACKUPS</button><div id="bak_list">';
-  if(ADM_BAK){
-    const ex=ADM_BAK.filter(f=>BAK_EXEMPT.test(f.name)).length;
-    h+='<div class="mu">'+ADM_BAK.length+' files: '+ex+' event backups (never pruned) and '+(ADM_BAK.length-ex)+' routine (newest '+GH_BAK_MAX+' kept).</div>';
-    h+=ADM_BAK.slice().reverse().map(f=>'<div class="row sp" style="margin:4px 0"><span class="mu" style="word-break:break-all">'+esc(f.name)+(BAK_EXEMPT.test(f.name)?' 🔒':'')+'</span><button class="btn alt sm2" onclick="admRestore(\''+esc(f.path)+'\')">RESTORE</button></div>').join('');
-  }
-  return h+'</div>';
+  let h='<button class="btn block" onclick="admBackupNow()">Back up now</button><button class="btn alt block" onclick="admListBackups()">List backups</button>';
+  if(ADM_BAK)h+='<div class="mu">'+ADM_BAK.length+' files</div>'+ADM_BAK.slice().reverse().map(f=>'<div class="row sp prow"><span class="mu brk">'+esc(f.name)+'</span><button class="btn alt sm" onclick="admRestore(\''+esc(f.path)+'\')">Restore</button></div>').join('');
+  return h;
 }
-async function admBackupNow(){
-  const ok=await writeBackup('manual-'+stampNow(NOW()),STATE);toast(ok?'Backup written.':'Backup failed.',ok);
-}
+async function admBackupNow(){const ok=await writeBackup('manual-'+stampNow(NOW()),STATE);toast(ok?'Backup written.':'Backup failed.',ok);}
 async function admListBackups(){ADM_BAK=await listBackups();ADM_OPEN.backups=true;renderAdmin();}
 async function admRestore(path){
-  if(!confirm('Restore from '+path+'?\n\nSteps, rest days, plays and codes come from the backup. Goal reveals, closed rounds, approved claims and awards you already have are kept. A pre-restore backup is written first.'))return;
-  try{const r=await restoreBackup(path);toast(r.ok?'Restored.':r.error,r.ok);if(r.ok){render(true);renderAdmin();}}catch(e){toast(e.message,false);}
+  if(!confirm('Restore from '+path+'?\n\nSteps and codes come from the backup. Names and milestones already earned are kept.'))return;
+  try{
+    const f=await ghGetFile(path);if(!f)throw new Error('Backup not found.');
+    const b=JSON.parse(f.content);
+    if(!b||b.challenge!==CHALLENGE_ID)throw new Error('That backup is from a different challenge. Not restored.');
+    await writeBackup('pre-restore-'+stampNow(NOW()),STATE);
+    const r=await commit(s=>{const m=mergeSticky(b,s);Object.keys(s).forEach(k=>delete s[k]);Object.assign(s,m);},'restore '+path);
+    toast(r.ok?'Restored.':r.error,r.ok);if(r.ok)renderAdmin();
+  }catch(e){toast(e.message,false);}
 }
-
 function dangerHTML(){
-  return '<div class="mu">INITIALIZE archives whatever is in state.json to backups/pre-pie-wars-... first, then starts a clean Pie Wars with the 13th Floor averages as seeds.</div>'
-    +'<button class="btn block" onclick="admInit()">INITIALIZE PIE WARS</button>'
-    +(FOREIGN?'':'<button class="btn red block" onclick="admReset()">RESET ENTIRE CHALLENGE</button>');
+  return FOREIGN
+    ?'<div class="mu">Saves a copy of the current data (Pie Wars) to backups/, then opens a clean Light Up the Street. Personal codes carry over.</div><button class="btn block" onclick="admInit()">Initialize Light Up the Street</button>'
+    :'<div class="mu">Erases all steps and names and starts over. A backup is saved first.</div><label for="rs_word">Type RESET to confirm</label><input id="rs_word" autocapitalize="characters"><button class="btn red block" onclick="admReset()">Reset the challenge</button>';
+}
+async function archiveAndStart(prefix,message){
+  // read the file again right before replacing it, and stop if the copy cannot be saved
+  let f;try{f=await ghGetFile(GH_STATE_PATH);}catch(e){toast('Could not reach GitHub. Nothing changed.',false);return false;}
+  let old=null;
+  if(f){
+    try{old=JSON.parse(f.content);}catch(e){old={unreadable:f.content};}
+    if(!(await writeBackup(prefix+stampNow(NOW()),old))){toast('Could not archive the old data. Nothing changed.',false);return false;}
+  }
+  const s=defState();
+  const t=chi(NOW()).date;s.config.launchDate=t>s.config.start?t:s.config.start;
+  if(old&&old.players)PIDS.forEach(p=>{const c=old.players[p]&&old.players[p].code;if(/^\d{4}$/.test(c||'')&&c!==ADMIN_PIN)s.players[p].code=c;});
+  maintain(s,NOW());
+  const r=await ghPut(GH_STATE_PATH,s,f?f.sha:null,message);
+  if(!r.ok){toast('Save failed ('+r.status+'). Try again.',false);return false;}
+  const j=await r.json();stateSha=j.content.sha;STATE=s;FOREIGN=false;ME='';
+  toast('The street is ready.',true);renderAdmin();render(true);return true;
 }
 async function admInit(){
-  if(!confirm('INITIALIZE Pie Wars?\n\nThe current state.json is archived first, then replaced with a clean Pie Wars.'))return;
-  await archiveAndWrite('initialize pie wars');
+  if(!confirm('Initialize Light Up the Street?\n\nThe current data is archived first.'))return;
+  const f=await loadFresh();
+  if(f.error){toast(f.error,false);return;}
+  if(!f.foreign){adopt(f);toast('The street is already set up.',false);renderAdmin();render(true);return;}
+  return archiveAndStart('pre-light-up-','initialize light up the street');
 }
 async function admReset(){
-  if(!confirm('RESET the entire challenge? All steps, plays, goals and claims are erased (a pre-pie-wars backup is written first).'))return;
-  if(!confirm('Really reset? Everyone is logged out and codes go back to 1111.'))return;
-  await archiveAndWrite('reset pie wars');
+  if($('rs_word').value.trim().toUpperCase()!=='RESET'){toast('Type RESET first.',false);return;}
+  return archiveAndStart('lock-reset-','reset light up the street');
 }
-async function archiveAndWrite(msg){
-  saveInFlight=true;
-  try{
-    const f=await ghGetFile(GH_STATE_PATH);
-    if(f){
-      let o;try{o=JSON.parse(f.content);}catch(e){o={unparseable:f.content};}
-      const r=await ghPutRaw(GH_BAK_DIR+'/pre-pie-wars-'+stampNow(NOW())+'.json',o,null,'archive before '+msg);
-      if(!r.ok){toast('Could not write the archive ('+r.status+'). Nothing was changed.',false);return;}
-    }
-    const s=defState();hist(s,'admin',msg.toUpperCase(),NOW());
-    const r=await ghPutRaw(GH_STATE_PATH,s,f?f.sha:null,msg);
-    if(!r.ok){toast('Save failed ('+r.status+'). Try again.',false);return;}
-    const j=await r.json();STATE=s;stateSha=j.content.sha;FOREIGN=false;ADM_BAK=null;setUnlockRec({});
-    toast('Pie Wars is ready.',true);
-  }catch(e){toast('Failed: '+e.message,false);}
-  finally{saveInFlight=false;}
-  render(true);renderAdmin();
-  commit(null,'auto: reveal/close');
-}
-
 boot();
 
 </script>
