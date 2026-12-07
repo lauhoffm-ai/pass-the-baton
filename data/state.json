@@ -218,7 +218,18 @@
   },
   "bingo": {
     "cards": {},
-    "claims": {},
+    "claims": {
+      "lauren": {
+        "1": {
+          "brisk": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-07T17:04:05.748Z",
+            "day": "2026-12-07"
+          }
+        }
+      }
+    },
     "duels": {}
   },
   "snowman": {},
@@ -227,5 +238,5 @@
   "milestones": {},
   "finale": null,
   "history": [],
-  "lastBackupAt": null
+  "lastBackupAt": "2026-12-07T17:04:05.748Z"
 }
