@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build 2026-12-06 v1-full -->
+<!-- build 2026-12-06 v2-harder-bulbs -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -209,14 +209,15 @@ const MILESTONES={25:'The street tree lights up',50:'Snow starts falling',75:'Ca
 /* ---------- numbers ---------- */
 function groupAvgOf(avg){return Math.round(PIDS.reduce((t,p)=>t+avg[p],0)/PIDS.length/10)*10;}
 function goalOf(avg,group){return Math.round((avg+group)/2/10)*10;}
-function perBulbOf(goal){return Math.round(goal/7/50)*50;}
+// a seventh of the goal, then 30% harder (Michael, Dec 6)
+function perBulbOf(goal){return Math.round(Math.round(goal/7/50)*50*1.3/50)*50;}
 function spareRateOf(goal){return Math.round(goal/5/50)*50;}
 
 function defConfig(){
   return {start:'2026-12-07',end:'2026-12-23',houseBulbs:100,neighborCap:25,overCap:3,
     rushStart:'2026-12-21',rushEnd:'2026-12-23',rushMult:2,deadlineDate:'2026-12-24',deadlineHour:12,
     swapTokens:2,piecesPerLine:2,shop:{wreath:3,candy:5,reindeer:8,inflatable:10},autoApprove:true,autoApproveHours:48,
-    forecastDate:'2026-12-17',stormDate:'2026-12-20',stormHour:12,stormGoal:80,stormDamage:2,finaleHour:19,launchDate:null};
+    forecastDate:'2026-12-17',stormDate:'2026-12-20',stormHour:12,stormGoal:60,stormDamage:2,finaleHour:19,launchDate:null};
 }
 function makeSetup(avg,start){
   avg=Object.assign({},avg||YEARLY_AVG);
@@ -1362,7 +1363,7 @@ function renderRules(){
     +'<li>An Advent door opens at 7pm the night before and can be checked off until the end of its day plus one. Each one adds a decoration. You get 2 swap tokens.</li>'
     +'<li>Three bingo cards. Every line adds 2 snowman pieces, and 3 lines finish the snowman.</li>'
     +'<li>Your house gets a new name at 25, 50, 75 and 100%. Names are never taken back.</li>'
-    +'<li>A storm checks the street at noon Central on Dec 20. Under 80% lit, every house loses 2 bulbs.</li>'
+    +'<li>A storm checks the street at noon Central on Dec 20. Under '+S.config.stormGoal+'% lit, every house loses '+S.config.stormDamage+' bulbs.</li>'
     +'<li>Dec 21 to 23 is the Christmas rush: bulbs from your steps count double.</li>'
     +'<li>Dec 23 steps are due by noon Central on Christmas Eve. The finale plays at 7pm Central.</li></ul>'
     +'<button class="btn block" onclick="setTab(\'street\')">Back to the street</button></div>'
