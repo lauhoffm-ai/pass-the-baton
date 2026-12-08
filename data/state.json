@@ -142,7 +142,9 @@
       "code": "1111"
     },
     "meghan": {
-      "steps": {},
+      "steps": {
+        "2026-12-07": 12763
+      },
       "code": "1111"
     },
     "michael": {
@@ -154,7 +156,11 @@
       "code": "1111"
     }
   },
-  "entryAt": {},
+  "entryAt": {
+    "meghan": {
+      "2026-12-07": "2026-12-08T12:08:21.534Z"
+    }
+  },
   "spare": [],
   "doors": {
     "michael": {
@@ -421,7 +427,12 @@
       "at": "2026-12-08T02:54:00.126Z",
       "who": "admin",
       "what": "approve chris card 1 reindeer"
+    },
+    {
+      "at": "2026-12-08T12:08:21.534Z",
+      "who": "meghan",
+      "what": "log meghan 2026-12-07 = 12763"
     }
   ],
-  "lastBackupAt": "2026-12-08T02:04:34.899Z"
+  "lastBackupAt": "2026-12-08T12:08:21.534Z"
 }
