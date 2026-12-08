@@ -264,6 +264,13 @@
             "at": "2026-12-08T02:39:23.755Z",
             "day": "2026-12-07",
             "photo": "proof/kaykay-card1-nutcracker.jpg"
+          },
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-08T02:39:41.367Z",
+            "day": "2026-12-07",
+            "photo": "proof/kaykay-card1-reindeer.jpg"
           }
         }
       }
