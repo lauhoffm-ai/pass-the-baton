@@ -280,6 +280,17 @@
             "photo": "proof/kaykay-card1-bigtree.jpg"
           }
         }
+      },
+      "chris": {
+        "1": {
+          "bigtree": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-08T02:40:38.456Z",
+            "day": "2026-12-07",
+            "photo": "proof/chris-card1-bigtree.jpg"
+          }
+        }
       }
     },
     "duels": {}
