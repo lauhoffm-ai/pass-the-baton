@@ -317,10 +317,12 @@
             "reviewed": true
           },
           "reindeer": {
-            "status": "pending",
+            "status": "done",
             "how": "group",
             "at": "2026-12-08T02:42:16.283Z",
-            "day": "2026-12-07"
+            "day": "2026-12-07",
+            "decidedAt": "2026-12-08T02:54:00.126Z",
+            "reviewed": true
           },
           "newplace": {
             "status": "done",
@@ -390,6 +392,11 @@
       "at": "2026-12-08T02:53:57.919Z",
       "who": "admin",
       "what": "approve michael door 1"
+    },
+    {
+      "at": "2026-12-08T02:54:00.126Z",
+      "who": "admin",
+      "what": "approve chris card 1 reindeer"
     }
   ],
   "lastBackupAt": "2026-12-08T02:04:34.899Z"
