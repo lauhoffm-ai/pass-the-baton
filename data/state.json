@@ -280,7 +280,9 @@
             "how": "photo",
             "at": "2026-12-08T02:39:41.367Z",
             "day": "2026-12-07",
-            "photo": "proof/kaykay-card1-reindeer.jpg"
+            "photo": "proof/kaykay-card1-reindeer.jpg",
+            "decidedAt": "2026-12-08T02:53:39.629Z",
+            "reviewed": true
           },
           "bigtree": {
             "status": "done",
@@ -348,6 +350,11 @@
       "at": "2026-12-08T02:53:36.559Z",
       "who": "admin",
       "what": "approve kaykay card 1 bigtree"
+    },
+    {
+      "at": "2026-12-08T02:53:39.629Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 reindeer"
     }
   ],
   "lastBackupAt": "2026-12-08T02:04:34.899Z"
