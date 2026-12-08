@@ -162,7 +162,9 @@
         "status": "done",
         "how": "honor",
         "at": "2026-12-08T02:05:08.847Z",
-        "day": "2026-12-07"
+        "day": "2026-12-07",
+        "decidedAt": "2026-12-08T02:53:57.919Z",
+        "reviewed": true
       }
     },
     "kaykay": {
@@ -383,6 +385,11 @@
       "at": "2026-12-08T02:53:56.269Z",
       "who": "admin",
       "what": "approve michael card 1 newplace"
+    },
+    {
+      "at": "2026-12-08T02:53:57.919Z",
+      "who": "admin",
+      "what": "approve michael door 1"
     }
   ],
   "lastBackupAt": "2026-12-08T02:04:34.899Z"
