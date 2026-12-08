@@ -156,7 +156,16 @@
   },
   "entryAt": {},
   "spare": [],
-  "doors": {},
+  "doors": {
+    "michael": {
+      "1": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T02:05:08.847Z",
+        "day": "2026-12-07"
+      }
+    }
+  },
   "decor": {},
   "names": {
     "lauren": [
