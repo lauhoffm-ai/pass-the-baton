@@ -321,7 +321,9 @@
         "status": "done",
         "how": "honor",
         "at": "2026-12-08T23:28:30.025Z",
-        "day": "2026-12-08"
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:53:36.464Z",
+        "reviewed": true
       }
     },
     "allen": {
@@ -790,6 +792,11 @@
       "at": "2026-12-09T19:53:29.109Z",
       "who": "admin",
       "what": "approve lauren door 1"
+    },
+    {
+      "at": "2026-12-09T19:53:36.464Z",
+      "who": "admin",
+      "what": "approve lauren door 2"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
