@@ -493,7 +493,9 @@
             "how": "photo",
             "at": "2026-12-09T01:19:54.568Z",
             "day": "2026-12-08",
-            "photo": "proof/kaykay-card1-tacky.jpg"
+            "photo": "proof/kaykay-card1-tacky.jpg",
+            "decidedAt": "2026-12-09T19:52:27.749Z",
+            "reviewed": true
           },
           "gathering": {
             "status": "done",
@@ -741,6 +743,11 @@
       "at": "2026-12-09T19:52:24.681Z",
       "who": "admin",
       "what": "approve michael door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:27.749Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 tacky"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
