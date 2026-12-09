@@ -261,7 +261,9 @@
         "status": "done",
         "how": "honor",
         "at": "2026-12-09T01:18:34.475Z",
-        "day": "2026-12-08"
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:52:31.040Z",
+        "reviewed": true
       }
     },
     "meghan": {
@@ -748,6 +750,11 @@
       "at": "2026-12-09T19:52:27.749Z",
       "who": "admin",
       "what": "approve kaykay card 1 tacky"
+    },
+    {
+      "at": "2026-12-09T19:52:31.040Z",
+      "who": "admin",
+      "what": "approve kaykay door 2"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
