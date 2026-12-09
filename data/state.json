@@ -297,7 +297,9 @@
         "status": "done",
         "how": "honor",
         "at": "2026-12-08T14:47:00.801Z",
-        "day": "2026-12-08"
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:53:43.211Z",
+        "reviewed": true
       },
       "2": {
         "status": "done",
@@ -811,6 +813,11 @@
       "at": "2026-12-09T19:53:41.060Z",
       "who": "admin",
       "what": "approve jordan card 1 newplace"
+    },
+    {
+      "at": "2026-12-09T19:53:43.211Z",
+      "who": "admin",
+      "what": "approve chris door 1"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
