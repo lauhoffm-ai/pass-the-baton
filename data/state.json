@@ -580,7 +580,7 @@
             "how": "honor",
             "at": "2026-12-08T03:06:52.437Z",
             "day": "2026-12-07",
-            "decidedAt": "2026-12-09T19:53:52.311Z",
+            "decidedAt": "2026-12-09T19:53:55.209Z",
             "reviewed": true
           }
         }
@@ -842,6 +842,11 @@
     },
     {
       "at": "2026-12-09T19:53:52.311Z",
+      "who": "admin",
+      "what": "approve allen card 1 stretch"
+    },
+    {
+      "at": "2026-12-09T19:53:55.209Z",
       "who": "admin",
       "what": "approve allen card 1 stretch"
     }
