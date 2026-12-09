@@ -327,7 +327,9 @@
         "status": "done",
         "how": "honor",
         "at": "2026-12-09T00:40:47.486Z",
-        "day": "2026-12-08"
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:52:36.607Z",
+        "reviewed": true
       }
     },
     "shania": {
@@ -762,6 +764,11 @@
       "at": "2026-12-09T19:52:33.484Z",
       "who": "admin",
       "what": "approve shania door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:36.607Z",
+      "who": "admin",
+      "what": "approve allen door 2"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
