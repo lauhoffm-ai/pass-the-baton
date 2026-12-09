@@ -428,6 +428,13 @@
             "how": "honor",
             "at": "2026-12-08T18:59:37.600Z",
             "day": "2026-12-08"
+          },
+          "tacky": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-09T01:19:54.568Z",
+            "day": "2026-12-08",
+            "photo": "proof/kaykay-card1-tacky.jpg"
           }
         }
       },
