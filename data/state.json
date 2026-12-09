@@ -243,7 +243,9 @@
         "status": "done",
         "how": "honor",
         "at": "2026-12-09T01:34:02.342Z",
-        "day": "2026-12-08"
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:52:24.681Z",
+        "reviewed": true
       }
     },
     "kaykay": {
@@ -734,6 +736,11 @@
       "at": "2026-12-09T19:52:16.715Z",
       "who": "admin",
       "what": "approve chris card 1 nutcracker"
+    },
+    {
+      "at": "2026-12-09T19:52:24.681Z",
+      "who": "admin",
+      "what": "approve michael door 2"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
