@@ -441,6 +441,12 @@
             "at": "2026-12-09T01:19:54.568Z",
             "day": "2026-12-08",
             "photo": "proof/kaykay-card1-tacky.jpg"
+          },
+          "gathering": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-09T04:05:13.453Z",
+            "day": "2026-12-08"
           }
         }
       },
