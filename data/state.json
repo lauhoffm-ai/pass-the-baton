@@ -535,7 +535,9 @@
             "how": "photo",
             "at": "2026-12-09T02:22:49.958Z",
             "day": "2026-12-08",
-            "photo": "proof/chris-card1-nutcracker.jpg"
+            "photo": "proof/chris-card1-nutcracker.jpg",
+            "decidedAt": "2026-12-09T19:52:16.715Z",
+            "reviewed": true
           }
         }
       },
@@ -727,6 +729,11 @@
       "at": "2026-12-09T19:52:14.563Z",
       "who": "admin",
       "what": "approve kaykay card 1 gathering"
+    },
+    {
+      "at": "2026-12-09T19:52:16.715Z",
+      "who": "admin",
+      "what": "approve chris card 1 nutcracker"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
