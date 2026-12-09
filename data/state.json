@@ -434,7 +434,9 @@
             "how": "photo",
             "at": "2026-12-09T19:42:41.882Z",
             "day": "2026-12-09",
-            "photo": "proof/michael-card1-bigtree.jpg"
+            "photo": "proof/michael-card1-bigtree.jpg",
+            "decidedAt": "2026-12-09T19:52:08.892Z",
+            "reviewed": true
           },
           "nutcracker": {
             "status": "done",
@@ -706,6 +708,11 @@
       "at": "2026-12-09T19:52:06.396Z",
       "who": "admin",
       "what": "approve jordan door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:08.892Z",
+      "who": "admin",
+      "what": "approve michael card 1 bigtree"
     }
   ],
   "lastBackupAt": "2026-12-09T19:42:41.882Z"
