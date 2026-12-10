@@ -1,0 +1,1028 @@
+{
+  "version": 1,
+  "challenge": "light-up-the-street",
+  "epoch": "emxcqcflb",
+  "config": {
+    "start": "2026-12-07",
+    "end": "2026-12-23",
+    "houseBulbs": 100,
+    "neighborCap": 25,
+    "overCap": 3,
+    "rushStart": "2026-12-21",
+    "rushEnd": "2026-12-23",
+    "rushMult": 2,
+    "deadlineDate": "2026-12-24",
+    "deadlineHour": 12,
+    "swapTokens": 2,
+    "piecesPerLine": 2,
+    "shop": {
+      "wreath": 3,
+      "candy": 5,
+      "reindeer": 8,
+      "inflatable": 10
+    },
+    "autoApprove": true,
+    "autoApproveHours": 48,
+    "forecastDate": "2026-12-17",
+    "stormDate": "2026-12-20",
+    "stormHour": 12,
+    "stormGoal": 60,
+    "stormDamage": 2,
+    "finaleHour": 19,
+    "launchDate": "2026-12-07"
+  },
+  "setup": {
+    "yearlyAvg": {
+      "shania": 15020,
+      "michael": 13393,
+      "chris": 12688,
+      "kaykay": 11620,
+      "allen": 11595,
+      "jordan": 10556,
+      "meghan": 6484,
+      "lauren": 6154
+    },
+    "groupAvg": 10940,
+    "goal": {
+      "lauren": 8550,
+      "kaykay": 11280,
+      "jordan": 10750,
+      "shania": 12980,
+      "chris": 11810,
+      "meghan": 8710,
+      "michael": 12170,
+      "allen": 11270
+    },
+    "spareRate": {
+      "lauren": 1700,
+      "kaykay": 2250,
+      "jordan": 2150,
+      "shania": 2600,
+      "chris": 2350,
+      "meghan": 1750,
+      "michael": 2450,
+      "allen": 2250
+    },
+    "stepsPerBulbFrom": {
+      "lauren": {
+        "2026-12-07": 1550
+      },
+      "kaykay": {
+        "2026-12-07": 2100
+      },
+      "jordan": {
+        "2026-12-07": 2000
+      },
+      "shania": {
+        "2026-12-07": 2400
+      },
+      "chris": {
+        "2026-12-07": 2200
+      },
+      "meghan": {
+        "2026-12-07": 1650
+      },
+      "michael": {
+        "2026-12-07": 2300
+      },
+      "allen": {
+        "2026-12-07": 2100
+      }
+    },
+    "tz": {
+      "lauren": "America/Chicago",
+      "kaykay": "America/Los_Angeles",
+      "jordan": "America/Chicago",
+      "shania": "America/Chicago",
+      "chris": "America/Los_Angeles",
+      "meghan": "America/Chicago",
+      "michael": "America/Chicago",
+      "allen": "America/Chicago"
+    },
+    "color": {
+      "lauren": "#0072B2",
+      "kaykay": "#56B4E9",
+      "jordan": "#009E73",
+      "shania": "#D55E00",
+      "chris": "#CC79A7",
+      "meghan": "#8E6CEF",
+      "michael": "#F5F5F5",
+      "allen": "#B8C4CE"
+    },
+    "roster": [
+      "lauren",
+      "kaykay",
+      "jordan",
+      "shania",
+      "chris",
+      "meghan",
+      "michael",
+      "allen"
+    ]
+  },
+  "players": {
+    "lauren": {
+      "steps": {
+        "2026-12-07": 12399,
+        "2026-12-08": 9196,
+        "2026-12-09": 9218
+      },
+      "code": "1408"
+    },
+    "kaykay": {
+      "steps": {
+        "2026-12-07": 11463,
+        "2026-12-08": 12538,
+        "2026-12-09": 21920
+      },
+      "code": "5585"
+    },
+    "jordan": {
+      "steps": {
+        "2026-12-07": 12121,
+        "2026-12-08": 14519
+      },
+      "code": "0912"
+    },
+    "shania": {
+      "steps": {
+        "2026-12-07": 14519,
+        "2026-12-08": 26816,
+        "2026-12-09": 21100
+      },
+      "code": "1111"
+    },
+    "chris": {
+      "steps": {
+        "2026-12-07": 14244,
+        "2026-12-08": 13943,
+        "2026-12-09": 17510
+      },
+      "code": "1111"
+    },
+    "meghan": {
+      "steps": {
+        "2026-12-07": 12763,
+        "2026-12-08": 8947
+      },
+      "code": "1111"
+    },
+    "michael": {
+      "steps": {
+        "2026-12-07": 13376,
+        "2026-12-08": 16893,
+        "2026-12-09": 11153
+      },
+      "code": "5309"
+    },
+    "allen": {
+      "steps": {
+        "2026-12-07": 18004,
+        "2026-12-08": 12808,
+        "2026-12-09": 10266
+      },
+      "code": "1111"
+    }
+  },
+  "entryAt": {
+    "meghan": {
+      "2026-12-07": "2026-12-08T12:08:21.534Z",
+      "2026-12-08": "2026-12-09T12:10:27.086Z"
+    },
+    "chris": {
+      "2026-12-07": "2026-12-08T14:46:05.378Z",
+      "2026-12-08": "2026-12-09T15:08:43.696Z",
+      "2026-12-09": "2026-12-10T13:58:09.130Z"
+    },
+    "kaykay": {
+      "2026-12-07": "2026-12-08T16:08:10.006Z",
+      "2026-12-08": "2026-12-09T16:12:44.536Z",
+      "2026-12-09": "2026-12-10T15:28:37.703Z"
+    },
+    "michael": {
+      "2026-12-07": "2026-12-08T19:00:35.996Z",
+      "2026-12-08": "2026-12-09T12:10:38.767Z",
+      "2026-12-09": "2026-12-10T13:47:18.943Z"
+    },
+    "lauren": {
+      "2026-12-07": "2026-12-09T00:40:19.938Z",
+      "2026-12-08": "2026-12-10T02:57:04.700Z",
+      "2026-12-09": "2026-12-10T06:22:38.832Z"
+    },
+    "allen": {
+      "2026-12-07": "2026-12-09T00:40:45.197Z",
+      "2026-12-08": "2026-12-10T04:39:17.192Z",
+      "2026-12-09": "2026-12-10T08:02:10.165Z"
+    },
+    "shania": {
+      "2026-12-07": "2026-12-09T00:41:29.996Z",
+      "2026-12-08": "2026-12-10T05:21:16.459Z",
+      "2026-12-09": "2026-12-10T06:22:21.660Z"
+    },
+    "jordan": {
+      "2026-12-07": "2026-12-09T00:57:26.965Z",
+      "2026-12-08": "2026-12-09T19:44:10.953Z"
+    }
+  },
+  "spare": [
+    {
+      "id": "lauren-mxffa4lb-0",
+      "from": "lauren",
+      "to": "kaykay",
+      "day": "2026-12-08",
+      "at": "2026-12-09T01:01:26.591Z"
+    },
+    {
+      "id": "lauren-mxffagpz-1",
+      "from": "lauren",
+      "to": "michael",
+      "day": "2026-12-08",
+      "at": "2026-12-09T01:01:42.311Z"
+    },
+    {
+      "id": "michael-mxg37mom-2",
+      "from": "michael",
+      "to": "jordan",
+      "day": "2026-12-09",
+      "at": "2026-12-09T12:11:20.854Z"
+    },
+    {
+      "id": "kaykay-mxhpugg0-3",
+      "from": "kaykay",
+      "to": "lauren",
+      "day": "2026-12-10",
+      "at": "2026-12-10T15:32:43.584Z"
+    },
+    {
+      "id": "kaykay-mxhpulfi-4",
+      "from": "kaykay",
+      "to": "jordan",
+      "day": "2026-12-10",
+      "at": "2026-12-10T15:32:50.046Z"
+    },
+    {
+      "id": "kaykay-mxhpuoli-5",
+      "from": "kaykay",
+      "to": "chris",
+      "day": "2026-12-10",
+      "at": "2026-12-10T15:32:54.150Z"
+    }
+  ],
+  "doors": {
+    "michael": {
+      "1": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T02:05:08.847Z",
+        "day": "2026-12-07",
+        "decidedAt": "2026-12-08T02:53:57.919Z",
+        "reviewed": true
+      },
+      "2": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-09T01:34:02.342Z",
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:52:24.681Z",
+        "reviewed": true
+      },
+      "3": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-10T13:48:03.168Z",
+        "day": "2026-12-10",
+        "swap": true
+      }
+    },
+    "kaykay": {
+      "1": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T02:37:36.987Z",
+        "day": "2026-12-07",
+        "decidedAt": "2026-12-08T02:53:47.607Z",
+        "reviewed": true
+      },
+      "2": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-09T01:18:34.475Z",
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:52:31.040Z",
+        "reviewed": true
+      },
+      "3": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-09T20:53:34.014Z",
+        "day": "2026-12-09"
+      },
+      "4": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-10T21:21:20.549Z",
+        "day": "2026-12-10"
+      }
+    },
+    "meghan": {
+      "1": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T02:43:24.402Z",
+        "day": "2026-12-07",
+        "decidedAt": "2026-12-08T02:53:23.396Z",
+        "reviewed": true
+      }
+    },
+    "jordan": {
+      "1": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T04:24:37.150Z",
+        "day": "2026-12-07",
+        "decidedAt": "2026-12-09T19:53:45.795Z",
+        "reviewed": true
+      },
+      "2": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-09T19:44:24.218Z",
+        "day": "2026-12-09",
+        "decidedAt": "2026-12-09T19:52:06.396Z",
+        "reviewed": true
+      }
+    },
+    "chris": {
+      "1": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T14:47:00.801Z",
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:53:43.211Z",
+        "reviewed": true
+      },
+      "2": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-09T15:08:48.293Z",
+        "day": "2026-12-09",
+        "decidedAt": "2026-12-09T19:52:11.724Z",
+        "reviewed": true
+      }
+    },
+    "lauren": {
+      "1": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T23:28:33.955Z",
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:53:29.109Z",
+        "reviewed": true
+      },
+      "2": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-08T23:28:30.025Z",
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:53:36.464Z",
+        "reviewed": true
+      }
+    },
+    "allen": {
+      "2": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-09T00:40:47.486Z",
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:52:36.607Z",
+        "reviewed": true
+      }
+    },
+    "shania": {
+      "2": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-09T00:42:32.061Z",
+        "day": "2026-12-08",
+        "decidedAt": "2026-12-09T19:52:33.484Z",
+        "reviewed": true
+      }
+    }
+  },
+  "decor": {},
+  "names": {
+    "lauren": [
+      {
+        "level": 0,
+        "name": "The Dark Horse",
+        "at": "2026-12-07T03:47:51.407Z"
+      }
+    ],
+    "kaykay": [
+      {
+        "level": 0,
+        "name": "Plain Porch",
+        "at": "2026-12-07T03:47:51.407Z"
+      }
+    ],
+    "jordan": [
+      {
+        "level": 0,
+        "name": "Bare Branch Bungalow",
+        "at": "2026-12-07T03:47:51.407Z"
+      }
+    ],
+    "shania": [
+      {
+        "level": 0,
+        "name": "The One Strand Shack",
+        "at": "2026-12-07T03:47:51.407Z"
+      },
+      {
+        "level": 25,
+        "name": "Clearance Aisle Cottage",
+        "at": "2026-12-10T06:22:21.660Z"
+      }
+    ],
+    "chris": [
+      {
+        "level": 0,
+        "name": "Ladder Accident Lodge",
+        "at": "2026-12-07T03:47:51.407Z"
+      }
+    ],
+    "meghan": [
+      {
+        "level": 0,
+        "name": "The House That Forgot",
+        "at": "2026-12-07T03:47:51.407Z"
+      }
+    ],
+    "michael": [
+      {
+        "level": 0,
+        "name": "The Extension Cord Hut",
+        "at": "2026-12-07T03:47:51.407Z"
+      }
+    ],
+    "allen": [
+      {
+        "level": 0,
+        "name": "Still Up From Last Year",
+        "at": "2026-12-07T03:47:51.407Z"
+      }
+    ]
+  },
+  "bingo": {
+    "cards": {},
+    "claims": {
+      "lauren": {
+        "1": {
+          "brisk": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-07T17:04:05.748Z",
+            "day": "2026-12-07",
+            "decidedAt": "2026-12-08T02:53:51.713Z",
+            "reviewed": true
+          },
+          "hold": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-08T23:34:19.184Z",
+            "day": "2026-12-08",
+            "decidedAt": "2026-12-09T19:52:57.012Z",
+            "reviewed": true
+          },
+          "tacky": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-10T02:58:01.805Z",
+            "day": "2026-12-09",
+            "photo": "proof/lauren-card1-tacky.jpg"
+          },
+          "gps": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-10T02:58:14.914Z",
+            "day": "2026-12-09",
+            "photo": "proof/lauren-card1-gps.jpg"
+          },
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-10T02:59:45.854Z",
+            "day": "2026-12-09",
+            "photo": "proof/lauren-card1-reindeer.jpg"
+          }
+        }
+      },
+      "michael": {
+        "1": {
+          "newplace": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-08T02:04:34.899Z",
+            "day": "2026-12-07",
+            "decidedAt": "2026-12-08T02:53:56.269Z",
+            "reviewed": true
+          },
+          "hold": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-09T00:36:50.586Z",
+            "day": "2026-12-08",
+            "decidedAt": "2026-12-09T19:52:44.429Z",
+            "reviewed": true
+          },
+          "bigtree": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-09T19:42:41.882Z",
+            "day": "2026-12-09",
+            "photo": "proof/michael-card1-bigtree.jpg",
+            "decidedAt": "2026-12-09T19:52:08.892Z",
+            "reviewed": true
+          },
+          "nutcracker": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-09T19:51:44.178Z",
+            "day": "2026-12-09",
+            "photo": "proof/michael-card1-nutcracker.jpg",
+            "decidedAt": "2026-12-09T19:52:03.057Z",
+            "reviewed": true
+          },
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-10T03:22:13.475Z",
+            "day": "2026-12-09",
+            "photo": "proof/michael-card1-reindeer.jpg"
+          }
+        }
+      },
+      "kaykay": {
+        "1": {
+          "nutcracker": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-08T02:39:23.755Z",
+            "day": "2026-12-07",
+            "photo": "proof/kaykay-card1-nutcracker.jpg",
+            "decidedAt": "2026-12-08T02:53:42.397Z",
+            "reviewed": true
+          },
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-08T02:39:41.367Z",
+            "day": "2026-12-07",
+            "photo": "proof/kaykay-card1-reindeer.jpg",
+            "decidedAt": "2026-12-08T02:53:39.629Z",
+            "reviewed": true
+          },
+          "bigtree": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-08T02:40:06.256Z",
+            "day": "2026-12-07",
+            "photo": "proof/kaykay-card1-bigtree.jpg",
+            "decidedAt": "2026-12-08T02:53:36.559Z",
+            "reviewed": true
+          },
+          "hold": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-08T18:59:37.600Z",
+            "day": "2026-12-08",
+            "decidedAt": "2026-12-09T19:53:38.713Z",
+            "reviewed": true
+          },
+          "tacky": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-09T01:19:54.568Z",
+            "day": "2026-12-08",
+            "photo": "proof/kaykay-card1-tacky.jpg",
+            "decidedAt": "2026-12-09T19:52:27.749Z",
+            "reviewed": true
+          },
+          "gathering": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-09T04:05:13.453Z",
+            "day": "2026-12-08",
+            "decidedAt": "2026-12-09T19:52:14.563Z",
+            "reviewed": true
+          },
+          "brisk": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-09T20:53:46.412Z",
+            "day": "2026-12-09"
+          },
+          "stretch": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-09T21:24:41.971Z",
+            "day": "2026-12-09"
+          },
+          "newplace": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-10T03:28:35.121Z",
+            "day": "2026-12-09"
+          },
+          "twelve": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-10T18:43:16.331Z",
+            "day": "2026-12-10"
+          }
+        }
+      },
+      "chris": {
+        "1": {
+          "bigtree": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-08T02:40:38.456Z",
+            "day": "2026-12-07",
+            "photo": "proof/chris-card1-bigtree.jpg",
+            "decidedAt": "2026-12-08T02:53:33.817Z",
+            "reviewed": true
+          },
+          "reindeer": {
+            "status": "done",
+            "how": "group",
+            "at": "2026-12-08T02:42:16.283Z",
+            "day": "2026-12-07",
+            "decidedAt": "2026-12-08T02:54:00.126Z",
+            "reviewed": true
+          },
+          "newplace": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-08T02:42:34.759Z",
+            "day": "2026-12-07",
+            "decidedAt": "2026-12-08T02:53:26.968Z",
+            "reviewed": true
+          },
+          "nutcracker": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-09T02:22:49.958Z",
+            "day": "2026-12-08",
+            "photo": "proof/chris-card1-nutcracker.jpg",
+            "decidedAt": "2026-12-09T19:52:16.715Z",
+            "reviewed": true
+          }
+        }
+      },
+      "allen": {
+        "1": {
+          "brisk": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-08T03:06:37.027Z",
+            "day": "2026-12-07",
+            "decidedAt": "2026-12-09T19:53:47.762Z",
+            "reviewed": true
+          },
+          "stretch": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-08T03:06:52.437Z",
+            "day": "2026-12-07",
+            "decidedAt": "2026-12-09T19:53:55.209Z",
+            "reviewed": true
+          }
+        }
+      },
+      "jordan": {
+        "1": {
+          "newplace": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-08T23:15:54.245Z",
+            "day": "2026-12-08",
+            "decidedAt": "2026-12-09T19:53:41.060Z",
+            "reviewed": true
+          }
+        }
+      }
+    },
+    "duels": {}
+  },
+  "snowman": {},
+  "daily": {
+    "2026-12-07": {
+      "top3": [
+        "lauren",
+        "meghan",
+        "allen"
+      ],
+      "at": "2026-12-09T00:57:26.965Z"
+    },
+    "2026-12-08": {
+      "top3": [
+        "shania",
+        "lauren",
+        "meghan"
+      ],
+      "at": "2026-12-10T05:21:16.459Z"
+    }
+  },
+  "storm": null,
+  "milestones": {},
+  "finale": null,
+  "history": [
+    {
+      "at": "2026-12-08T02:53:23.396Z",
+      "who": "admin",
+      "what": "approve meghan door 1"
+    },
+    {
+      "at": "2026-12-08T02:53:26.968Z",
+      "who": "admin",
+      "what": "approve chris card 1 newplace"
+    },
+    {
+      "at": "2026-12-08T02:53:33.817Z",
+      "who": "admin",
+      "what": "approve chris card 1 bigtree"
+    },
+    {
+      "at": "2026-12-08T02:53:36.559Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 bigtree"
+    },
+    {
+      "at": "2026-12-08T02:53:39.629Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 reindeer"
+    },
+    {
+      "at": "2026-12-08T02:53:42.397Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 nutcracker"
+    },
+    {
+      "at": "2026-12-08T02:53:47.607Z",
+      "who": "admin",
+      "what": "approve kaykay door 1"
+    },
+    {
+      "at": "2026-12-08T02:53:51.713Z",
+      "who": "admin",
+      "what": "approve lauren card 1 brisk"
+    },
+    {
+      "at": "2026-12-08T02:53:56.269Z",
+      "who": "admin",
+      "what": "approve michael card 1 newplace"
+    },
+    {
+      "at": "2026-12-08T02:53:57.919Z",
+      "who": "admin",
+      "what": "approve michael door 1"
+    },
+    {
+      "at": "2026-12-08T02:54:00.126Z",
+      "who": "admin",
+      "what": "approve chris card 1 reindeer"
+    },
+    {
+      "at": "2026-12-08T12:08:21.534Z",
+      "who": "meghan",
+      "what": "log meghan 2026-12-07 = 12763"
+    },
+    {
+      "at": "2026-12-08T14:46:05.378Z",
+      "who": "chris",
+      "what": "log chris 2026-12-07 = 14244"
+    },
+    {
+      "at": "2026-12-08T16:08:10.006Z",
+      "who": "kaykay",
+      "what": "log kaykay 2026-12-07 = 11463"
+    },
+    {
+      "at": "2026-12-08T19:00:35.996Z",
+      "who": "michael",
+      "what": "log michael 2026-12-07 = 13376"
+    },
+    {
+      "at": "2026-12-09T00:40:19.938Z",
+      "who": "lauren",
+      "what": "log lauren 2026-12-07 = 12399"
+    },
+    {
+      "at": "2026-12-09T00:40:45.197Z",
+      "who": "allen",
+      "what": "log allen 2026-12-07 = 18004"
+    },
+    {
+      "at": "2026-12-09T00:41:29.996Z",
+      "who": "shania",
+      "what": "log shania 2026-12-07 = 14519"
+    },
+    {
+      "at": "2026-12-09T00:57:26.965Z",
+      "who": "jordan",
+      "what": "log jordan 2026-12-07 = 12121"
+    },
+    {
+      "at": "2026-12-09T12:10:27.086Z",
+      "who": "meghan",
+      "what": "log meghan 2026-12-08 = 8947"
+    },
+    {
+      "at": "2026-12-09T12:10:38.767Z",
+      "who": "michael",
+      "what": "log michael 2026-12-08 = 16893"
+    },
+    {
+      "at": "2026-12-09T15:08:43.696Z",
+      "who": "chris",
+      "what": "log chris 2026-12-08 = 13943"
+    },
+    {
+      "at": "2026-12-09T16:12:44.536Z",
+      "who": "kaykay",
+      "what": "log kaykay 2026-12-08 = 12538"
+    },
+    {
+      "at": "2026-12-09T19:44:10.953Z",
+      "who": "jordan",
+      "what": "log jordan 2026-12-08 = 14519"
+    },
+    {
+      "at": "2026-12-09T19:52:03.057Z",
+      "who": "admin",
+      "what": "approve michael card 1 nutcracker"
+    },
+    {
+      "at": "2026-12-09T19:52:06.396Z",
+      "who": "admin",
+      "what": "approve jordan door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:08.892Z",
+      "who": "admin",
+      "what": "approve michael card 1 bigtree"
+    },
+    {
+      "at": "2026-12-09T19:52:11.724Z",
+      "who": "admin",
+      "what": "approve chris door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:14.563Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 gathering"
+    },
+    {
+      "at": "2026-12-09T19:52:16.715Z",
+      "who": "admin",
+      "what": "approve chris card 1 nutcracker"
+    },
+    {
+      "at": "2026-12-09T19:52:24.681Z",
+      "who": "admin",
+      "what": "approve michael door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:27.749Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 tacky"
+    },
+    {
+      "at": "2026-12-09T19:52:31.040Z",
+      "who": "admin",
+      "what": "approve kaykay door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:33.484Z",
+      "who": "admin",
+      "what": "approve shania door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:36.607Z",
+      "who": "admin",
+      "what": "approve allen door 2"
+    },
+    {
+      "at": "2026-12-09T19:52:44.429Z",
+      "who": "admin",
+      "what": "approve michael card 1 hold"
+    },
+    {
+      "at": "2026-12-09T19:52:57.012Z",
+      "who": "admin",
+      "what": "approve lauren card 1 hold"
+    },
+    {
+      "at": "2026-12-09T19:53:29.109Z",
+      "who": "admin",
+      "what": "approve lauren door 1"
+    },
+    {
+      "at": "2026-12-09T19:53:36.464Z",
+      "who": "admin",
+      "what": "approve lauren door 2"
+    },
+    {
+      "at": "2026-12-09T19:53:38.713Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 hold"
+    },
+    {
+      "at": "2026-12-09T19:53:41.060Z",
+      "who": "admin",
+      "what": "approve jordan card 1 newplace"
+    },
+    {
+      "at": "2026-12-09T19:53:43.211Z",
+      "who": "admin",
+      "what": "approve chris door 1"
+    },
+    {
+      "at": "2026-12-09T19:53:45.795Z",
+      "who": "admin",
+      "what": "approve jordan door 1"
+    },
+    {
+      "at": "2026-12-09T19:53:47.762Z",
+      "who": "admin",
+      "what": "approve allen card 1 brisk"
+    },
+    {
+      "at": "2026-12-09T19:53:49.520Z",
+      "who": "admin",
+      "what": "approve allen card 1 stretch"
+    },
+    {
+      "at": "2026-12-09T19:53:52.311Z",
+      "who": "admin",
+      "what": "approve allen card 1 stretch"
+    },
+    {
+      "at": "2026-12-09T19:53:55.209Z",
+      "who": "admin",
+      "what": "approve allen card 1 stretch"
+    },
+    {
+      "at": "2026-12-10T02:57:04.700Z",
+      "who": "lauren",
+      "what": "log lauren 2026-12-08 = 9196"
+    },
+    {
+      "at": "2026-12-10T04:39:17.192Z",
+      "who": "allen",
+      "what": "log allen 2026-12-08 = 12808"
+    },
+    {
+      "at": "2026-12-10T05:21:16.459Z",
+      "who": "shania",
+      "what": "log shania 2026-12-08 = 21100"
+    },
+    {
+      "at": "2026-12-10T05:22:03.065Z",
+      "who": "shania",
+      "what": "edit shania 2026-12-08 = 26816 (was 21100)"
+    },
+    {
+      "at": "2026-12-10T06:22:21.660Z",
+      "who": "shania",
+      "what": "log shania 2026-12-09 = 21100"
+    },
+    {
+      "at": "2026-12-10T06:22:38.832Z",
+      "who": "lauren",
+      "what": "log lauren 2026-12-09 = 9218"
+    },
+    {
+      "at": "2026-12-10T08:02:10.165Z",
+      "who": "allen",
+      "what": "log allen 2026-12-09 = 10266"
+    },
+    {
+      "at": "2026-12-10T13:47:18.943Z",
+      "who": "michael",
+      "what": "log michael 2026-12-09 = 11153"
+    },
+    {
+      "at": "2026-12-10T13:58:09.130Z",
+      "who": "chris",
+      "what": "log chris 2026-12-09 = 17510"
+    },
+    {
+      "at": "2026-12-10T15:28:37.703Z",
+      "who": "kaykay",
+      "what": "log kaykay 2026-12-09 = 21920"
+    }
+  ],
+  "lastBackupAt": "2026-12-10T21:21:20.549Z"
+}
