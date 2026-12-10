@@ -711,6 +711,13 @@
             "day": "2026-12-08",
             "decidedAt": "2026-12-09T19:53:41.060Z",
             "reviewed": true
+          },
+          "bigtree": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-10T23:00:00.655Z",
+            "day": "2026-12-10",
+            "photo": "proof/jordan-card1-bigtree.jpg"
           }
         }
       }
