@@ -497,6 +497,13 @@
             "photo": "proof/michael-card1-nutcracker.jpg",
             "decidedAt": "2026-12-09T19:52:03.057Z",
             "reviewed": true
+          },
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-10T03:22:13.475Z",
+            "day": "2026-12-09",
+            "photo": "proof/michael-card1-reindeer.jpg"
           }
         }
       },
