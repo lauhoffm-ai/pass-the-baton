@@ -445,6 +445,13 @@
             "at": "2026-12-10T02:58:01.805Z",
             "day": "2026-12-09",
             "photo": "proof/lauren-card1-tacky.jpg"
+          },
+          "gps": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-10T02:58:14.914Z",
+            "day": "2026-12-09",
+            "photo": "proof/lauren-card1-gps.jpg"
           }
         }
       },
