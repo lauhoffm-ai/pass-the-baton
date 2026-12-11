@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build 2026-12-06 v4-bingo-steps-duels -->
+<!-- build 2026-12-11 v5-admin-door-checkoff -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -599,6 +599,28 @@ function claimDoor(S,pid,n,opts,now){
   }
   (S.doors[pid]=S.doors[pid]||{})[n]=rec;
 }
+// admin check-off: for a door someone forgot or missed. Works after the window closes.
+function adminDoor(S,pid,n,opts,now){
+  opts=opts||{};
+  const d=DOORS[n-1];
+  if(!PIDS.includes(pid))throw new Error('Choose a player.');
+  if(!d)throw new Error('Choose a door.');
+  if(d.proof==='auto')throw new Error('Door 18 goes to everyone automatically.');
+  const r=doorRec(S,pid,n);
+  if(r&&r.status==='done')throw new Error('That door is already checked off.');
+  const rec={status:'done',how:'admin',at:now.toISOString(),day:playerToday(S,pid,now)};
+  if(d.proof==='gift'){
+    if(!PIDS.includes(opts.target)||opts.target===pid)throw new Error('Choose whose yard gets the gift.');
+    rec.target=opts.target;
+  }
+  if(opts.swap){
+    if(n===13)throw new Error('Door 13 is already a 30 minute walk, so there is nothing to swap.');
+    if(swapsUsed(S,pid)>=S.config.swapTokens)throw new Error('That player has used both swap tokens.');
+    rec.swap=true;
+  }
+  (S.doors[pid]=S.doors[pid]||{})[n]=rec;
+  hist(S,'admin','check off door '+n+' for '+pid+(opts.swap?' (swap)':''),now);
+}
 function yard(S,pid){
   const items=[];
   PIDS.forEach(p=>{
@@ -1166,7 +1188,7 @@ function doorCard(pid,st){
   const d=st.door,S=STATE,today=playerToday(S,pid,NOW());
   let h='<div class="door '+st.state+'"><div class="row sp"><div class="mu">Door '+d.n+' · '+fmtDay(d.date)+(d.date===today?' · today':d.date>today?' · tomorrow':'')+'</div><div class="ico">'+d.icon+'</div></div>'
     +'<h4>'+esc(d.title)+'</h4><div>'+esc(d.task)+'</div><div class="mu">Earns: '+esc(d.decor)+'</div>';
-  if(st.state==='done')h+='<div class="tag ok">✓ Done</div>';
+  if(st.state==='done')h+='<div class="tag ok">✓ Done'+(st.rec&&st.rec.how==='admin'?' · checked by Michael':'')+'</div>';
   else if(st.state==='pending')h+='<div class="tag wait">Waiting for Michael to check the group text</div>';
   else if(st.canClaim){
     if(st.state!=='missed'&&st.rec&&st.rec.status==='rejected')h+='<div class="ban">Michael unchecked this one. You can try again.</div>';
@@ -1561,6 +1583,7 @@ function renderAdmin(){
   if(!FOREIGN&&STATE){
     h+=section('review','Review proof ('+pendingClaims(STATE).length+' waiting)',reviewHTML());
     h+=section('steps','Log or edit steps',stepsAdminHTML());
+    h+=section('doors','Check off a door',doorsAdminHTML());
     h+=section('days','Close a day',daysHTML());
     h+=section('events','Storm and finale',eventsHTML());
     h+=section('setup','Averages and goals',setupHTML());
@@ -1641,6 +1664,28 @@ function daysHTML(){
   const today=chi(NOW()).date,ds=dateRange(STATE.config.start,STATE.config.end).filter(d=>d<today&&!STATE.daily[d]);
   return '<div class="mu">Top 3 and duel results wait until all 8 enter a day. Close a day to stop waiting.</div>'
     +(ds.length?ds.map(d=>'<div class="row sp prow"><span>'+fmtDay(d)+'<div class="mu">Missing: '+missingOn(STATE,d).map(p=>NAMES[p]).join(', ')+'</div></span><button class="btn alt sm" onclick="admCloseDay(\''+d+'\')">Close</button></div>').join(''):'<div class="mu">No days are waiting.</div>');
+}
+function doorsAdminHTML(){
+  return '<div class="mu">For a door someone forgot or missed. Works any time, even after the window has closed. Gives that door\u2019s decoration and adds a note to the history.</div>'
+    +picker('do_pid','','onchange="admDoorPick()"')
+    +'<label for="do_n">Door</label><select id="do_n"><option value="">Pick a player first</option></select>'
+    +'<label for="do_tgt">Door 9 only: whose yard gets the gift</label>'+picker('do_tgt','')
+    +'<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="do_swap" style="width:auto;min-height:0"> Count it as one of their swap tokens</label>'
+    +'<button class="btn block" onclick="admDoor()">Check off this door</button>';
+}
+function admDoorPick(){
+  const p=$('do_pid').value,sel=$('do_n');
+  if(!p){sel.innerHTML='<option value="">Pick a player first</option>';return;}
+  sel.innerHTML='<option value="">Choose a door\u2026</option>'+DOORS.filter(d=>d.proof!=='auto').map(d=>{
+    const r=doorRec(STATE,p,d.n),done=r&&r.status==='done';
+    return '<option value="'+d.n+'"'+(done?' disabled':'')+'>'+d.n+'. '+esc(d.title)+' \u00b7 '+fmtDay(d.date)+(done?' \u2713 done':r&&r.status==='pending'?' (waiting)':'')+'</option>';
+  }).join('');
+}
+function admDoor(){
+  const p=$('do_pid').value,n=Number($('do_n').value),tgt=$('do_tgt').value,swap=$('do_swap').checked;
+  if(!p||!n){toast('Choose a player and a door.',false);return;}
+  if(!confirm('Check off door '+n+' for '+NAMES[p]+'?'))return;
+  return admAct((s,now)=>adminDoor(s,p,n,{target:tgt,swap},now),'admin door '+p+' '+n,'Door checked off.');
 }
 function admCloseDay(d){if(!confirm('Close '+fmtDay(d)+' without the missing entries?'))return;return admAct((s,now)=>forceCloseDay(s,d,now),'close day '+d,'Closed.');}
 function eventsHTML(){
