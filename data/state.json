@@ -626,6 +626,13 @@
             "at": "2026-12-10T02:59:45.854Z",
             "day": "2026-12-09",
             "photo": "proof/lauren-card1-reindeer.jpg"
+          },
+          "nutcracker": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-11T23:36:40.962Z",
+            "day": "2026-12-11",
+            "photo": "proof/lauren-card1-nutcracker.jpg"
           }
         }
       },
