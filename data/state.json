@@ -393,6 +393,13 @@
         "day": "2026-12-09",
         "decidedAt": "2026-12-09T19:52:06.396Z",
         "reviewed": true
+      },
+      "3": {
+        "status": "done",
+        "how": "admin",
+        "at": "2026-12-11T16:41:02.775Z",
+        "day": "2026-12-11",
+        "swap": true
       }
     },
     "chris": {
@@ -1169,6 +1176,11 @@
       "at": "2026-12-11T16:19:17.356Z",
       "who": "kaykay",
       "what": "log kaykay 2026-12-10 = 14459"
+    },
+    {
+      "at": "2026-12-11T16:41:02.775Z",
+      "who": "admin",
+      "what": "check off door 3 for jordan (swap)"
     }
   ],
   "lastBackupAt": "2026-12-11T11:41:12.143Z"
