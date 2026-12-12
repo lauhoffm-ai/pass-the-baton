@@ -360,6 +360,13 @@
         "how": "honor",
         "at": "2026-12-10T23:29:41.784Z",
         "day": "2026-12-10"
+      },
+      "5": {
+        "status": "done",
+        "how": "photo",
+        "at": "2026-12-12T01:46:10.397Z",
+        "day": "2026-12-11",
+        "photo": "proof/michael-door5.jpg"
       }
     },
     "kaykay": {
