@@ -487,6 +487,13 @@
         "how": "honor",
         "at": "2026-12-11T05:45:52.754Z",
         "day": "2026-12-10"
+      },
+      "5": {
+        "status": "done",
+        "how": "photo",
+        "at": "2026-12-12T04:09:01.633Z",
+        "day": "2026-12-11",
+        "photo": "proof/lauren-door5.jpg"
       }
     },
     "allen": {
