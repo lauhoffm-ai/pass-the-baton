@@ -912,6 +912,12 @@
             "at": "2026-12-10T23:00:00.655Z",
             "day": "2026-12-10",
             "photo": "proof/jordan-card1-bigtree.jpg"
+          },
+          "shopping": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-13T04:26:20.816Z",
+            "day": "2026-12-12"
           }
         }
       }
