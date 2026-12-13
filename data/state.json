@@ -724,6 +724,12 @@
             "at": "2026-12-10T03:22:13.475Z",
             "day": "2026-12-09",
             "photo": "proof/michael-card1-reindeer.jpg"
+          },
+          "brisk": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-13T03:25:36.116Z",
+            "day": "2026-12-12"
           }
         }
       },
