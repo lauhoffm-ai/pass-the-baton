@@ -903,7 +903,9 @@
             "status": "done",
             "how": "honor",
             "at": "2026-12-09T21:24:41.971Z",
-            "day": "2026-12-09"
+            "day": "2026-12-09",
+            "decidedAt": "2026-12-14T04:45:13.096Z",
+            "reviewed": true
           },
           "newplace": {
             "status": "done",
@@ -1742,6 +1744,11 @@
       "at": "2026-12-14T04:45:10.789Z",
       "who": "admin",
       "what": "approve lauren card 1 tacky"
+    },
+    {
+      "at": "2026-12-14T04:45:13.096Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 stretch"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
