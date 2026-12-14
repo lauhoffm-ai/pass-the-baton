@@ -727,7 +727,9 @@
             "how": "photo",
             "at": "2026-12-13T05:39:45.836Z",
             "day": "2026-12-12",
-            "photo": "proof/lauren-card1-bigtree.jpg"
+            "photo": "proof/lauren-card1-bigtree.jpg",
+            "decidedAt": "2026-12-14T04:44:12.506Z",
+            "reviewed": true
           },
           "movie": {
             "status": "done",
@@ -1546,6 +1548,11 @@
       "at": "2026-12-14T04:44:10.220Z",
       "who": "admin",
       "what": "approve lauren card 1 movie"
+    },
+    {
+      "at": "2026-12-14T04:44:12.506Z",
+      "who": "admin",
+      "what": "approve lauren card 1 bigtree"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
