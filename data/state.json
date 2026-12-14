@@ -907,7 +907,9 @@
             "status": "done",
             "how": "honor",
             "at": "2026-12-11T05:20:10.676Z",
-            "day": "2026-12-10"
+            "day": "2026-12-10",
+            "decidedAt": "2026-12-14T04:44:50.189Z",
+            "reviewed": true
           },
           "shopping": {
             "status": "done",
@@ -1665,6 +1667,11 @@
       "at": "2026-12-14T04:44:48.434Z",
       "who": "admin",
       "what": "approve lauren door 3"
+    },
+    {
+      "at": "2026-12-14T04:44:50.189Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 movie"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
