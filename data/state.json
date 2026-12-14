@@ -725,7 +725,9 @@
             "how": "photo",
             "at": "2026-12-10T02:58:01.805Z",
             "day": "2026-12-09",
-            "photo": "proof/lauren-card1-tacky.jpg"
+            "photo": "proof/lauren-card1-tacky.jpg",
+            "decidedAt": "2026-12-14T04:45:10.789Z",
+            "reviewed": true
           },
           "gps": {
             "status": "done",
@@ -1735,6 +1737,11 @@
       "at": "2026-12-14T04:45:08.823Z",
       "who": "admin",
       "what": "approve lauren card 1 gps"
+    },
+    {
+      "at": "2026-12-14T04:45:10.789Z",
+      "who": "admin",
+      "what": "approve lauren card 1 tacky"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
