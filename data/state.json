@@ -1064,6 +1064,13 @@
             "day": "2026-12-12",
             "decidedAt": "2026-12-14T04:44:14.656Z",
             "reviewed": true
+          },
+          "nutcracker": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-14T05:09:26.629Z",
+            "day": "2026-12-13",
+            "photo": "proof/jordan-card1-nutcracker.jpg"
           }
         }
       },
@@ -1124,6 +1131,15 @@
         {
           "pieces": 2,
           "at": "2026-12-13T05:40:01.262Z"
+        }
+      ]
+    },
+    "jordan": {
+      "pieces": 2,
+      "log": [
+        {
+          "pieces": 2,
+          "at": "2026-12-14T05:09:26.629Z"
         }
       ]
     }
