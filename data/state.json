@@ -791,7 +791,9 @@
             "how": "photo",
             "at": "2026-12-14T04:42:39.288Z",
             "day": "2026-12-13",
-            "photo": "proof/michael-card1-gps.jpg"
+            "photo": "proof/michael-card1-gps.jpg",
+            "decidedAt": "2026-12-14T04:44:00.420Z",
+            "reviewed": true
           }
         }
       },
@@ -1504,6 +1506,11 @@
       "at": "2026-12-14T04:43:58.371Z",
       "who": "admin",
       "what": "approve kaykay door 7"
+    },
+    {
+      "at": "2026-12-14T04:44:00.420Z",
+      "who": "admin",
+      "what": "approve michael card 1 gps"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
