@@ -558,7 +558,9 @@
         "how": "photo",
         "at": "2026-12-12T04:09:01.633Z",
         "day": "2026-12-11",
-        "photo": "proof/lauren-door5.jpg"
+        "photo": "proof/lauren-door5.jpg",
+        "decidedAt": "2026-12-14T04:44:34.028Z",
+        "reviewed": true
       }
     },
     "allen": {
@@ -1616,6 +1618,11 @@
       "at": "2026-12-14T04:44:31.524Z",
       "who": "admin",
       "what": "approve kaykay door 6"
+    },
+    {
+      "at": "2026-12-14T04:44:34.028Z",
+      "who": "admin",
+      "what": "approve lauren door 5"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
