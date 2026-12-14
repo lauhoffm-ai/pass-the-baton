@@ -897,7 +897,9 @@
             "status": "done",
             "how": "honor",
             "at": "2026-12-12T18:43:09.745Z",
-            "day": "2026-12-12"
+            "day": "2026-12-12",
+            "decidedAt": "2026-12-14T04:44:29.675Z",
+            "reviewed": true
           }
         }
       },
@@ -1602,6 +1604,11 @@
       "at": "2026-12-14T04:44:27.776Z",
       "who": "admin",
       "what": "approve michael door 6"
+    },
+    {
+      "at": "2026-12-14T04:44:29.675Z",
+      "who": "admin",
+      "what": "approve kaykay card 1 shopping"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
