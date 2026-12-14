@@ -810,7 +810,9 @@
             "how": "photo",
             "at": "2026-12-10T03:22:13.475Z",
             "day": "2026-12-09",
-            "photo": "proof/michael-card1-reindeer.jpg"
+            "photo": "proof/michael-card1-reindeer.jpg",
+            "decidedAt": "2026-12-14T04:45:04.651Z",
+            "reviewed": true
           },
           "brisk": {
             "status": "done",
@@ -1714,6 +1716,11 @@
       "at": "2026-12-14T04:45:02.581Z",
       "who": "admin",
       "what": "approve kaykay card 1 newplace"
+    },
+    {
+      "at": "2026-12-14T04:45:04.651Z",
+      "who": "admin",
+      "what": "approve michael card 1 reindeer"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
