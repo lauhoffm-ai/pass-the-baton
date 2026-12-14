@@ -442,10 +442,12 @@
         "day": "2026-12-12"
       },
       "7": {
-        "status": "pending",
+        "status": "done",
         "how": "group",
         "at": "2026-12-14T01:53:01.340Z",
-        "day": "2026-12-13"
+        "day": "2026-12-13",
+        "decidedAt": "2026-12-14T04:43:58.371Z",
+        "reviewed": true
       }
     },
     "meghan": {
@@ -1497,6 +1499,11 @@
       "at": "2026-12-14T04:40:46.150Z",
       "who": "michael",
       "what": "log michael 2026-12-12 = 8652"
+    },
+    {
+      "at": "2026-12-14T04:43:58.371Z",
+      "who": "admin",
+      "what": "approve kaykay door 7"
     }
   ],
   "lastBackupAt": "2026-12-14T01:53:01.340Z"
