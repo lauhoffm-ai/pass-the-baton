@@ -902,6 +902,13 @@
             "at": "2026-12-15T00:34:05.169Z",
             "day": "2026-12-14",
             "photo": "proof/michael-card2-nutcracker.jpg"
+          },
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-15T00:34:40.295Z",
+            "day": "2026-12-14",
+            "photo": "proof/michael-card2-reindeer.jpg"
           }
         }
       },
