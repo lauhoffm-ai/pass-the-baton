@@ -894,6 +894,15 @@
             "decidedAt": "2026-12-14T04:44:00.420Z",
             "reviewed": true
           }
+        },
+        "2": {
+          "nutcracker": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-15T00:34:05.169Z",
+            "day": "2026-12-14",
+            "photo": "proof/michael-card2-nutcracker.jpg"
+          }
         }
       },
       "kaykay": {
