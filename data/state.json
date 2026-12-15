@@ -441,6 +441,13 @@
         "day": "2026-12-12",
         "decidedAt": "2026-12-14T04:44:27.776Z",
         "reviewed": true
+      },
+      "8": {
+        "status": "done",
+        "how": "photo",
+        "at": "2026-12-15T00:31:54.002Z",
+        "day": "2026-12-14",
+        "photo": "proof/michael-door8.jpg"
       }
     },
     "kaykay": {
@@ -1870,5 +1877,5 @@
       "what": "log jordan 2026-12-13 = 9707"
     }
   ],
-  "lastBackupAt": "2026-12-14T17:17:02.207Z"
+  "lastBackupAt": "2026-12-15T00:31:54.002Z"
 }
