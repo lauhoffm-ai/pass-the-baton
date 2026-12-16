@@ -1203,6 +1203,15 @@
             "day": "2026-12-13",
             "photo": "proof/jordan-card1-nutcracker.jpg"
           }
+        },
+        "2": {
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-16T02:09:38.120Z",
+            "day": "2026-12-15",
+            "photo": "proof/jordan-card2-reindeer.jpg"
+          }
         }
       },
       "shania": {
