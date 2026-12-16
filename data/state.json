@@ -1211,6 +1211,13 @@
             "at": "2026-12-16T02:09:38.120Z",
             "day": "2026-12-15",
             "photo": "proof/jordan-card2-reindeer.jpg"
+          },
+          "tacky": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-16T02:10:10.681Z",
+            "day": "2026-12-15",
+            "photo": "proof/jordan-card2-tacky.jpg"
           }
         }
       },
