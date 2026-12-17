@@ -622,10 +622,11 @@
         "reviewed": true
       },
       "8": {
-        "status": "pending",
+        "status": "done",
         "how": "group",
         "at": "2026-12-15T16:00:57.626Z",
-        "day": "2026-12-15"
+        "day": "2026-12-15",
+        "auto": true
       },
       "9": {
         "status": "done",
