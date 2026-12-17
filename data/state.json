@@ -610,7 +610,9 @@
         "how": "photo",
         "at": "2026-12-17T03:04:50.983Z",
         "day": "2026-12-16",
-        "photo": "proof/kaykay-door10.jpg"
+        "photo": "proof/kaykay-door10.jpg",
+        "decidedAt": "2026-12-17T04:17:20.832Z",
+        "reviewed": true
       }
     },
     "meghan": {
@@ -2227,6 +2229,11 @@
       "at": "2026-12-17T04:16:42.238Z",
       "who": "allen",
       "what": "log allen 2026-12-14 = 12739"
+    },
+    {
+      "at": "2026-12-17T04:17:20.832Z",
+      "who": "admin",
+      "what": "approve kaykay door 10"
     }
   ],
   "lastBackupAt": "2026-12-17T04:15:20.531Z"
