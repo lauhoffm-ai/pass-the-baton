@@ -1057,7 +1057,9 @@
             "how": "photo",
             "at": "2026-12-15T00:34:05.169Z",
             "day": "2026-12-14",
-            "photo": "proof/michael-card2-nutcracker.jpg"
+            "photo": "proof/michael-card2-nutcracker.jpg",
+            "decidedAt": "2026-12-17T04:17:50.598Z",
+            "reviewed": true
           },
           "reindeer": {
             "status": "done",
@@ -2276,6 +2278,11 @@
       "at": "2026-12-17T04:17:47.975Z",
       "who": "admin",
       "what": "approve jordan card 1 nutcracker"
+    },
+    {
+      "at": "2026-12-17T04:17:50.598Z",
+      "who": "admin",
+      "what": "approve michael card 2 nutcracker"
     }
   ],
   "lastBackupAt": "2026-12-17T04:15:20.531Z"
