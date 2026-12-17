@@ -994,6 +994,12 @@
             "at": "2026-12-17T04:19:07.608Z",
             "day": "2026-12-16",
             "photo": "proof/lauren-card2-reindeer.jpg"
+          },
+          "shopping": {
+            "status": "done",
+            "how": "honor",
+            "at": "2026-12-17T04:19:30.534Z",
+            "day": "2026-12-16"
           }
         }
       },
