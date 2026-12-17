@@ -1215,6 +1215,15 @@
             "decidedAt": "2026-12-14T04:44:29.675Z",
             "reviewed": true
           }
+        },
+        "2": {
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-17T06:08:59.666Z",
+            "day": "2026-12-16",
+            "photo": "proof/kaykay-card2-reindeer.jpg"
+          }
         }
       },
       "chris": {
