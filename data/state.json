@@ -531,7 +531,9 @@
         "how": "photo",
         "at": "2026-12-16T14:07:43.388Z",
         "day": "2026-12-16",
-        "photo": "proof/michael-door10.jpg"
+        "photo": "proof/michael-door10.jpg",
+        "decidedAt": "2026-12-17T04:17:26.312Z",
+        "reviewed": true
       }
     },
     "kaykay": {
@@ -2234,6 +2236,11 @@
       "at": "2026-12-17T04:17:20.832Z",
       "who": "admin",
       "what": "approve kaykay door 10"
+    },
+    {
+      "at": "2026-12-17T04:17:26.312Z",
+      "who": "admin",
+      "what": "approve michael door 10"
     }
   ],
   "lastBackupAt": "2026-12-17T04:15:20.531Z"
