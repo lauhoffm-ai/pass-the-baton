@@ -986,6 +986,15 @@
             "decidedAt": "2026-12-14T04:44:10.220Z",
             "reviewed": true
           }
+        },
+        "2": {
+          "reindeer": {
+            "status": "done",
+            "how": "photo",
+            "at": "2026-12-17T04:19:07.608Z",
+            "day": "2026-12-16",
+            "photo": "proof/lauren-card2-reindeer.jpg"
+          }
         }
       },
       "michael": {
