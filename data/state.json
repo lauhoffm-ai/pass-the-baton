@@ -709,10 +709,11 @@
         "reviewed": true
       },
       "8": {
-        "status": "pending",
+        "status": "done",
         "how": "group",
         "at": "2026-12-16T02:08:23.764Z",
-        "day": "2026-12-15"
+        "day": "2026-12-15",
+        "auto": true
       },
       "9": {
         "status": "done",
@@ -1291,16 +1292,18 @@
         },
         "2": {
           "bigtree": {
-            "status": "pending",
+            "status": "done",
             "how": "group",
             "at": "2026-12-15T23:10:36.188Z",
-            "day": "2026-12-15"
+            "day": "2026-12-15",
+            "auto": true
           },
           "reindeer": {
-            "status": "pending",
+            "status": "done",
             "how": "group",
             "at": "2026-12-15T23:10:49.862Z",
-            "day": "2026-12-15"
+            "day": "2026-12-15",
+            "auto": true
           },
           "nutcracker": {
             "status": "pending",
@@ -2364,5 +2367,5 @@
       "what": "log kaykay 2026-12-16 = 12008"
     }
   ],
-  "lastBackupAt": "2026-12-17T12:34:19.447Z"
+  "lastBackupAt": "2026-12-18T15:16:13.741Z"
 }
