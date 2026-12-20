@@ -695,6 +695,12 @@
         "photo": "proof/kaykay-door10.jpg",
         "decidedAt": "2026-12-17T04:17:20.832Z",
         "reviewed": true
+      },
+      "13": {
+        "status": "done",
+        "how": "honor",
+        "at": "2026-12-20T07:00:41.962Z",
+        "day": "2026-12-19"
       }
     },
     "meghan": {
@@ -2483,5 +2489,5 @@
       "what": "log chris 2026-12-18 = 10083"
     }
   ],
-  "lastBackupAt": "2026-12-19T15:51:16.087Z"
+  "lastBackupAt": "2026-12-20T07:00:41.962Z"
 }
