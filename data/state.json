@@ -661,6 +661,14 @@
       "to": "kaykay",
       "day": "2026-12-24",
       "at": "2026-12-24T06:07:01.109Z"
+    },
+    {
+      "id": "kaykay-my1ouy6j-32",
+      "from": "kaykay",
+      "to": "decor:reindeer",
+      "cost": 8,
+      "day": "2026-12-24",
+      "at": "2026-12-24T15:00:30.475Z"
     }
   ],
   "doors": {
