@@ -697,6 +697,270 @@
       "to": "chris",
       "day": "2026-12-24",
       "at": "2026-12-24T15:01:00.921Z"
+    },
+    {
+      "id": "auto-lauren-0",
+      "from": "lauren",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-kaykay-1",
+      "from": "kaykay",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-2",
+      "from": "jordan",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-3",
+      "from": "shania",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-chris-4",
+      "from": "chris",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-meghan-5",
+      "from": "meghan",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-allen-6",
+      "from": "allen",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-kaykay-7",
+      "from": "kaykay",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-8",
+      "from": "jordan",
+      "to": "allen",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-9",
+      "from": "shania",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-chris-10",
+      "from": "chris",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-allen-11",
+      "from": "allen",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-kaykay-12",
+      "from": "kaykay",
+      "to": "allen",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-13",
+      "from": "jordan",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-14",
+      "from": "shania",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-chris-15",
+      "from": "chris",
+      "to": "allen",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-allen-16",
+      "from": "allen",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-17",
+      "from": "jordan",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-18",
+      "from": "shania",
+      "to": "allen",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-chris-19",
+      "from": "chris",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-allen-20",
+      "from": "allen",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-21",
+      "from": "jordan",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-22",
+      "from": "shania",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-chris-23",
+      "from": "chris",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-24",
+      "from": "jordan",
+      "to": "allen",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-25",
+      "from": "shania",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-26",
+      "from": "jordan",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-27",
+      "from": "shania",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-28",
+      "from": "jordan",
+      "to": "michael",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-29",
+      "from": "shania",
+      "to": "allen",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-30",
+      "from": "jordan",
+      "to": "lauren",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-shania-31",
+      "from": "shania",
+      "to": "chris",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": "auto-jordan-32",
+      "from": "jordan",
+      "to": "allen",
+      "auto": true,
+      "day": "2026-12-24",
+      "at": "2026-12-24T18:00:00.000Z"
     }
   ],
   "doors": {
@@ -1042,6 +1306,11 @@
         "level": 75,
         "name": "Mistletoe Manor",
         "at": "2026-12-21T01:33:02.302Z"
+      },
+      {
+        "level": 100,
+        "name": "Christmas Central",
+        "at": "2026-12-25T17:23:57.611Z"
       }
     ],
     "kaykay": [
@@ -1145,6 +1414,11 @@
         "level": 75,
         "name": "The Sleigh Stop",
         "at": "2026-12-22T18:13:05.840Z"
+      },
+      {
+        "level": 100,
+        "name": "Visible From Space",
+        "at": "2026-12-25T17:23:57.611Z"
       }
     ],
     "meghan": [
@@ -1194,6 +1468,11 @@
         "level": 75,
         "name": "The North Pole Annex",
         "at": "2026-12-20T23:10:15.261Z"
+      },
+      {
+        "level": 100,
+        "name": "Blinding Lights Manor",
+        "at": "2026-12-25T17:23:57.611Z"
       }
     ],
     "allen": [
@@ -1216,6 +1495,11 @@
         "level": 75,
         "name": "The Snow Globe",
         "at": "2026-12-23T05:48:17.330Z"
+      },
+      {
+        "level": 100,
+        "name": "Santa's Landing Strip",
+        "at": "2026-12-25T17:23:57.611Z"
       }
     ]
   },
@@ -1899,6 +2183,23 @@
         "allen"
       ],
       "at": "2026-12-23T06:53:23.439Z"
+    },
+    "2026-12-22": {
+      "top3": [
+        "kaykay",
+        "chris",
+        "allen"
+      ],
+      "at": "2026-12-25T17:23:57.611Z",
+      "forcedBy": "deadline"
+    },
+    "2026-12-23": {
+      "top3": [
+        "kaykay",
+        "meghan"
+      ],
+      "at": "2026-12-25T17:23:57.611Z",
+      "forcedBy": "deadline"
     }
   },
   "storm": {
@@ -1911,9 +2212,48 @@
   "milestones": {
     "25": "2026-12-11T12:36:56.854Z",
     "50": "2026-12-16T02:08:13.828Z",
-    "75": "2026-12-21T01:33:02.302Z"
+    "75": "2026-12-21T01:33:02.302Z",
+    "100": "2026-12-25T17:23:57.611Z"
   },
-  "finale": null,
+  "finale": {
+    "at": "2026-12-25T17:23:57.611Z",
+    "pct": 100,
+    "tier": 100,
+    "titles": [
+      {
+        "key": "bright",
+        "title": "Brightest House",
+        "who": [
+          "meghan"
+        ],
+        "note": "141% of their own normal"
+      },
+      {
+        "key": "neighbor",
+        "title": "Best Neighbor",
+        "who": [
+          "meghan"
+        ],
+        "note": "16 bulbs given (1 auto-shared)"
+      },
+      {
+        "key": "snowman",
+        "title": "First Snowman Finished",
+        "who": [
+          "kaykay"
+        ],
+        "note": ""
+      },
+      {
+        "key": "clutch",
+        "title": "Clutch",
+        "who": [
+          "meghan"
+        ],
+        "note": "92% of normal in the last 3 days"
+      }
+    ]
+  },
   "history": [
     {
       "at": "2026-12-08T02:53:23.396Z",
@@ -3029,7 +3369,12 @@
       "at": "2026-12-24T15:00:02.613Z",
       "who": "kaykay",
       "what": "log kaykay 2026-12-22 = 8066"
+    },
+    {
+      "at": "2026-12-25T17:23:57.611Z",
+      "who": "auto",
+      "what": "finale set 100%"
     }
   ],
-  "lastBackupAt": "2026-12-24T14:59:33.442Z"
+  "lastBackupAt": "2026-12-25T17:23:57.611Z"
 }
